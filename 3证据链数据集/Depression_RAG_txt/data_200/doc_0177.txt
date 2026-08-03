@@ -1,0 +1,27 @@
+====================
+Post ID: 269
+Label: severe
+====================
+
+
+Original Text:
+
+Recently my anxiety has gotten really bad, possibly the worse it has ever been and I’ve been experiencing panic attacks, but I still can’t justify taking my medication because I feel like I deserve to suffer. I also struggle with the feeling like I’m making all this up and none of my problems exist which I know rationally cannot be true when I’ve struggled with this for most my life, however I still can’t shift it. I don’t know if this is part of my anxiety making me feel like this or whether it is another thing I’ve made myself believe. I guess I’m just looking for some advice and reassurance. I’m just really tired of feeling this way and constantly being in turmoil with my mind.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anxiety, panic attacks, and a sense of deserving to suffer, which may indicate feelings of worthlessness. They also mention being tired of feeling this way and being in turmoil with their mind, suggesting significant emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by feeling tired of feeling this way).', '2': 'Feeling down, depressed, or hopeless (expressed through feelings of deserving to suffer and turmoil).', '4': 'Feeling tired or having little energy (explicitly stated as being tired of feeling this way).', '6': 'Feeling bad about yourself, feeling like a failure (implied by the belief of deserving to suffer).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by the turmoil and distress, though not explicitly stated).'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant emotional distress, feelings of worthlessness, and a long-standing struggle with anxiety, which aligns with severe depressive symptoms.

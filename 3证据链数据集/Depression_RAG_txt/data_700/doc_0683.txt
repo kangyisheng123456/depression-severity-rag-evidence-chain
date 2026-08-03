@@ -1,0 +1,27 @@
+====================
+Post ID: 1013
+Label: minimum
+====================
+
+
+Original Text:
+
+Relying on an app (that depended on wifi) for calls and texts became a hassle so I tried to get an Obama phone. I was denied because I couldn't provide a bill with my name and address on it. Of course I don't have an address: I'M HOMELESS! How am I suppose to get a job when I don't have a phone (one where I can be reached wherever/whenever). The system was designed perfectly...
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses frustration and difficulty in obtaining a phone due to homelessness, which may indicate feelings of hopelessness or lack of control over their situation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The text indicates a sense of hopelessness related to the individual's circumstances, but does not provide evidence of other depressive symptoms or significant impairment.

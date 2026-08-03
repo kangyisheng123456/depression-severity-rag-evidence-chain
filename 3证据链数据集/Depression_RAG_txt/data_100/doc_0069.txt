@@ -1,0 +1,27 @@
+====================
+Post ID: 111
+Label: severe
+====================
+
+
+Original Text:
+
+And I don't ask for the nightmares to drain me of all energy and make me feel worse throughout the day the harder I try to be normal. I was planning on seeking counselling without my parent's knowledge for this condition once I get to university and get settled, but now I'm wondering if I'm going to be told the same thing by a therapist there. I'm not looking for a diagnosis, just people who share my experience or know what I'm talking about. I'm sorry if this seems kind of ranty or rambling, my thoughts are a bit of a mess and I'm not sure what to think. Thank you for reading all this, anyhow.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions nightmares draining energy and making the individual feel worse throughout the day, indicating feelings of fatigue and low energy. The individual expresses a desire to seek counseling, suggesting awareness of their mental health struggles. The mention of feeling 'normal' implies a struggle with depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (nightmares)', '4': 'Feeling tired or having little energy (drained of all energy)', '2': 'Feeling down, depressed, or hopeless (feeling worse throughout the day)'}
+
+
+
+Severity Reasoning:
+
+The individual describes significant fatigue and emotional distress, which aligns with severe depressive symptoms. The mention of seeking counseling indicates a recognition of the severity of their condition.

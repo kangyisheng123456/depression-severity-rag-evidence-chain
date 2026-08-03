@@ -1,0 +1,27 @@
+====================
+Post ID: 1696
+Label: minimum
+====================
+
+
+Original Text:
+
+One of them was “Catchphrase”. Similar to Taboo, but you pass around a device, and have to get your team to guess the word/phrase before the timer runs out. Of course, it has to make a countdown noise/beeping which makes me even more anxious. My partner has gotten quite good at gauging where I am on a scale of 1-10. He noticed that I was getting more tense as it was passed around the circle, headed towards me.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of anxiety and tension during a game, particularly as the timer counts down, which suggests a heightened state of anxiety rather than depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating no or minimal depressive symptoms. The text does not provide evidence of depressive symptoms but rather describes anxiety in a specific context.

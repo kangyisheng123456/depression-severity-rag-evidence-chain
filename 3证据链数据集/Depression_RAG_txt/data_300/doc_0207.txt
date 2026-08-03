@@ -1,0 +1,27 @@
+====================
+Post ID: 333
+Label: moderate
+====================
+
+
+Original Text:
+
+Maybe kind of nauseous? Not in a normal nauseated feeling. Its more like that pit of my stomach, I'm about to get in big trouble, or I'm waiting for the cops to come pick me up or something haha. Like, it has that prickle in my spine to it. And that restlessness in my head.
+
+
+
+PHQ-9 Evidence:
+
+Restlessness in head, feeling nauseous with a pit in the stomach, and a sense of impending trouble.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Implied feeling of being in trouble or anxious.', '3': 'Restlessness may relate to trouble sleeping.', '4': 'Feeling of nausea and restlessness could indicate low energy.', '5': 'Not explicitly mentioned.', '6': 'Implied feelings of anxiety and distress.', '7': 'Restlessness may indicate trouble concentrating.', '8': 'Restlessness is mentioned.', '9': 'Implied sense of impending trouble could relate to thoughts of self-harm.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of restlessness and anxiety, which align with moderate depressive symptoms. The sense of nausea and impending trouble suggests a level of distress that is more than mild but does not clearly indicate severe symptoms.

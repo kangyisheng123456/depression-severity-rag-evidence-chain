@@ -1,0 +1,27 @@
+====================
+Post ID: 2139
+Label: minimum
+====================
+
+
+Original Text:
+
+I see her as a distressed and confused, hurting person. In part, this was out of my hands. They filed on my behalf. But the guilt of all this will do to her is hard to deal with. I'll keep breathing and moving forward.
+
+
+
+PHQ-9 Evidence:
+
+distressed and confused, hurting person, guilt
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of distress, confusion, and guilt, which suggest some emotional struggle. However, there is no indication of the frequency or duration of these feelings, and they do not meet the criteria for moderate or severe symptoms.

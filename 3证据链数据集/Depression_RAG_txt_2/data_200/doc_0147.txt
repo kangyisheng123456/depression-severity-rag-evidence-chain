@@ -1,0 +1,27 @@
+Post ID: 2243
+
+Label: mild
+
+Original Text:
+
+Like the title says, I’m rapidly losing motivation. I recently switched collages to be closer to home, so I could be closer to family. And my depressive spirals are coming more often, mainly because of the lack of work I do. I always end up doing things at the last damn minute. My freshman year I tried my best, almost.
+
+PHQ-9 Evidence:
+
+rapidly losing motivation, depressive spirals coming more often, lack of work, doing things at the last minute
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'rapidly losing motivation', '2': 'depressive spirals coming more often', '4': 'lack of work', '7': 'doing things at the last minute'}
+
+Severity Reasoning:
+
+The individual reports losing motivation and experiencing depressive spirals more frequently, which indicates a presence of mild depressive symptoms. The lack of work and procrastination further support this assessment.
+
+Classification Rationale:
+
+The symptoms extracted align with the criteria for mild depression, as they suggest some level of distress but do not indicate more severe impairment or risk.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from family or friends, consider counseling, and develop a structured schedule to manage tasks more effectively.

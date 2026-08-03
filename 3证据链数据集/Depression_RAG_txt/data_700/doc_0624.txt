@@ -1,0 +1,27 @@
+====================
+Post ID: 922
+Label: minimum
+====================
+
+
+Original Text:
+
+I've dealt with treatment resistant depression since I was a child. I began therapy at 10 and over the years tried more medications than I can possibly recall with no success. Last summer a Ketamine Treatment Centre came to my city and i became one of the first patients. It turned my life around. For the first time, something worked.
+
+
+
+PHQ-9 Evidence:
+
+dealt with treatment resistant depression since I was a child, tried more medications than I can possibly recall with no success, Ketamine Treatment Centre turned my life around
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'dealt with treatment resistant depression since I was a child', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual has a history of depression but does not report current depressive symptoms or significant impairment in functioning, indicating minimal or no depressive symptoms at this time.

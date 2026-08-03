@@ -1,0 +1,27 @@
+====================
+Post ID: 2739
+Label: minimum
+====================
+
+
+Original Text:
+
+ISOLATION KILLS US &nbsp; UNTIL YOU CAN FIGHT THIS WITH THERAPIES ABOVE, FIGHT ISOLATION &nbsp; ARE THERE ANY OTHERS?
+
+
+
+PHQ-9 Evidence:
+
+ISOLATION KILLS US
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Implied concern about isolation, but no direct mention of self-harm or death'}
+
+
+
+Severity Reasoning:
+
+The text expresses a concern about isolation but does not provide specific symptoms or frequency of depressive symptoms as outlined in the PHQ-9. There are no indications of significant depressive symptoms.

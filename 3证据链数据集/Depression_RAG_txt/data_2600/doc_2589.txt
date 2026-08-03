@@ -1,0 +1,27 @@
+====================
+Post ID: 2584
+Label: 
+====================
+
+
+Original Text:
+
+Now I want to drink till I'm drunk again and my head sounds as though there is yelling when I'm the only one home. Hmm...fun times. At least I have a drs appointment coming up soon so I can bring it up. Still. These moments suck.
+
+
+
+PHQ-9 Evidence:
+
+Wanting to drink till drunk, feeling like there is yelling when alone, expressing that these moments suck.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': "Feeling down, depressed, or hopeless (implied by 'these moments suck')", '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by wanting to drink to cope)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by wanting to drink excessively)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a desire to drink excessively, which may indicate a coping mechanism for distress. The mention of feeling overwhelmed by yelling when alone suggests significant emotional discomfort.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1593
+Label: mild
+====================
+
+
+Original Text:
+
+I had a skin graft. It hurts, every day. Not all the time, but usually when I'm upset or having a hard time. It'd be nice to know the pain isn't all in my head and maybe it's actually a physical consequence. It just hurts.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions experiencing pain that is usually present when they are upset or having a hard time, indicating emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of distress related to their physical pain, which can be associated with mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness or self-harm.

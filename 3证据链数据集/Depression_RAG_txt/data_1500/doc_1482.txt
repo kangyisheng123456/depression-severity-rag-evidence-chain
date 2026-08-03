@@ -1,0 +1,27 @@
+====================
+Post ID: 2115
+Label: minimum
+====================
+
+
+Original Text:
+
+I have had SAD for about five years and in those times I tried so many things to ease the anxiety. You know, like medication, therapy, desensitising, etc. None of those seemed to do me any good. However, for the past year I have been working out nearly everyday and my anxiety has been alleviated A LOT. I can't exaggerate it, it just really chills me out.
+
+
+
+PHQ-9 Evidence:
+
+anxiety has been alleviated A LOT
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy (implied by anxiety reduction), Item 1: Little interest or pleasure in doing things (implied by past struggles with SAD), Item 2: Feeling down, depressed, or hopeless (implied by having SAD for five years)
+
+
+
+Severity Reasoning:
+
+The individual reports significant alleviation of anxiety, suggesting minimal depressive symptoms. The text does not indicate the presence of severe or persistent depressive symptoms.

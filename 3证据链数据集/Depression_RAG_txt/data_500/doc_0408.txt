@@ -1,0 +1,27 @@
+====================
+Post ID: 644
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm now 18 Years old,from Germany and going to school right now, planning on study psyochologie. The only thing that seems to slow me down right now is chronic panicattack-like illness that seems to destroy everything I've build up for myself. It is a constant strain of thought that I fear the most that developed from the time I was six. Eversince I was six years old I started having weird forced habits like touching certian things for x amount of times or making weird noises. The older I got, the less I had these forced habits and the more I had something like a second "voice" in my head that was thinking of something entirely else and actually disturbing that I couldn't control.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes experiencing chronic panic attack-like illness and a constant strain of thought, which may indicate some level of distress. However, there are no specific symptoms from the PHQ-9 items that are clearly identified in the text.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as specific symptoms were not detailed.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating that there are no or minimal depressive symptoms reported. The text does not provide sufficient evidence of depressive symptoms as defined by the PHQ-9.

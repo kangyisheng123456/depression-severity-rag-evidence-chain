@@ -1,0 +1,27 @@
+====================
+Post ID: 444
+Label: minimum
+====================
+
+
+Original Text:
+
+Jimmy laughed and chit chatted as if nothing was the matter which was normal for Jimmy even under heavy fire he’d still be nattering in his Scottish accent with a smile under that giant twisty RAF moustache. Jimmy landed his wee plane on the first open veld he spotted. My father instantly fell out of the plane, tuck and rolled ready to run for cover. Jimmy was a bit surprised. “Steady on old chap, I just need a tinkle.”
+
+
+
+PHQ-9 Evidence:
+
+The text describes Jimmy laughing and chit chatting, indicating a lack of depressive symptoms. There are no mentions of feelings of sadness, hopelessness, or any other symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports the classification of 'minimum' severity.

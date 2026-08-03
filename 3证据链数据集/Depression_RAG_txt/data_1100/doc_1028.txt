@@ -1,0 +1,27 @@
+====================
+Post ID: 1481
+Label: moderate
+====================
+
+
+Original Text:
+
+My anxiety caused me to become independent and cold towards him, but inside I was screaming. All I wanted was for him to hold me and tell me everything was fine. But my anxiety got the best of us and caused a rift. We broke up for a week and then when we got back together we were really good for maybe a month or two and the same insecurities slipped in. Mind you, he has NEVER cheated or even acted interested in other girls.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of anxiety, insecurity, and a desire for emotional support, which may suggest underlying depressive symptoms. The mention of becoming independent and cold could imply a lack of interest or pleasure in the relationship, aligning with PHQ-9 item 1. The reference to screaming inside and wanting reassurance suggests feelings of hopelessness or being down, which aligns with item 2. The rift in the relationship and recurring insecurities may indicate trouble concentrating on the relationship dynamics, aligning with item 7.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1, 2, 7
+
+
+
+Severity Reasoning:
+
+The presence of multiple symptoms related to anxiety and insecurity, along with the emotional distress described, supports a classification of moderate severity. The individual expresses significant emotional turmoil and relational difficulties, which are indicative of moderate depressive symptoms.

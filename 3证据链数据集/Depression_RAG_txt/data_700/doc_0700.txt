@@ -1,0 +1,27 @@
+====================
+Post ID: 1042
+Label: minimum
+====================
+
+
+Original Text:
+
+Our justice system is not aimed at helping victims. I feel totally violated, put down, and blamed for requesting an extension on an order of protection. Which was denied because he is living in another state. Even though, he was unable to show, as he’s out on bond for assaulting a new woman. Judge told me, if he harasses you and violates you again, then you can go back through the process to get an order.
+
+
+
+PHQ-9 Evidence:
+
+I feel totally violated, put down, and blamed for requesting an extension on an order of protection.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (feeling put down and blamed).
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being put down and violated but does not mention frequency, duration, or multiple symptoms required for higher severity classification. There is no evidence of other PHQ-9 symptoms or their frequency.

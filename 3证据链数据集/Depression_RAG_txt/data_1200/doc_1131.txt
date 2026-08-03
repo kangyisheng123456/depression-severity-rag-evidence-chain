@@ -1,0 +1,27 @@
+====================
+Post ID: 1628
+Label: minimum
+====================
+
+
+Original Text:
+
+I do take a bath with febreze and alsobtake care of my teeth with toothbrush, toothpaste, floss and mouth wash. As for food, I go to the Dollar Tree (or any other store) and only buy $1 items like chips, canned goods with an opener, big bags of popcorn, etc and keep a lot of shopping bags to be used for trash bags. For drinks, luckily for me, there's a $0.25 soda machine beside the store. I also sign up for points cards cause they are very important for me to use later on. When I clean, I go nearby one of those vaccum stations, take the trash out, vacuum the mess I made, and spay febreze everywhere.
+
+
+
+PHQ-9 Evidence:
+
+The text describes personal care routines and shopping habits, indicating a level of self-care and organization.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual demonstrates self-care behaviors and does not report any depressive symptoms or negative feelings.

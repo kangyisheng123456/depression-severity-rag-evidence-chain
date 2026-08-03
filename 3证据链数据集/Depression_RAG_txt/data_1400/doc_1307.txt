@@ -1,0 +1,27 @@
+====================
+Post ID: 1872
+Label: moderate
+====================
+
+
+Original Text:
+
+A couple months after we though she was out of our lives, she broke into our house at 2 am. I was playing diablo 2, as at this point in my life I had severe insomnia. I heard the break in and woke my dad and his new girlfriend up [my dad has had a lot of women in his life....] saying dotty had broken in. I had seen her from the balcony of our stairs when getting my dad. Had i not been up, My dad had thought I had broken a cup or something and wasnt going to bother checking, I was known for having insomnia at this point in my life already, so she may very well have attacked any one of us that night.
+
+
+
+PHQ-9 Evidence:
+
+severe insomnia
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.'}
+
+
+
+Severity Reasoning:
+
+The individual reports having severe insomnia, which indicates a significant disruption in sleep patterns, a common symptom of depression.

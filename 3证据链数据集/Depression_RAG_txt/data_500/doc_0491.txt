@@ -1,0 +1,27 @@
+====================
+Post ID: 741
+Label: moderate
+====================
+
+
+Original Text:
+
+I don’t know if anxiety/depression have anything to do with memory performance, but I’ve noticed that I remember a lot less compared to when I wasn’t in a depressed and anxious state. For hours on end I contemplate and procrastinate everyday about my depressing life. It’s just sad. Anything I can do to cope with this? Could I get an accommodation from my school for this?
+
+
+
+PHQ-9 Evidence:
+
+I remember a lot less compared to when I wasn’t in a depressed and anxious state. For hours on end I contemplate and procrastinate everyday about my depressing life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'contemplate and procrastinate about my depressing life', '7': 'I remember a lot less'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant issues with memory and concentration, as well as persistent contemplation about their life, indicating moderate depressive symptoms.

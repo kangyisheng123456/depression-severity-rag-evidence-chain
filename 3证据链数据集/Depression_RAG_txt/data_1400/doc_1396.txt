@@ -1,0 +1,27 @@
+====================
+Post ID: 1991
+Label: moderate
+====================
+
+
+Original Text:
+
+Hi guys, I know not everyone believes in esoteric -- the soul, spirit and all that 'shit' but! I've had a remote session last week and I feel like I'm starting to be whole little by little. I recommend you guys read up on this, take it with a grain of salt but never dismiss it right away! My traumas now seem to have died down a bit and do not easily control my emotions and thinking. Let me know if anyone here has tried it!
+
+
+
+PHQ-9 Evidence:
+
+My traumas now seem to have died down a bit and do not easily control my emotions and thinking.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual mentions feeling controlled by traumas and emotions, indicating a level of distress that aligns with moderate depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 806
+Label: severe
+====================
+
+
+Original Text:
+
+I don't think I have the means of moving out. I got my review in Dec. and I was supposed to get a raise if I did well, but they gave me a bonus instead and I know I should be grateful I got anything but it wasn't what I needed and I can't get another job at the moment, nothing in the area is hiring for more than what I make at the moment. But I don't know what to do with my family. Just this morning I heard my sister telling my parents, they should like her more because she is the winner and I am not. I think she was talking about jobs - she recently got hired at a private university and is making great money, has excellent benefits, and could help her get her Masters.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of inadequacy and comparison to a sibling who is more successful, indicating feelings of failure and hopelessness. They also mention a lack of means to improve their situation, which can contribute to feelings of being overwhelmed and depressed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual demonstrates significant feelings of hopelessness and inadequacy, which are indicative of severe depressive symptoms. The comparison to a more successful sibling and the expressed frustration about their own situation further support this severity.

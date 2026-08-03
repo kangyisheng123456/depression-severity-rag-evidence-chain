@@ -1,0 +1,27 @@
+====================
+Post ID: 2664
+Label: 
+====================
+
+
+Original Text:
+
+It helps with the physical symptoms, such as palpatations and elevated heart rate. However I still have attacks that force me to lay down alone for 30 minutes or more, sometimes hours. I have random pains all the time, my arm, leg, chest, stomach, headaches, etc. Constant health anxiety too, I get one mild headache and think I have meningitis or a brain tumor, etc. Well I had a checkup with him today and asked him about medicine I could use PRN.
+
+
+
+PHQ-9 Evidence:
+
+Constant health anxiety, random pains (arm, leg, chest, stomach, headaches), attacks that force laying down for 30 minutes or more, elevated heart rate, palpitations.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (Not explicitly mentioned) 2. Feeling down, depressed, or hopeless. (Not explicitly mentioned) 3. Trouble falling or staying asleep, sleeping too much, or waking too early. (Not explicitly mentioned) 4. Feeling tired or having little energy. (Not explicitly mentioned) 5. Poor appetite or overeating. (Not explicitly mentioned) 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down. (Not explicitly mentioned) 7. Trouble concentrating on things, such as reading or watching television. (Implied by health anxiety) 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless. (Implied by attacks) 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way. (Not mentioned)
+
+
+
+Severity Reasoning:
+
+The individual experiences significant health anxiety and physical symptoms that disrupt daily functioning, such as needing to lay down for extended periods due to attacks. This suggests a moderate level of distress and impairment.

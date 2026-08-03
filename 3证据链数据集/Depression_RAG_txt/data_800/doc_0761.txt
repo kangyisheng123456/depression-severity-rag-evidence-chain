@@ -1,0 +1,27 @@
+====================
+Post ID: 1123
+Label: mild
+====================
+
+
+Original Text:
+
+I do not know if I ought to, to be honest. I determined to quit drinking nine months ago, and have been sober seven weeks. But I never had any desire to quit grass, and I still don't. But I am in trauma therapy for the last four months, and my therapist has brought it up a number of times. She keeps saying it affects my motivation and depression, but it helps with bot the GAD and social anxiety.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions experiencing trauma and undergoing therapy, which suggests emotional distress. They also reference having social anxiety and generalized anxiety disorder (GAD), indicating potential depressive symptoms related to these conditions. However, there is no direct mention of specific depressive symptoms from the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Feeling down, depressed, or hopeless (implied through trauma and therapy context). 4. Feeling tired or having little energy (implied through mention of motivation issues). 7. Trouble concentrating on things (implied through therapy discussions).
+
+
+
+Severity Reasoning:
+
+The individual has been sober for seven weeks and is actively engaged in trauma therapy, which indicates some level of coping and management of symptoms. However, the mention of motivation issues and the impact of anxiety suggests mild depressive symptoms.

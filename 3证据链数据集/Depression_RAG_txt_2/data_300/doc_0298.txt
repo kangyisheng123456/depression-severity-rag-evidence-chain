@@ -1,0 +1,27 @@
+Post ID: 1484
+
+Label: severe
+
+Original Text:
+
+Without my meds I can be kinda unstable, few months back I stopped taking them and ended up breaking my hand because of it. I have no real education except high school diploma and I wasn't smart enough to finish community college as I'm useless with math and science and that's all I needed to finish for a general studies degree. All I seem to be doing is existing and that means I'm a burden on anyone who tries to help me and right now I'm dragging my partner down. I just need help figuring out what to do so I can stop being burdensome and be useful and have a purpose again. I don't really know what to do anymore, but this is all I have left to try.
+
+PHQ-9 Evidence:
+
+Without my meds I can be kinda unstable, I ended up breaking my hand because of it. All I seem to be doing is existing and that means I'm a burden on anyone who tries to help me and right now I'm dragging my partner down. I just need help figuring out what to do so I can stop being burdensome and be useful and have a purpose again.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness, worthlessness, and being a burden, which are indicative of severe depressive symptoms. The mention of instability and a past incident of self-harm further supports this classification.
+
+Classification Rationale:
+
+The presence of multiple symptoms related to feeling down, hopelessness, and self-worth, along with the indication of instability and a past injury linked to mental health issues, aligns with the criteria for severe depression.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or medication management, to address the severe symptoms and provide support in finding purpose and stability.

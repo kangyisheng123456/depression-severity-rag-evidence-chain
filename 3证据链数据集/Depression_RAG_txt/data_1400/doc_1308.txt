@@ -1,0 +1,27 @@
+====================
+Post ID: 1867
+Label: minimum
+====================
+
+
+Original Text:
+
+I don't know why this happened, but I use to have these really bad panic attacks up until about a decade ago. Since then I've been having what feels like one long one. For 9 years I've been in a constant state of panic. It's not as severe as the full blown ones but I'm always short of breath, jittery, with an increased heart rate, a bit warm and super aware of my surroundings. At times I feel like I'm one loud noise away from pulling a seizure or losing consciousness and if I take my mind off my breathing I would stop.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes being in a constant state of panic for 9 years, experiencing symptoms such as shortness of breath, jitteriness, increased heart rate, feeling warm, and heightened awareness of surroundings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'shortness of breath', '4': 'jittery, increased heart rate, feeling warm', '7': 'super aware of surroundings'}
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms as defined by the PHQ-9, such as loss of interest, feelings of hopelessness, or changes in appetite or sleep patterns. The symptoms described are more aligned with anxiety rather than depression.

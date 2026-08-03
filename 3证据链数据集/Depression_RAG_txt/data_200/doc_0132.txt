@@ -1,0 +1,27 @@
+====================
+Post ID: 198
+Label: minimum
+====================
+
+
+Original Text:
+
+She ended up relapsing on drugs and said that she hasn't had any feelings for me in months. She stopped taking her bipolar medications about a week before and was absolutely manic. Ended up she had not only relapsed but was cheating on me with a dealer, an ex, and was looking for couples on some hookup site(all things she's claimed on facebook) even though we were having sex at least daily. Then near the end of her manic state she decided she was moving to Colorado at the drop of a dime and left. This leaves me in Georgia staying at her mothers house without a vehicle.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation involving a partner's relapse into drug use, manic behavior, and infidelity, which may indicate emotional distress but does not explicitly mention depressive symptoms such as low mood, lack of interest, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. The focus is on the partner's manic behavior and relationship issues rather than the individual's own depressive experiences.

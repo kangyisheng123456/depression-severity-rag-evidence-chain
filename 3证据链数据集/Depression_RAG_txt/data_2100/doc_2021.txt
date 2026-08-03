@@ -1,0 +1,27 @@
+====================
+Post ID: 2020
+Label: 
+====================
+
+
+Original Text:
+
+I just told them I had too much anxiety and breaking up with my boyfriend made me really depressed. And that I didn't know what I'm going to do, maybe I'll find a job. So now I just stay home and go on my computer all day. I leave the house maybe twice a week. I have constant feelings about being useless and that I'd be better off dead.
+
+
+
+PHQ-9 Evidence:
+
+constant feelings about being useless and that I'd be better off dead
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of constant feelings of worthlessness and thoughts of being better off dead indicate significant depressive symptoms, aligning with the severe category.

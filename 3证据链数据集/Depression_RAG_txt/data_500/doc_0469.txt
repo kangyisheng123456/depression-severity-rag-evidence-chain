@@ -1,0 +1,27 @@
+====================
+Post ID: 721
+Label: moderate
+====================
+
+
+Original Text:
+
+I suffered a concussion a month ago and I noticed it really has provoked my anxiety to be scared about getting worse and it has even led to me getting depressed and thinking of harming myself I have been like this before, I have had anxiety but not to this level. I have felt better since the concussion has healed but I am worried I won't recover from my anxiety and I have been perscribed Celprix (Escitalopram) and unsure if I should take it. I kind of feel like I can recover from this by getter back to my routine and return to work. Anyone else been through a life changing injury and had some bad anxiety from it?
+
+
+
+PHQ-9 Evidence:
+
+I have been getting depressed and thinking of harming myself.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing depression and thoughts of self-harm, which are significant indicators of moderate to severe depression.

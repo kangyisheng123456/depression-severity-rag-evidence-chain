@@ -1,0 +1,27 @@
+====================
+Post ID: 1269
+Label: minimum
+====================
+
+
+Original Text:
+
+Someone I know has been compulsively chattering their teeth. They told me it started because they could feel their teeth wobble a little when they clenched their teeth together while feeling them with their finger (we all know this is just one of those weird tricks the teeth play on you) but it's become compulsive now. They told me they feel ill from it. They don't have any anxiety issues and the chattering is just a result of the above but I can see how it would become one. What can be done to make this go away?
+
+
+
+PHQ-9 Evidence:
+
+The individual is compulsively chattering their teeth and feels ill from it.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+
+
+
+Severity Reasoning:
+
+The evidence suggests a compulsive behavior but does not indicate the presence of depressive symptoms such as low mood, lack of interest, or other criteria outlined in the PHQ-9. The individual does not report feelings of sadness or hopelessness, which are key indicators of depression.

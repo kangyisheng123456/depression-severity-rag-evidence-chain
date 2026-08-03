@@ -1,0 +1,27 @@
+====================
+Post ID: 1409
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm soo lucky/blessed that I have parents with an open home to me so that I am able to do this but I can't keep going on like this. I feel afraid to work. I feel like less of a man because of this. I worry about my future and if I'll ever get stable ground. Sorry, I needed to put my thoughts into text.
+
+
+
+PHQ-9 Evidence:
+
+I feel afraid to work. I feel like less of a man because of this. I worry about my future and if I'll ever get stable ground.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of fear and inadequacy, which may indicate some level of distress, but does not provide evidence of more severe depressive symptoms such as persistent sadness, sleep disturbances, or self-harm thoughts.

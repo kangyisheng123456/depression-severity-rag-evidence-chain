@@ -1,0 +1,27 @@
+====================
+Post ID: 595
+Label: moderate
+====================
+
+
+Original Text:
+
+But the days leading up to the test were the worst. I couldn't sleep 2 nights in a row and had to call in sick to work. I had a near panic attack and was unable to eat much as i felt like throwing up. Before the test my hands were shaking and my heart was racing. I was really not in a state to drive.
+
+
+
+PHQ-9 Evidence:
+
+unable to sleep for 2 nights, feeling like throwing up, unable to eat much, hands shaking, heart racing
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '5': 'Poor appetite or overeating.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual reported significant sleep disturbances, loss of appetite, and physical symptoms of anxiety, which align with moderate depressive symptoms.

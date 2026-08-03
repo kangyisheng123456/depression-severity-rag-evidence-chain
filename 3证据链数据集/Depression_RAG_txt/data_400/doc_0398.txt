@@ -1,0 +1,27 @@
+====================
+Post ID: 626
+Label: severe
+====================
+
+
+Original Text:
+
+I did a few EMDR sessions, had great success, but also don't want to go through that again as I became severely depressed in the days following sessions. Anyone else sharing this feeling?? Like maybe sometimes its better/easier to not go to therapy and revisit everything and try to get ahold of it yourself? I definitely do have a skill set learned from my time in therapy that I feel I can rely on right now, but if I get worse I am not sure if just that is enough...though hopeful I will not get worse. Would appreciate your feedback whether you also share these feelings, or if you think it is better to return to therapy.
+
+
+
+PHQ-9 Evidence:
+
+severely depressed in the days following sessions
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing severe depression following therapy sessions, indicating significant emotional distress.

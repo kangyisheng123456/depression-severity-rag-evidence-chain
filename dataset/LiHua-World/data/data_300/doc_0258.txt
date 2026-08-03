@@ -1,0 +1,27 @@
+Post ID: 356
+
+Label: severe
+
+Original Text:
+
+But this time if she ordered me a shot, I gave it away. I'm one of the only friends left who will go out to eat or drink with her, and I don't want to do it anymore. I feel I am enabling her diseases and I feel extremely guilty. She is worrisomely thin, and I don't think she'll live another 5 years. I honestly think the only calories she retains are from alcohol.
+
+PHQ-9 Evidence:
+
+The text indicates feelings of guilt about enabling a friend's unhealthy behavior, concern for her health, and a sense of hopelessness regarding her future. These feelings suggest significant emotional distress.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': "Feeling guilty and hopeless about friend's health", '3': 'Not explicitly mentioned', '4': 'Feeling extremely guilty and concerned about enabling behavior', '5': "Concern about friend's worrisomely thin state", '6': 'Feeling like a failure in supporting friend', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': "Implied thoughts about friend's potential death"}
+
+Severity Reasoning:
+
+The text reflects significant emotional distress and concern for a friend's life, indicating severe depressive symptoms related to guilt and hopelessness.
+
+Classification Rationale:
+
+The presence of strong feelings of guilt, concern for a friend's health, and implied hopelessness aligns with the severe category of the PHQ-9, as it suggests a high level of emotional turmoil.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from a mental health professional, consider joining a support group for friends of individuals with substance use issues, and promote self-care practices to manage their own emotional well-being.

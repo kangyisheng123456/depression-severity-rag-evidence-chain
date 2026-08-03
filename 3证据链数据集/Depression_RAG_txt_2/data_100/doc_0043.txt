@@ -1,0 +1,27 @@
+Post ID: 1962
+
+Label: severe
+
+Original Text:
+
+The next couple of days have been mostly normal. A large group of my friends were visiting so I had a good time, but that episode made me slightly anxious every now and then. I have no prior history of anxiety disorder or mental illness. For all I know, this episode could have been anything or nothing, but I do remember feeling a strong sense of anxiety during the tram ride. At the time, I was attributing it to being a little paranoid on pot, so I wasn't concerned - until I started to lose my vision.
+
+PHQ-9 Evidence:
+
+The text indicates feelings of anxiety and a strong sense of anxiety during the tram ride, along with a mention of losing vision, which could suggest distress. However, it does not provide specific information on depressive symptoms as outlined in the PHQ-9.
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the text does not mention any of the nine depressive symptoms.
+
+Severity Reasoning:
+
+The known severity label is severe, but the provided text does not contain sufficient evidence of depressive symptoms to justify this classification based on the PHQ-9 criteria.
+
+Classification Rationale:
+
+The text primarily discusses anxiety and does not provide a complete PHQ-9 response. Therefore, it cannot be classified under the PHQ-9 severity levels without relevant depressive symptom evidence.
+
+Intervention Strategy:
+
+Encourage the individual to seek professional evaluation to address their anxiety and any potential underlying issues.

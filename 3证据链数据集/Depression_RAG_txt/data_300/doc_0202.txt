@@ -1,0 +1,27 @@
+====================
+Post ID: 317
+Label: minimum
+====================
+
+
+Original Text:
+
+The way he was acting was disproportional to the situation. He is yelling at me nonstop. We pulled into a store. He kept yelling mean things at me, to the point I was asking him to stop over and over,  telling him I didn't want it to escalate and to please go into the store. It all happened so fast.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation of conflict and distress but does not explicitly mention symptoms of depression such as low mood, lack of interest, or energy levels. The focus is on an external conflict rather than internal emotional states.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. The situation described involves conflict and distress but lacks indicators of depression such as persistent sadness, loss of interest, or energy depletion.

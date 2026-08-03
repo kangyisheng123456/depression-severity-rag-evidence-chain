@@ -1,0 +1,27 @@
+====================
+Post ID: 1134
+Label: minimum
+====================
+
+
+Original Text:
+
+I get home and go to bed and then struggle getting up in the morning. I’m trying so hard but I feel like I just can’t get it right. I feel stupid for literally everything I’ve done in life so far and the way I’ve gone about things. I’m terrified that letting this out will ruin me. I try so hard to pretend everything is ok and I just can’t anymore.
+
+
+
+PHQ-9 Evidence:
+
+struggle getting up in the morning, feel stupid for literally everything I’ve done in life, trying to pretend everything is ok and I just can’t anymore
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests some symptoms related to feeling bad about oneself and trouble with energy levels, but does not indicate a high frequency or severity of symptoms that would classify as mild or higher.

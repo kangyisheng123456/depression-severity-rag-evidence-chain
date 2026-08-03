@@ -1,0 +1,27 @@
+====================
+Post ID: 2796
+Label: minimum
+====================
+
+
+Original Text:
+
+This isn't my post, I have copied and pasted from a friend. It is about a small boy that lives in our neighborhood: On May 5th Brody was a very normal 2 year old boy. His parents took him to the doctor for what they thought was an ear infection. Shortly thereafter he was diagnosed with a very rare brain cancer and given 2 months to live.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation involving a small boy diagnosed with a rare brain cancer, but does not provide any specific symptoms related to depression or emotional distress experienced by the boy or his family.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because there are no indications of depressive symptoms in the provided text.

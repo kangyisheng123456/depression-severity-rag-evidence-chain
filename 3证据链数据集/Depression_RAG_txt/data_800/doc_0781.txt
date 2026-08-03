@@ -1,0 +1,27 @@
+====================
+Post ID: 1151
+Label: minimum
+====================
+
+
+Original Text:
+
+Stop! ", not being aware of what happens around her anymore. Apparently she also dissociates during this time and she doesn't remember anything afterwards. It breaks my heart to see this but it also kind of scares me. It's difficult to watch.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions dissociation and not being aware of what happens around her, which may indicate a lack of interest or pleasure in doing things, but does not provide sufficient evidence for other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things (implied by dissociation and lack of awareness).
+
+
+
+Severity Reasoning:
+
+The evidence suggests a minimal level of depressive symptoms, as it primarily indicates dissociation without additional symptoms such as persistent sadness, fatigue, or changes in sleep or appetite.

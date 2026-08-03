@@ -1,0 +1,27 @@
+====================
+Post ID: 1921
+Label: minimum
+====================
+
+
+Original Text:
+
+ I feel like I have no personality or sense of self, and my mind will take sudden turns every week or so. I can get sudden obsessions for things and then drop them and lose interest instantly, because my whole set of core values, ideas and principles changes constantly. And I've seen people saying that it's normal. I highly doubt it's normal to change so drastically and so quickly, because I have to accommodate to a new personality every single week, and it's disturbing. Actually, there were times when I changed from one day to the other and it's so disturbing because I didn't know what was happening to me...I just woke up feeling and being completely different, like something changed everything about me overnight.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of having no personality or sense of self, experiencing sudden changes in core values and interests, and feeling disturbed by these changes.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by losing interest instantly).', '2': 'Feeling down, depressed, or hopeless (implied by feeling disturbed).'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of disturbance and confusion regarding their identity and interests, but does not indicate persistent depressive symptoms or significant impairment in daily functioning.

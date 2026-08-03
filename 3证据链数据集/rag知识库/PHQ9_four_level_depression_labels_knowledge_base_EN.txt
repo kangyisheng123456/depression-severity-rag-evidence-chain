@@ -1,0 +1,88 @@
+PHQ-9 Four-Level Depression Severity Knowledge Base
+
+1. Purpose
+This knowledge base is designed to classify depression symptom severity based on PHQ-9 scoring and output one of four lowercase English labels:
+
+minimum
+mild
+moderate
+severe
+
+The PHQ-9 is a screening and symptom-severity measure. It must not be used as a standalone clinical diagnosis.
+
+2. Assessment Time Frame
+All symptoms should be evaluated based on how often they occurred during the past two weeks.
+
+3. PHQ-9 Symptom Items
+1. Little interest or pleasure in doing things.
+2. Feeling down, depressed, or hopeless.
+3. Trouble falling or staying asleep, sleeping too much, or waking too early.
+4. Feeling tired or having little energy.
+5. Poor appetite or overeating.
+6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+7. Trouble concentrating on things, such as reading or watching television.
+8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+4. Item Scoring
+Each item is scored according to symptom frequency during the past two weeks:
+
+0 = Not at all
+1 = Several days
+2 = More than half the days
+3 = Nearly every day
+
+The total PHQ-9 score ranges from 0 to 27.
+
+5. Four-Level Label Rules
+This knowledge base uses only the following four labels:
+
+Total score 0–4:
+label = minimum
+Meaning: None or minimal depressive symptoms.
+
+Total score 5–9:
+label = mild
+Meaning: Mild depressive symptoms.
+
+Total score 10–14:
+label = moderate
+Meaning: Moderate depressive symptoms.
+
+Total score 15–27:
+label = severe
+Meaning: Severe depressive symptoms.
+
+Note:
+To support a four-class classification task, the standard PHQ-9 categories “moderately severe” (15–19) and “severe” (20–27) are merged into a single label: severe.
+
+6. Output Requirements
+Return exactly one lowercase English label.
+
+Allowed outputs:
+
+minimum
+mild
+moderate
+severe
+
+Do not output explanations, scores, punctuation, or any additional text.
+
+Example output:
+
+mild
+
+7. Scoring Constraints
+1. A strict PHQ-9 score can only be calculated when frequency information is available for all nine items.
+2. Do not classify a person as moderate or severe based only on isolated words such as “sad,” “stressed,” or “insomnia.”
+3. Do not automatically treat ordinary sadness, temporary stress, relationship problems, grief, or short-term emotional distress as depression.
+4. If the input is free text rather than a complete PHQ-9 response, the result should be treated as an estimate based on available textual evidence, not as a formal PHQ-9 score or medical diagnosis.
+5. Do not assume that a symptom occurred “nearly every day” when frequency or duration is not stated.
+6. Any indication related to self-harm or death in Item 9 must be treated as an important safety signal. Risk assessment must not rely only on the total score and requires professional evaluation.
+7. PHQ-9 results are for screening and severity reference only. They do not replace clinical interviews, differential diagnosis, or professional medical judgment.
+
+8. Label Summary
+minimum = 0–4
+mild = 5–9
+moderate = 10–14
+severe = 15–27

@@ -1,0 +1,27 @@
+====================
+Post ID: 1953
+Label: minimum
+====================
+
+
+Original Text:
+
+Lightheadedness/flushed feeling, Burning in head and extremities, Dull Headaches (sometimes in back of head and radiates to front) Disassociation, Vision issues,
+
+
+
+PHQ-9 Evidence:
+
+Lightheadedness, flushed feeling, burning in head and extremities, dull headaches, disassociation, vision issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the symptoms listed do not correspond to the specific items in the PHQ-9 assessment.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating none or minimal depressive symptoms. The symptoms described do not align with the core depressive symptoms outlined in the PHQ-9.

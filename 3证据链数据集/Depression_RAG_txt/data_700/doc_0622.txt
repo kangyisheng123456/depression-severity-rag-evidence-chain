@@ -1,0 +1,27 @@
+====================
+Post ID: 919
+Label: severe
+====================
+
+
+Original Text:
+
+But I do not even think the therapist is supposed to actually care, she actually seems to, but I cannot understand it. I did not start therapy because I thought she would care, I started therapy because I jumped off a bridge 1 year ago and I have an 18 and 21 year old brother and sister who are too young to process a suicide, it would be wrong, so therapy is the thing I figured. Now I feel like it is all that I live for, a part of me really likes how kindly she is. But another part of me feels tied down these days, I am getting tired of this town and want to pick up my pack and go on down that open road just as I have 16 times in these past 15 years and she is the only reason I don't.
+
+
+
+PHQ-9 Evidence:
+
+Jumped off a bridge 1 year ago, feelings of being tied down, getting tired of the town, reliance on therapy, and the impact of suicide on siblings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual has a history of a suicide attempt, indicating severe distress and potential risk of self-harm. Feelings of hopelessness and being tied down further contribute to the severity of symptoms.

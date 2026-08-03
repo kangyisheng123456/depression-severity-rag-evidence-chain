@@ -1,0 +1,27 @@
+Post ID: 780
+
+Label: moderate
+
+Original Text:
+
+I get intrusive memories, that are really hard to get out of my head, sometimes I actually flashback like I'm there. I have nightmares that replay old memories of me as a child, or sometimes of just her face. But it doesn't happen everyday. This is the first time I've really thought about frequency, I'll catch myself actively trying to avoid thinking about certain things. I stay away from where I used to live with her, every time I go to that town I have a panic attack.
+
+PHQ-9 Evidence:
+
+Intrusive memories, flashbacks, nightmares, avoidance of certain thoughts and places, panic attacks.
+
+PHQ-9 Symptom Mapping:
+
+1, 2, 3, 7, 9
+
+Severity Reasoning:
+
+The presence of intrusive memories, flashbacks, and nightmares indicates significant distress and impairment, aligning with moderate depressive symptoms. The avoidance behavior and panic attacks further support this classification.
+
+Classification Rationale:
+
+The symptoms described suggest a level of distress that is more than mild but does not reach the threshold for severe, as there is no indication of persistent self-harm thoughts or severe functional impairment.
+
+Intervention Strategy:
+
+Consider cognitive-behavioral therapy (CBT) to address intrusive thoughts and develop coping strategies for panic attacks.

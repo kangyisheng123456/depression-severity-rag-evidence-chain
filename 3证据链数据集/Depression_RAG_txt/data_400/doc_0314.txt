@@ -1,0 +1,27 @@
+====================
+Post ID: 492
+Label: moderate
+====================
+
+
+Original Text:
+
+So I have been suffering from chronic anxiety for eight years.The kind where you feel some enemy is breathing down on your neck always.I don't want to get into the details of this matter because it's is very personal. But from the beginning of this anxiety my breathing got messed up. Like I was alternating my breathing between hyperventilation and shallow breathing through out the day for all these years. During these last five years I have suffered bone TB, now stomach gastritis for three years,also found out I have recurring kidney stones in my left kidney.Before all this begun I was relatively healthy without any complicated disease like  bone tb or stomach gastritis. So it seems to me this long chronic anxiety and the resulting hyperventilation and shallow breathing and high blood pressure did make my immune system rather weak or damaged.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates chronic anxiety, which can be associated with feelings of being overwhelmed and may lead to depressive symptoms. The individual describes a long history of anxiety, breathing issues, and health complications, which may contribute to feelings of hopelessness or low energy, though these are not explicitly stated.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Implied feelings of hopelessness due to chronic anxiety and health issues.', '3': 'Breathing issues may suggest trouble sleeping or resting.', '4': 'Implied low energy due to chronic health problems.', '5': 'Not explicitly mentioned.', '6': 'Implied feelings of failure due to health complications.', '7': 'Not explicitly mentioned.', '8': 'Not explicitly mentioned.', '9': 'No explicit mention of self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The individual has chronic anxiety and multiple health issues, which can lead to moderate depressive symptoms. While not all PHQ-9 items are explicitly mentioned, the context suggests a significant impact on mental health.

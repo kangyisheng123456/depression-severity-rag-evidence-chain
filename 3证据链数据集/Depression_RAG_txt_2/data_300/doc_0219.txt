@@ -1,0 +1,27 @@
+Post ID: 1478
+
+Label: moderate
+
+Original Text:
+
+I tried explaining this to her, but she said I should have redone it and she would never have turned something like that into her boss. When she asked me to work on it, she asked for information. Not a full spreadsheet of detailed numbers or anything. During this meeting, I got very anxious, told her I was anxious, and actually started crying. (Typical reaction when I don't have control over things and my anxiety jumps.)
+
+PHQ-9 Evidence:
+
+I got very anxious, told her I was anxious, and actually started crying.
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'anxiety (trouble falling or staying asleep, sleeping too much, or waking too early)', '4': 'feeling tired or having little energy (crying can indicate emotional exhaustion)', '9': 'thoughts of hurting yourself (crying may indicate distress, but no explicit mention of self-harm)'}
+
+Severity Reasoning:
+
+The individual expressed significant anxiety and emotional distress, leading to crying during a stressful situation, which suggests moderate depressive symptoms.
+
+Classification Rationale:
+
+The presence of anxiety and emotional distress aligns with moderate severity, as the individual is experiencing notable symptoms that impact their functioning.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from a mental health professional to address anxiety and emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 283
+Label: minimum
+====================
+
+
+Original Text:
+
+Above all else he made me feel not that I owed him for such affections. He made me feel worth something, that I was important and beautiful. He gave me back my soul and so very much more until I married him. I know this story might not be what you want to read – I didn’t fight the good fight by myself. Nor did I find my self-worth by myself – well I did in a way, but my friend, my love and eventually my husband held my hand with every shaky step I took.
+
+
+
+PHQ-9 Evidence:
+
+The text reflects feelings of worth and importance, indicating a positive self-perception and support from a partner, with no mention of depressive symptoms such as sadness, hopelessness, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms or negative feelings associated with the PHQ-9 items. Instead, it emphasizes positive emotions and support.

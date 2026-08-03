@@ -1,0 +1,27 @@
+====================
+Post ID: 923
+Label: minimum
+====================
+
+
+Original Text:
+
+Fun fact: <name> helped me out a bit a few years ago through Twitter. You can check his tweets with/about me around July/Aug of 2014. (I deleted my Twitter account since, but just signed up again.) <name> paid for a month of weekly, remote sessions with a popular, West Coast therapist. That brilliant therapist is the only one I've ever clicked with, before or since.
+
+
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or experiences related to the PHQ-9 items. It discusses a positive interaction with a therapist and does not mention feelings of sadness, hopelessness, or any other symptoms of depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or related experiences in the text supports a classification of 'minimum'.

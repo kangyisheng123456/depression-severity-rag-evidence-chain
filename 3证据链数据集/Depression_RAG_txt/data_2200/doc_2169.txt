@@ -1,0 +1,27 @@
+====================
+Post ID: 2165
+Label: 
+====================
+
+
+Original Text:
+
+For the rest of the 7 years, I’ve received different forms of violent punishments. I don’t want to get into it but they involved sharp objects, attempts to drown me, paddling, etc. I was generally OK growing up, didn’t think about the abuse a lot, but friends started noticing strange behaviors and phobias that I cannot hide. Now at 30 years old I went to a therapist. I found out that my behaviors are probably caused by suppressing my memories and not finding proper closure from the incident because it’s as if I’m still taking the blame for an abuse that was done to me.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions strange behaviors and phobias that friends have noticed, indicating potential issues with concentration and emotional regulation. They also express feelings of blame related to past abuse, which may relate to feelings of worthlessness or self-blame.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Implied feelings of blame and emotional distress related to past abuse.', '3': 'Not explicitly mentioned.', '4': 'Indicated by the mention of strange behaviors and phobias.', '5': 'Not explicitly mentioned.', '6': 'Implied feelings of worthlessness or self-blame.', '7': 'Indicated by strange behaviors and phobias.', '8': 'Not explicitly mentioned.', '9': 'Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits signs of mild depressive symptoms through feelings of blame and emotional distress, as well as noticeable changes in behavior that have been observed by others. However, there is no indication of severe symptoms such as persistent thoughts of self-harm or significant impairment in daily functioning.

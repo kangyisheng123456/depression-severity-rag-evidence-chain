@@ -1,0 +1,27 @@
+====================
+Post ID: 2109
+Label: 
+====================
+
+
+Original Text:
+
+Last few weeks I’ve overcome some serious issues and I was traveling most the time and it helped me a lot. But now that I’m home I’m falling back to my old self I’m isolating myself in my house. I barely go out again I can’t even manage to get myself a haircut and I don’t want fall back in this hole again. I picked myself up and going falling back can someone help me.
+
+
+
+PHQ-9 Evidence:
+
+isolating myself in my house, barely go out, don't want to fall back in this hole
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'isolation', '4': 'feeling tired or having little energy', '7': 'trouble concentrating on things'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of isolation and difficulty in managing daily activities, which aligns with moderate depressive symptoms.

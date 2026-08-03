@@ -1,0 +1,27 @@
+====================
+Post ID: 2755
+Label: moderate
+====================
+
+
+Original Text:
+
+Don't get me wrong, I know that this drug causes problems with cognition, but I wonder it helps with the cognition symptoms of my anxiety disorder. I quit my antidepressant and my Pregabalin  a few weeks ago. I did OK during that time, besides that I have the feeling, that my anxiety worsend (not my depression) and with that my cognition. I have now the plan to focus more on the anxiety with the meds. I also think that Pregabalin is a quiet good drug for that, but I was questioning how it will affect my cognition (because I startet studying) and want to hear your experiences guys.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports worsened anxiety and cognition after quitting their antidepressant and Pregabalin, indicating a potential impact on their mental health.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless (implied by worsened anxiety and cognition)', '7': 'Trouble concentrating on things, such as reading or watching television (implied by cognition issues)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses concerns about worsened anxiety and cognitive symptoms, which suggests moderate distress but does not indicate severe symptoms or suicidal thoughts.

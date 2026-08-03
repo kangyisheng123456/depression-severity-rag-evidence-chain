@@ -1,0 +1,27 @@
+====================
+Post ID: 2564
+Label: 
+====================
+
+
+Original Text:
+
+An app made sense for this, since so many people have a phone. But sometimes a solution can raise more problems! If we had an app that says "domestic violence escape plan," and if the abuser checks the user's phone, that's even worse than a paper form. So here's the solution we came up with: the app is ostensibly a "quote of the day" app, just like so many others. You open it up and it just looks like any other, with inspirational quotes (carefully chosen to be relevant without appearing relevant, by the way).
+
+
+
+PHQ-9 Evidence:
+
+The text discusses the potential risks of using an app for domestic violence escape plans, indicating a level of concern and stress related to safety, but does not explicitly mention any depressive symptoms or feelings of sadness, hopelessness, or other criteria from the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of explicit depressive symptoms or feelings suggests that the individual is not experiencing any significant depressive symptoms at this time.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2741
+Label: moderate
+====================
+
+
+Original Text:
+
+I cried for hours and at one point, something came over me and just slammed my head into my bathroom door. Sadly, since I'm in a dorm, it's a shitty hallow core door and it broke bad and now there is a hole that I have to figure out how to fix. It's a $100 fine if I can't figure out what to do with it so that's just compounding on the already existing stress. I have $3 to my name right now, I luckily get paid Friday so I will be able to pay for my car, but I'm still left with only $100 for 2 weeks and I have to figure out how to pay for my textbook for my night class. It's a mess and I don't know what to do right now.
+
+
+
+PHQ-9 Evidence:
+
+Cried for hours, slammed head into bathroom door, feeling of being overwhelmed by stress, financial difficulties.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by crying for hours and feeling overwhelmed)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by being overwhelmed and stressed)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied by financial difficulties and stress about the door)', '7': 'Trouble concentrating on things (implied by being overwhelmed and stressed)', '8': 'Moving or speaking so slowly or being unusually fidgety (implied by the act of slamming head into the door)', '9': 'Thoughts of hurting yourself (implied by slamming head into the door)'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits several symptoms indicative of moderate depression, including feelings of hopelessness, overwhelming stress, and self-harm behavior.

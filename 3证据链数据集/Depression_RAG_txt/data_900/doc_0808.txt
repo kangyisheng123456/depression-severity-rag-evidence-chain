@@ -1,0 +1,27 @@
+====================
+Post ID: 1190
+Label: severe
+====================
+
+
+Original Text:
+
+I've been trying to remain hopeful that these symptoms won't really start improving until 6-8 weeks like the first time I took it to relieve depression. It doesn't help that after looking up SSRI withdrawal online, I've read reinstating might not work the longer I'm off it and it's recommended to take a very low dose in order to alleviate symptoms. This is leaving me worried since I've stopped for a month and took a higher dosage than I last left off. It doesn't say what happens if I happen to take a high dosage, so I'm worried I'm making things worse by continuing with this high dosage and I have no idea what to do right now. I feel very messed up and I'm scared these withdrawal symptoms will never go away or may become permanent.
+
+
+
+PHQ-9 Evidence:
+
+Feeling very messed up, scared that withdrawal symptoms will never go away or may become permanent.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress and fear regarding their mental state and withdrawal symptoms, indicating a high level of emotional turmoil and potential self-harm thoughts.

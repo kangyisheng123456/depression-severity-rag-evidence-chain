@@ -1,0 +1,27 @@
+====================
+Post ID: 1256
+Label: minimum
+====================
+
+
+Original Text:
+
+He broke up with me, accused me of lying about my cousin, saying he never heard of her despite the fact he has. I ended up sleeping with my friend that night. Then there was the issue with him threatening to hide my belongings with an unnamed friend. I wouldn't get to know who. A whole bunch of crazy ensued.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a breakup and subsequent actions, but does not explicitly mention symptoms of depression such as persistent sadness, loss of interest, or changes in sleep or appetite. The mention of 'crazy ensued' suggests emotional distress but lacks specific depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items can be directly mapped to the text as it does not provide clear evidence of depressive symptoms.
+
+
+
+Severity Reasoning:
+
+The absence of clear depressive symptoms in the text supports a classification of 'minimum' severity. The emotional distress described does not meet the criteria for mild or higher severity.

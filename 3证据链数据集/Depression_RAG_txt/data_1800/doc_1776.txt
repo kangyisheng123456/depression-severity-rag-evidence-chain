@@ -1,0 +1,27 @@
+====================
+Post ID: 2505
+Label: minimum
+====================
+
+
+Original Text:
+
+The fact I let it get so out of hand is embarrassing. I receive no unemployment benefits, have no money and my self worth is in the dumps. I am ok on food for now and a somewhat stable location. I'd be over the moon if any number of individuals would grant me the essentials within my amazon wish-list that I am sharing in my post, it'd lift my spirits, bolster my self-esteem and will to move forward and I wouldn't repel people. What I haven't listed I don't need.
+
+
+
+PHQ-9 Evidence:
+
+self worth is in the dumps
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of low self-worth and embarrassment, which align with mild depressive symptoms. However, there are no indications of more severe symptoms such as persistent sadness, significant energy loss, or self-harm thoughts.

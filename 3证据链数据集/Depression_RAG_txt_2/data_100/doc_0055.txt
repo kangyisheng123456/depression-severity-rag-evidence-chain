@@ -1,0 +1,27 @@
+Post ID: 916
+
+Label: minimum
+
+Original Text:
+
+Again, I worry they'll say that if I'm sexually active, I should be able to do this just fine. -Could I get them to only not leave the room or open the door where someone walking by could see me? -Could I ask them to tell me everything as they're doing it? So I'm somewhat prepared for everything? -Could I get them to stop if I need it?
+
+PHQ-9 Evidence:
+
+The text expresses worry and anxiety about being sexually active and concerns about communication and boundaries during that experience.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The text does not indicate the presence of significant depressive symptoms, as it primarily reflects anxiety and concerns rather than feelings of depression or hopelessness.
+
+Classification Rationale:
+
+Given the absence of clear depressive symptoms and the focus on anxiety-related worries, a minimum severity label is appropriate.
+
+Intervention Strategy:
+
+Encourage open communication about feelings and concerns, and consider seeking support from a mental health professional if anxiety persists.

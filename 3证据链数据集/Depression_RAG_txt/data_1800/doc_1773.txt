@@ -1,0 +1,27 @@
+====================
+Post ID: 2509
+Label: mild
+====================
+
+
+Original Text:
+
+I have therapy, I'm on medication. It's so hard to just get through a week without thinking of him and now I can't stop picturing his stupid face. I want to crawl into a hole and just cry and scream. It sucks even more because I won't be able to see my therapist this week because of the 4th of July holiday. I'm so shaken up over this.
+
+
+
+PHQ-9 Evidence:
+
+I want to crawl into a hole and just cry and scream. I'm so shaken up over this.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of wanting to cry and scream, indicating emotional distress and a sense of hopelessness, which aligns with mild depressive symptoms.

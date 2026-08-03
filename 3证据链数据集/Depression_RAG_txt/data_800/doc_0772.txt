@@ -1,0 +1,27 @@
+====================
+Post ID: 1144
+Label: minimum
+====================
+
+
+Original Text:
+
+By the fourth infusion, I was able to sleep through the night, and only got a mild feeling of anxiety when talking or thinking about it. Today, while leaving my psychologist's office, I saw someone get hit by a car. It was not pretty. He died. Right as I'm starting to move past one, another happens.
+
+
+
+PHQ-9 Evidence:
+
+mild feeling of anxiety when talking or thinking about it
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 3: Trouble falling or staying asleep, sleeping too much, or waking too early
+
+
+
+Severity Reasoning:
+
+The evidence indicates a mild feeling of anxiety, which suggests minimal depressive symptoms rather than moderate or severe symptoms.

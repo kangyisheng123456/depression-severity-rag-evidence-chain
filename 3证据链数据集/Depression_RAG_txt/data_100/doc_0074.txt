@@ -1,0 +1,27 @@
+====================
+Post ID: 116
+Label: minimum
+====================
+
+
+Original Text:
+
+It’s why I was okay with paying so much rent for them in the first place. But I don’t have a job anymore. I’m trying to get one again, but I have historically had a hard time finding employment. I have my own rent and bills to pay. I need to get into therapy, and I want to go back to school someday.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a lack of employment and financial stress, which may contribute to feelings of anxiety or distress, but does not explicitly mention depressive symptoms such as low mood, loss of interest, or other PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Implied through financial stress and job loss', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of depressive symptoms as defined by the PHQ-9. While there are stressors mentioned, they do not meet the criteria for mild depressive symptoms.

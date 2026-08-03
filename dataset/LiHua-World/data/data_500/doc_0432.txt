@@ -1,0 +1,27 @@
+Post ID: 2224
+
+Label: mild
+
+Original Text:
+
+Yet my job requires me to always be reachable and the staff under me always ask me to help them, but I can't even help myself. I'm torn between wanting to be alone, wanting to reach out for help, talking to people just so I can yell and push them away. I don't know what to do. That's a lie, I think I do but I don't want to. Any effort is exhausting and I can't bring myself to fix it.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being overwhelmed and exhausted by their job responsibilities, indicating a lack of energy and difficulty in helping themselves. They also mention wanting to be alone and feeling torn about reaching out for help, which suggests feelings of hopelessness and possibly low self-worth.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '4': 'Feeling tired or having little energy.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The text indicates mild depressive symptoms, as the individual expresses feelings of being overwhelmed and exhausted, along with a desire to isolate themselves and feelings of hopelessness. However, there is no indication of severe symptoms such as persistent thoughts of self-harm or significant impairment in daily functioning.
+
+Classification Rationale:
+
+The presence of several symptoms, including low energy, feelings of hopelessness, and self-doubt, aligns with the criteria for mild depression. The individual is experiencing distress but does not exhibit the more severe symptoms that would warrant a higher classification.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from a mental health professional, explore coping strategies for managing stress, and consider small, manageable steps to improve their situation.

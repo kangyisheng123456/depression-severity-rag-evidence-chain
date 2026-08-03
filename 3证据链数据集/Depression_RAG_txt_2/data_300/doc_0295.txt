@@ -1,0 +1,27 @@
+Post ID: 1964
+
+Label: mild
+
+Original Text:
+
+And he got angry at me. He was yelling at me about how it was an accident he just forgot and all I do is bitch. When we got to the store we didn't even go in because he said I ruined his mood or whatever and we just went home. I cried all day. I just can't do it anymore and I'm so depressed and I'm so scared that I will end up going back to him.
+
+PHQ-9 Evidence:
+
+Cried all day, feeling depressed, feeling scared about the future.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 4: Feeling tired or having little energy. Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by feeling scared about going back to him).
+
+Severity Reasoning:
+
+The individual expresses feelings of depression and fear, indicating emotional distress, but does not report the frequency of these symptoms in a way that suggests moderate or severe depression.
+
+Classification Rationale:
+
+The evidence suggests mild depressive symptoms due to the expression of sadness and fear without a clear indication of more severe symptoms or frequency.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from friends, family, or a mental health professional to discuss their feelings and explore coping strategies.

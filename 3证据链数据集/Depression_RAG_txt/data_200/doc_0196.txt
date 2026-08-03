@@ -1,0 +1,27 @@
+====================
+Post ID: 319
+Label: minimum
+====================
+
+
+Original Text:
+
+We are 21 now, both turning 22 next month. It started off as friendly catching up, but things have gotten more romantic and we have been hanging out a lot more. I wasn’t sure we could ever be together again, but I no longer have feelings of sadness or resentment regarding what he did to me. I have noticed by the way he carries himself now, he has definitely matured. I guess I just want to know when or if I should tell him I hooked up with his friends?
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a lack of feelings of sadness or resentment, suggesting minimal depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses no feelings of sadness or resentment, indicating a lack of depressive symptoms.

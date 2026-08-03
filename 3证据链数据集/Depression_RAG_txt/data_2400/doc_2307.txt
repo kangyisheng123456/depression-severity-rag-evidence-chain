@@ -1,0 +1,27 @@
+====================
+Post ID: 2305
+Label: 
+====================
+
+
+Original Text:
+
+He became depressed and gained a lot of weight, which makes him even more insecure about his looks. He also dropped out of university but now has come back to finish his degree. About me, I’m 21 years old, already graduated from college and now working a part time job but my goal is to become a flight attendant. I’m 162cm tall and weight 49kg, so I think it’s safe to say that I look fit. I also have a good looking face, I’m quite popular at my workplace among my coworkers and customers.
+
+
+
+PHQ-9 Evidence:
+
+He became depressed and gained a lot of weight, which makes him even more insecure about his looks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '5': 'Poor appetite or overeating.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of depression and insecurity, which are indicative of depressive symptoms. However, there is no indication of the frequency or duration of these symptoms, and other aspects of their life suggest a level of functioning that does not meet the criteria for mild or higher severity.

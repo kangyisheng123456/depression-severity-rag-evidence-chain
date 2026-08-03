@@ -1,0 +1,27 @@
+====================
+Post ID: 793
+Label: minimum
+====================
+
+
+Original Text:
+
+I cant do a push up. My arms are almost useless. I need to get surgery, but my parents aren't exactly in the picture and can't support me while I take time off of work to get the surgery. Would I be able to qualify for disability to be able to support myself so that I can get surgery? if not, what kind of options do I have?
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms as defined by the PHQ-9 items. It discusses physical limitations and concerns about surgery and support but does not mention feelings of sadness, hopelessness, or other emotional symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are applicable based on the provided text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'. There are no indications of low interest, feelings of hopelessness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.

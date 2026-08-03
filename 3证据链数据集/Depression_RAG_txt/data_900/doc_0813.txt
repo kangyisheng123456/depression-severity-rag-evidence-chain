@@ -1,0 +1,27 @@
+====================
+Post ID: 1194
+Label: severe
+====================
+
+
+Original Text:
+
+I can't be in an abusive relationship, but I find my brain trying to rationalize this. To expand a little more, this incident happened just a week after we had a huge fight over my depression, which he doesn't seem to understand completely. I've been stuck in a depressive episode for the greater part of a year, despite medication changes and weekly therapy sessions. I've been suicidal for quite some time now and he knows that, but last week he actually told me "maybe you should just kill yourself." So, in light of that happening very recently, I'm in a very dark place right now.
+
+
+
+PHQ-9 Evidence:
+
+stuck in a depressive episode for the greater part of a year, been suicidal for quite some time, in a very dark place right now
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual has reported being in a depressive episode for an extended period, experiencing suicidal thoughts, and feeling in a dark place, which indicates severe depressive symptoms.

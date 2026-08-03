@@ -1,0 +1,27 @@
+Post ID: 2713
+
+Label: minimum
+
+Original Text:
+
+So I am okay at making short-term acquaintances, but can't seem to make friends beyond professional relationships, polite greetings, small-talk, etc. I'm sure it's because I have no practice at making friends and the history of relationships I have had feel laced with feelings of betrayal - so maybe I'm self-sabotaging a little bit. But gosh, I would like someone to talk to about day to day life, hopes, worries, goals, etc. Also, I have an eleven year old son for whom I would like to model some more healthy platonic relationships. I work in a field that requires little one-on-one contact, rely on walking/public transportation, and have a busy schedule with kids activities, work, community meetings, so those factors make it extra hard.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of difficulty in forming friendships and mentions feelings of betrayal in past relationships, indicating potential emotional distress. However, there are no explicit symptoms of depression such as persistent sadness, loss of interest, or changes in sleep or appetite.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things - implied by the desire for friendships but difficulty in achieving them.', '2': 'Feeling down, depressed, or hopeless - implied by feelings of betrayal and self-sabotage.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early - not mentioned.', '4': 'Feeling tired or having little energy - not mentioned.', '5': 'Poor appetite or overeating - not mentioned.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down - implied by self-sabotaging behavior.', '7': 'Trouble concentrating on things, such as reading or watching television - not mentioned.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless - not mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way - not mentioned.'}
+
+Severity Reasoning:
+
+The individual expresses some emotional distress related to relationships but does not report significant depressive symptoms that would indicate a higher severity level. The feelings described do not meet the criteria for moderate or severe depression.
+
+Classification Rationale:
+
+Given the lack of explicit symptoms and the overall tone of the text, the classification of 'minimum' is appropriate as it reflects the absence of significant depressive symptoms.
+
+Intervention Strategy:
+
+Encourage the individual to engage in social activities or support groups to build friendships and improve social skills, while also considering professional support if feelings of betrayal and self-sabotage persist.

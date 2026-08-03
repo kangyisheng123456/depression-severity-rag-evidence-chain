@@ -1,0 +1,27 @@
+====================
+Post ID: 284
+Label: moderate
+====================
+
+
+Original Text:
+
+I laid there terrified not knowing what was going to happen. Not knowing when, or if, it was going to stop I was fighting back tears because I knew I had to keep trying to out smart him in order to protect myself and make Erik stop attacking me. When I fell onto the futon I landed on Erik's new hat that he bought when he was out earlier that day. As another tactic to calm Erik down, I asked Erik if he could show me his new hat. He stood there angry for a few seconds before answering yes.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of terror, anxiety, and emotional distress while trying to protect oneself from an aggressive individual. The mention of fighting back tears indicates a struggle with overwhelming emotions, which aligns with depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress and fear, which suggests a level of impairment consistent with moderate depression. The intensity of the feelings described indicates that the individual is experiencing more than just mild symptoms.

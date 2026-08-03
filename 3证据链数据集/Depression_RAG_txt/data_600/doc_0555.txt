@@ -1,0 +1,27 @@
+====================
+Post ID: 825
+Label: minimum
+====================
+
+
+Original Text:
+
+Good news is that my application for public housing was accepted. Bad news is that it will take up to six months for anything to open up for me. More bad news is that I didn’t know until today that my friend had to report me living with her to her landlady as soon as possible, and because she waited so long I am an unauthorized guest. So I have to be out today. I think I have a place to go, but I just feel like I’ve sort of hit a wall.
+
+
+
+PHQ-9 Evidence:
+
+I just feel like I’ve sort of hit a wall.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The text indicates a feeling of being stuck or overwhelmed, which may suggest mild depressive symptoms, but does not provide sufficient evidence for more severe classifications.

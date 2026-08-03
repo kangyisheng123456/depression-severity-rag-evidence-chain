@@ -1,0 +1,27 @@
+====================
+Post ID: 832
+Label: minimum
+====================
+
+
+Original Text:
+
+If you intervene he will stoop down to the lowest level cursing his sons out with the worst imaginable. First the obvious question, is this domestic abuse? Domestic violence? Am I imagining this or blowing it out of proportion? I'm in Canada, are there any legal avenues we can use to end this?
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide specific symptoms related to depression as defined by the PHQ-9. It discusses concerns about domestic abuse and legal avenues, but does not mention feelings of sadness, loss of interest, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression as outlined in the PHQ-9 indicates that there are no depressive symptoms present.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2450
+Label: 
+====================
+
+
+Original Text:
+
+They work together and I found out from a mutual friend that they're on a project together and I'm having difficulty handling it. ​ I am seeing a therapist. I am practicing self help. But this sort of thing is affecting me immensely.
+
+
+
+PHQ-9 Evidence:
+
+Having difficulty handling the situation with their coworkers and feeling immensely affected by it.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Difficulty handling the situation may relate to little interest or pleasure in doing things.', '7': 'Difficulty handling the situation may relate to trouble concentrating on things.'}
+
+
+
+Severity Reasoning:
+
+The individual is experiencing emotional distress related to a specific situation but does not report pervasive depressive symptoms or a significant impact on daily functioning.

@@ -1,0 +1,27 @@
+====================
+Post ID: 505
+Label: minimum
+====================
+
+
+Original Text:
+
+Their plan is so bad that some days I want to go out and be homeless on my own, with my own plan but I feel that it would be a bad decision to be on the streets. We've stayed at a couple of relatives places but my mom always messes it up (she's r/raisedbynarcissists material) so we left the first time (her brother) but the second time (her sister) we got kicked out. This was mostly a rant but I'd like some advice - any advice would be nice. Tell me I'm not crazy for wanting to leave California. Should I even try to convince them?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of wanting to be homeless and frustration with family dynamics, but does not indicate persistent depressive symptoms such as low mood, lack of interest, or energy loss over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied feeling of frustration and hopelessness about the situation, but not explicitly stated as feeling down or depressed.', '3': 'Not mentioned', '4': 'Implied feeling of tiredness due to stressful family situations, but not explicitly stated.', '5': 'Not mentioned', '6': 'Implied feelings of inadequacy regarding family dynamics, but not explicitly stated.', '7': 'Not mentioned', '8': 'Implied restlessness or agitation about the situation, but not explicitly stated.', '9': 'Implied thoughts of wanting to escape the current situation, but not explicitly stated as self-harm or suicidal ideation.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of persistent depressive symptoms as defined by the PHQ-9. While there are expressions of frustration and a desire to escape, these do not meet the criteria for mild depression.

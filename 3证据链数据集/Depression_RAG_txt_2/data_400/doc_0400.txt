@@ -1,0 +1,27 @@
+Post ID: 2226
+
+Label: minimum
+
+Original Text:
+
+Hello lovely people! I'm looking for anyone who is interested in taking a 10 minute survey, with the chance to win a £100 (or equivalent) Amazon voucher. You need to be over 18, speak English as a first language, and be able to listen to some audio files and select matching pictures. I've been told it's fun to do! Anyone who enters will be really helping me as I try to progress my research into language and meaning.
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or feelings of sadness, hopelessness, or any other related issues. It is focused on a survey invitation and research.
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or related feelings in the text supports a classification of minimum severity.
+
+Classification Rationale:
+
+Since there are no indications of depressive symptoms, the label of minimum is appropriate as it reflects the lack of any significant emotional distress.
+
+Intervention Strategy:
+
+No intervention is necessary as there are no symptoms indicating depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1535
+Label: moderate
+====================
+
+
+Original Text:
+
+So my roommate recently moved out and our apartment is pretty empty and ever since she moved out i’ve had the worst anxiety attacks and have been kinda depending on my boyfriend and spending time with him to distract me but he works night and that’s when my anxiety is the absolute WORST. everything flutters through my head. like i think i’m annoying him by asking him to spend so much time with me?? (he’s never expressed this. he’s actually expressed the complete opposite which is nice) but i feel like i’m being too clingy and too annoying leading me to want to spend some alone time in my apartment but my apartment just makes me more sad because i’m alone and i feel useless like no one care???
+
+
+
+PHQ-9 Evidence:
+
+The individual experiences anxiety attacks, feelings of sadness when alone, and a sense of uselessness. They express concerns about being annoying to their boyfriend and feeling like no one cares.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by feeling sad and useless).', '2': 'Feeling down, depressed, or hopeless (expressed as feeling sad and useless).', '4': 'Feeling tired or having little energy (implied by the overall sense of being overwhelmed and anxious).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by anxiety attacks).'}
+
+
+
+Severity Reasoning:
+
+The individual reports multiple symptoms that indicate moderate depressive symptoms, including feelings of sadness, anxiety, and concerns about their self-worth.

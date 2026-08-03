@@ -1,0 +1,27 @@
+====================
+Post ID: 1235
+Label: mild
+====================
+
+
+Original Text:
+
+I've been trying to avoid social media because I know how anxiety provoking it can be for me. I joined it ultimately because I thought it would make me feel more connected to people. It kind of does, which I'm okay with. But of course, now I'm looking at everyone's highlight reels and friend count (which I'm especially envious of) and I can't help but feel like crap. My social life came to a standstill in my early 20s when I compartmentalized all facets of my life, ensuring the people I knew never intermingled.
+
+
+
+PHQ-9 Evidence:
+
+Feeling envious of others' social lives and feeling like crap due to social media.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of envy and sadness related to social media, indicating mild depressive symptoms.

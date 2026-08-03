@@ -1,0 +1,27 @@
+Post ID: 1890
+
+Label: severe
+
+Original Text:
+
+I don't know what to do with myself ! At times I feel like just killing myself. but I have been thinking that for a couple of years now so thats not happening. .  About a month ago I chose to go homeless because I was stuck.
+
+PHQ-9 Evidence:
+
+At times I feel like just killing myself. I have been thinking that for a couple of years now.
+
+PHQ-9 Symptom Mapping:
+
+{'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses persistent thoughts of self-harm, which is a significant indicator of severe depression.
+
+Classification Rationale:
+
+The presence of self-harm thoughts, especially when mentioned over a prolonged period, aligns with the criteria for severe depression as per the PHQ-9 framework.
+
+Intervention Strategy:
+
+Immediate professional evaluation and support are recommended due to the expressed thoughts of self-harm.

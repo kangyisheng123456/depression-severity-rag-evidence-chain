@@ -1,0 +1,27 @@
+====================
+Post ID: 530
+Label: moderate
+====================
+
+
+Original Text:
+
+I hate that I am this way--I have a normal job, but all that has rotted away because out of the past 2 years, I spent 7 of those months in various hospitals and treatment using FMLA unpaid. I have so many fucking medical bills sitting in collections. I still have my job thanks to FMLA, but I am a rotting piece of shit living life minute by minute, losing a war against addiction and depression and anxiety. But...I somehow manage to "look fine" and I look like I should be thriving on paper. I feel like such a fraud, but I swear I am not trying to take advantage of the system or anything.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of worthlessness ('I feel like such a fraud'), struggles with addiction and depression, and mentions living life 'minute by minute,' indicating significant distress. They also refer to anxiety and the impact of medical bills, which can contribute to feelings of hopelessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual describes significant emotional distress, feelings of worthlessness, and struggles with addiction, which align with moderate depressive symptoms. The mention of living life minute by minute suggests a lack of enjoyment and energy, further supporting this classification.

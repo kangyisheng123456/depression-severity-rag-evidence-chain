@@ -1,0 +1,27 @@
+====================
+Post ID: 1424
+Label: minimum
+====================
+
+
+Original Text:
+
+i experience dissociation. i get this feeling like there;s a pill in my throat. i soemtimes wonder if maybe the reason i struggle so much is beacause something happened to me? but idk. i'm probably just overthinking this the way i do and making something out of nothing, but i've been wondering off and on and pushing these thougths away for a few years.
+
+
+
+PHQ-9 Evidence:
+
+i experience dissociation. i get this feeling like there;s a pill in my throat. i sometimes wonder if maybe the reason i struggle so much is because something happened to me? but idk. i'm probably just overthinking this the way i do and making something out of nothing, but i've been wondering off and on and pushing these thoughts away for a few years.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any specific depressive symptoms as defined by the PHQ-9 items. The individual expresses feelings of dissociation and overthinking but does not indicate the frequency or severity of depressive symptoms.

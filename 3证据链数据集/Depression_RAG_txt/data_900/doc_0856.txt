@@ -1,0 +1,27 @@
+====================
+Post ID: 1241
+Label: minimum
+====================
+
+
+Original Text:
+
+But I have something I think is important enough to at least be worth your time. I’m getting the word out about my wife’s surgery fund. She just got the message back today from her workplace denying her disability for her surgery. 😦 Long story short this was devastating for us, we are both pretty frugal people that try to save our money but sadly (at 20 and 19) we haven’t had much time outside of home to amass enough savings. This surgery is a catch 22 however as if she doesn’t get it she will have a 75-80% chance of becoming either wheelchair bound or if she’s luck just unable to ever walk up or down stairs.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses concern about financial stress related to the wife's surgery and the denial of disability, but does not indicate any specific depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. While there is mention of stress related to financial issues, this does not equate to depressive symptoms.

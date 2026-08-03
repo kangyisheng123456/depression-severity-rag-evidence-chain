@@ -1,0 +1,27 @@
+====================
+Post ID: 670
+Label: minimum
+====================
+
+
+Original Text:
+
+New to this sub. Here is some background information about myself. ------------------------- I developed anxiety in my freshman year or high school. The traumatizing event happened when I was young, but an event when I was older triggered memories and sensations, and from then on I have dealt with axiety and panic attacks.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions developing anxiety and experiencing panic attacks, but there is no mention of depressive symptoms such as loss of interest, feeling down, sleep issues, fatigue, appetite changes, feelings of worthlessness, concentration problems, restlessness, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because the text does not provide evidence of any depressive symptoms as outlined in the PHQ-9. The focus is on anxiety rather than depression.

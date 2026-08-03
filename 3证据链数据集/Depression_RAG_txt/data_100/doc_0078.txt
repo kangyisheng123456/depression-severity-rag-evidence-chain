@@ -1,0 +1,27 @@
+====================
+Post ID: 124
+Label: minimum
+====================
+
+
+Original Text:
+
+Now my treatment has stopped this triggering from happening and sometimes think about moving back. If I do I will occasionally see places and buildings connected to bad memories. When visiting my town now I am OK seeing those places but I don't like it so I avoid them. My choices are moving back or sell and start a new life elsewhere. So I ask if anyone else have done a similar move back to your hometown and managed well?
+
+
+
+PHQ-9 Evidence:
+
+The text mentions avoiding places connected to bad memories, which may indicate some level of distress, but does not provide evidence of significant depressive symptoms as per the PHQ-9 criteria.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Not explicitly mentioned.', '3': 'Avoidance of places may suggest some trouble with emotional distress but does not indicate sleep issues.', '4': 'Not explicitly mentioned.', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned.', '7': 'Not explicitly mentioned.', '8': 'Not explicitly mentioned.', '9': 'No thoughts of self-harm or death are mentioned.'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of significant depressive symptoms as defined by the PHQ-9. The individual expresses some distress related to memories but does not report feelings of sadness, hopelessness, or other symptoms that would suggest a higher severity level.

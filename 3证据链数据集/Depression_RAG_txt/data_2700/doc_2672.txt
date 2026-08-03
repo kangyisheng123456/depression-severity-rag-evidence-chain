@@ -1,0 +1,27 @@
+====================
+Post ID: 2678
+Label: 
+====================
+
+
+Original Text:
+
+Apparently it doesn't work that way. I don't drink or do drugs anymore (which didn't help keep me safe at all btw) so there is nothing to blur it out. I just have to live with all the horror and memories and I hate it. Tl;dr I hate myself and the life I led. I'm ashamed I didn't figure out that things could be different sooner.
+
+
+
+PHQ-9 Evidence:
+
+I hate myself and the life I led. I'm ashamed I didn't figure out that things could be different sooner.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses strong negative feelings about themselves and their life, indicating significant emotional distress.

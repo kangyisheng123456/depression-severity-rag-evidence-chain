@@ -1,0 +1,27 @@
+Post ID: 1274
+
+Label: severe
+
+Original Text:
+
+In a day I went from broke and facing a dark, foreclosed home with no utilities to having enough money to totally catch up on all my bills. Then I had an appointment with my psychiatrist and case worker at the clinic I go to. I shamefully told the doctor there that I had been out of control, off meds, binging on alcohol and not following advice. She explained that it was not surprising for someone with my condition to lose control with all the stress I was facing. She increased my prozac dose and made appointments to follow up and see a therapist and reassured me about many things.
+
+PHQ-9 Evidence:
+
+The individual mentions being out of control, off meds, binging on alcohol, and facing significant stress, which suggests feelings of hopelessness and lack of control over their situation. The mention of shame indicates negative self-perception, and the context implies potential thoughts of self-harm or distress due to their circumstances.
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless. 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down. 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+Severity Reasoning:
+
+The individual describes significant distress and loss of control, which aligns with severe depressive symptoms. The context of binging on alcohol and being off medication further indicates a serious level of impairment.
+
+Classification Rationale:
+
+Given the evidence of hopelessness, negative self-perception, and the potential for self-harm, the severity label of 'severe' is appropriate as it reflects the intensity and impact of the symptoms described.
+
+Intervention Strategy:
+
+Increase medication dosage, follow-up appointments with a psychiatrist, and referral to therapy for additional support.

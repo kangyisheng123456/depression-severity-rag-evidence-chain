@@ -1,0 +1,27 @@
+====================
+Post ID: 2470
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi everyone, I'm giving writing a go to try and cope with my PTSD. I was recommended to start a blog on an app called Vocal, you get paid per 1000 views, but that doesn't really matter to me, it'd be a cool bonus though. This blog is for people who need someone to relate to, so maybe they don't feel alone anymore or that they feel as if someone can understand them. I've only started today but any support would be so appreciated, a blog is the only way of helping myself and helping others at the same time, I have one post up at the moment but I'm going to write as many as I can.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses a desire to cope with PTSD and seeks to help themselves and others through writing, indicating a proactive approach to mental health.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms or frequency of symptoms that would suggest a higher severity level. The individual is actively engaging in a positive coping strategy.

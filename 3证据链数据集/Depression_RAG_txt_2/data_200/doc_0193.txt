@@ -1,0 +1,27 @@
+Post ID: 249
+
+Label: severe
+
+Original Text:
+
+It is not like her - even when she was that age - to succumb to pressure like that. I'm trying really hard not to victim blame and immediately feel guilt when I think that way but, again, knowing my wife how I know her - as someone that's not afraid to call BS- it just makes it hard to conceive how she went along with it for so long, knowing that it made her uncomfortable, knowing that it was escalating, and then it was actual happening and her not saying no. I just can't believe these things happened on repeated occasions. I can absolutely see him pressuring her once, her not knowing how to respond when it happened, and then her saying "This is BS, I'm out" afterwards. But that she stuck around and let it happen multiple times just seems odd to me.
+
+PHQ-9 Evidence:
+
+The text expresses feelings of guilt and confusion regarding a partner's behavior under pressure, indicating emotional distress and potential feelings of hopelessness.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The text reflects significant emotional turmoil and distress related to the situation described, suggesting a deeper level of psychological impact.
+
+Classification Rationale:
+
+The presence of feelings of guilt and confusion, along with the inability to understand the partner's actions, indicates a severe level of emotional distress, aligning with the severe classification.
+
+Intervention Strategy:
+
+Encourage open communication with a mental health professional, consider counseling or therapy for emotional support, and explore coping strategies for managing feelings of guilt and confusion.

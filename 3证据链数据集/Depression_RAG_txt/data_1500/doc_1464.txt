@@ -1,0 +1,27 @@
+====================
+Post ID: 2085
+Label: mild
+====================
+
+
+Original Text:
+
+I think it’s possible that these feelings are coming from the fact that he has said he loves me while drunk but can’t say it sober. I haven’t brought his up to him, but it makes me feel like he can’t say it because of his ex. Which I understand, but it also makes me sad that he’s not excited to be in love with me. I think part of me also feels like a second choice, or like I’m being compared to her. It’s eapecially awful when I think about how ready I would have been to to go back to my ex when I was still heartbroken.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of sadness and feeling like a second choice, indicating emotional distress related to a romantic relationship.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of sadness and inadequacy, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as significant self-harm thoughts or pervasive hopelessness.

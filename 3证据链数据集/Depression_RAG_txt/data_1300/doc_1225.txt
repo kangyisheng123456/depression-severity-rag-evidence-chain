@@ -1,0 +1,27 @@
+====================
+Post ID: 1757
+Label: minimum
+====================
+
+
+Original Text:
+
+I am scared as fuck off what the comedown is going to be like from being jacked up on adrenaline for 5 days straight. I have not felt tired whatsoever during this time. I have been giving valium and trazadone to sleep, by an emerg psyciatrist, of which I cannot feel either whatsoever. On top of that when I do this twitch many times in a row, i can actually see and feel my entire veins/circulatory system constricting down very small. they have been in a state of permenant constriction for 4 days now.
+
+
+
+PHQ-9 Evidence:
+
+I have not felt tired whatsoever during this time.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual reports not feeling tired, which suggests a lack of depressive symptoms related to energy levels. There are no indications of other depressive symptoms present in the text.

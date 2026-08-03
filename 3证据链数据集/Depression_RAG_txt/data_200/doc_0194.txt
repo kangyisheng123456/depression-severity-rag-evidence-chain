@@ -1,0 +1,27 @@
+====================
+Post ID: 311
+Label: moderate
+====================
+
+
+Original Text:
+
+I don’t know why I’m writing this. I don’t know what people will say, I’m seeking therapy for this, I’m openly involving my SO in this so that I don’t feel too isolated, and so she doesn’t either. It felt surreal to tell her and it feels surreal to type it out. If anyone can hear me, please reach out. Thank you.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of isolation and seeks therapy, indicating a level of distress. The mention of involving their significant other suggests a need for support, which can be indicative of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Seeking therapy may indicate a lack of interest or pleasure in activities.', '2': 'Feelings of surrealness and isolation can relate to feeling down or hopeless.', '4': 'The need for support suggests feelings of tiredness or low energy.', '6': 'Expressing a need to involve their significant other indicates feelings of inadequacy or concern about letting others down.'}
+
+
+
+Severity Reasoning:
+
+The individual is actively seeking therapy and expressing feelings of isolation, which suggests moderate depressive symptoms. The need for support and the surreal feeling of sharing their experience indicate a significant level of distress.

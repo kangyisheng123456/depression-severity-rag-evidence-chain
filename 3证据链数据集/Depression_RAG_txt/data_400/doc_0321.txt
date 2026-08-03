@@ -1,0 +1,27 @@
+====================
+Post ID: 508
+Label: minimum
+====================
+
+
+Original Text:
+
+                                                 She resents my relationship with our son - My son is a Daddy's boy. Even now as I type this I hear him out there waiting for me saying Daddy Daddy Daddy. He comes and gives me hugs when I come home and barely notices when my wife is gone or comes home. - ‎This is also something she's recently admitted and I feel guilty about it, but I feel like it's because she puts in no effort beyond what she needs to do.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of guilt and resentment related to the relationship dynamics within the family, particularly between the speaker, their wife, and their son. However, there are no explicit mentions of depressive symptoms such as persistent sadness, loss of interest, sleep disturbances, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Guilt about the relationship dynamics could be loosely related to feeling bad about oneself, but it does not indicate a persistent feeling of being down or hopeless.', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Guilt may suggest some negative self-perception, but it is not indicative of feeling like a failure in a clinical sense.', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The feelings expressed are more related to family dynamics and personal guilt rather than clinical depression.

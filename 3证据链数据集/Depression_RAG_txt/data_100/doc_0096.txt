@@ -1,0 +1,27 @@
+====================
+Post ID: 141
+Label: severe
+====================
+
+
+Original Text:
+
+3. Since we are both the only child, we both feel an equal responsibility to carry on our family lines, regardless of our own gender. What do you guys think would be an equitable solution to this problem?   ---   **tl;dr**: Girlfriend wants future children to have her last name, but I am not comfortable with that due to social conditioning and/or the backlash I would face from my own parents.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses significant discomfort and distress regarding family expectations and social conditioning related to naming children, indicating a deeper emotional struggle.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied through distress about family expectations)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied through emotional burden)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied through discomfort with family expectations)', '7': 'Trouble concentrating on things (implied through the complexity of the situation)', '8': 'Not explicitly mentioned', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not directly mentioned but could be inferred from the emotional weight of the situation)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a significant emotional burden related to family expectations and personal identity, which aligns with severe depressive symptoms.

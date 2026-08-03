@@ -1,0 +1,27 @@
+====================
+Post ID: 2836
+Label: minimum
+====================
+
+
+Original Text:
+
+It's something that I continually come back to when I am thinking about my anxiety, and how it manifests. Lately, I have found some consistent stability with zoloft, and therapy. Long story short, after about half a year of being unemployed due to panic attacks at work causing me to be miserable, I am ~5 weeks back into a new job in a different field, on an SSRI, and feeling more or less great. As a result, I've had some more time to focus on what actually triggers my anxiety, rather than fighting off daily bouts of throwing up from panic. Sometimes, it's reading about politics, other times, it's ruminating over a perceived medical issue, or something "big" I need to do at work, or in the near future.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions feeling miserable due to panic attacks and experiencing anxiety, but does not report symptoms such as low interest in activities, feeling down, sleep issues, fatigue, poor appetite, feelings of failure, trouble concentrating, restlessness, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Panic attacks causing distress (related to restlessness)', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms that align with the PHQ-9 criteria for mild, moderate, or severe depression. The focus is primarily on anxiety and panic attacks, with no indication of persistent low mood or other depressive symptoms.

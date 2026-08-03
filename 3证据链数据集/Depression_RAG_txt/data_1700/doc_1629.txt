@@ -1,0 +1,27 @@
+====================
+Post ID: 2307
+Label: minimum
+====================
+
+
+Original Text:
+
+Then he didn't talk  to me for day and after that suddenly he pretends like nothing ever happened. He also tries to tell me that I remember things wrong in these fights, and that I am the one who always starts them. Last night this happened again, until he said some things that I don't feel are possible to take back, like telling me I am a loser and all of my friends hate me because I'm an a#$hole, and that he regretted bringing me up. I feel that crossed a line, due to the fact that this argument started because he told me when I was barbecuing sausages not to put the lid down, even though that's the way I always do it. He then proceeds to tell me my memories of cooking sausages have never happened, and then starts the fight/argument.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being called a loser and that their friends hate them, indicating negative self-perception and emotional distress during arguments.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of worthlessness and negative self-talk, which aligns with mild depressive symptoms. However, there is no evidence of persistent depressive symptoms or significant impairment.

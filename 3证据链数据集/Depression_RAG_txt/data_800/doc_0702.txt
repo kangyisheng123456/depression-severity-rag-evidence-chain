@@ -1,0 +1,27 @@
+====================
+Post ID: 1020
+Label: moderate
+====================
+
+
+Original Text:
+
+I also used to get really bad nightmares about dying and the afterlife when I was a kid and my mom would have to rub my chest til I fell asleep. I never ever thought it was anxiety and I didnʻt want to diagnose myself because I know some people actually have it and I wouldnʻt want to compare my stress to that. Just wondering if itʻs possible that this is like mild "anxiety" or I am just sleep deprived? Also if its possible that anxiety can be come back after a decade of not having any noticeable events? Thanks ahead of time for any help.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anxiety related to nightmares about dying and the afterlife, indicating distress and potential sleep issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual describes significant distress related to anxiety and sleep disturbances, which aligns with moderate depressive symptoms.

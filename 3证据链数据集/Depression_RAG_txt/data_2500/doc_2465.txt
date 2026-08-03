@@ -1,0 +1,27 @@
+====================
+Post ID: 2464
+Label: 
+====================
+
+
+Original Text:
+
+She's talked about a restraining order, but I don't know what Amanda needs to do that or what's involved. Amanda is planning on living with us for a month or so before finding a new job and apartment nearby. I think she should stay longer for safety's sake, but that's up to her. Thanks for any input. We just want to help her; I don't want to forget anything that should be obvious.
+
+
+
+PHQ-9 Evidence:
+
+Amanda is planning on living with us for a month or so before finding a new job and apartment nearby.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of depressive symptoms, but it suggests Amanda may be in a difficult situation requiring support. However, there are no explicit indications of significant depressive symptoms.

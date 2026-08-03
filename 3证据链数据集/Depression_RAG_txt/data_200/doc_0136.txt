@@ -1,0 +1,27 @@
+====================
+Post ID: 227
+Label: mild
+====================
+
+
+Original Text:
+
+I haven’t really complained. Only once when my gram asked me to do a million and one things in a span of a few minutes (go get this go do that) when i was already trying to setup my moms new iPad so she could watch Netflix in the hospital. That all said and done and I feel like shit. Idk if it’s sick but it also feels a hellavua Lot like anxiety. So i get my mom who’s in the apartment next door to ask her to lay with me for a few minutes.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being overwhelmed and experiencing anxiety, which can relate to feeling down or hopeless, as well as trouble concentrating due to stress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being overwhelmed and anxious, which suggests mild depressive symptoms rather than moderate or severe. The absence of more severe symptoms such as persistent sadness or thoughts of self-harm supports this classification.

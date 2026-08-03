@@ -1,0 +1,27 @@
+====================
+Post ID: 2612
+Label: minimum
+====================
+
+
+Original Text:
+
+That was about 7 hours ago. Normally, I do not get much effect from tea because I only ever drink half a cup as I don't like it that much. However, I have been feeling jittery all day and my heart periodically feels as though it is racing. I have that adrenalized and uneasy feeling that I always get with caffeine. It wasn't really bothering me because I knew it was probably from the caffeine.
+
+
+
+PHQ-9 Evidence:
+
+Feeling jittery all day, heart racing, adrenalized and uneasy feeling.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 3: Trouble falling or staying asleep, sleeping too much, or waking too early (indirectly related to feeling jittery); Item 4: Feeling tired or having little energy (indirectly related to feeling jittery); Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (indirectly related to feeling jittery).
+
+
+
+Severity Reasoning:
+
+The symptoms described do not indicate the presence of depressive symptoms as defined by the PHQ-9, and the individual attributes their feelings to caffeine intake rather than depression.

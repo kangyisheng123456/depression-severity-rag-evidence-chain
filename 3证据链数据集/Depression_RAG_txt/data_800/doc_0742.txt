@@ -1,0 +1,27 @@
+====================
+Post ID: 1094
+Label: severe
+====================
+
+
+Original Text:
+
+I can't get over this feeling. Nothing feels good. I just finished spring break and I had a chance to work out every day. Even when I was working out, I felt overwhelmingly anxious. I can't state concisely what I'm thinking.
+
+
+
+PHQ-9 Evidence:
+
+Nothing feels good. I felt overwhelmingly anxious.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a pervasive sense of dissatisfaction and anxiety, indicating significant emotional distress.

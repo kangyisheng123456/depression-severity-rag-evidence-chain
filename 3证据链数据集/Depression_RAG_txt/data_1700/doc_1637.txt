@@ -1,0 +1,27 @@
+====================
+Post ID: 2319
+Label: minimum
+====================
+
+
+Original Text:
+
+You try harder to focus on the screen when another turns on. The screen is large enough that you can clearly make out that it is most definitely a memory. The more you focus, the more screens turn on all showing the same memory. The last screen is so clear, the picture so perfect that it's almost like you are there. As you watch, you realize that you aren't watching anymore- you are in the memory again.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a focus on memories and visual experiences but does not indicate any depressive symptoms such as sadness, loss of interest, or energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

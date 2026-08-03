@@ -1,0 +1,27 @@
+Post ID: 597
+
+Label: severe
+
+Original Text:
+
+My coworkers began noticing that was no longer their happy-go-lucky little teen, but a quiet and distanced serial-killer-faced old woman. I had become less focused and very accident-prone. I was losing my grip and they became increasingly worried about me. They automatically assumed that it had something to do with M; when I didn’t respond to them or look at them, their suspicions were confirmed. They told me that I should leave him, but said nothing and never took that advice.
+
+PHQ-9 Evidence:
+
+Less focused, very accident-prone, quiet and distanced behavior, coworkers' concerns about well-being.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 7: Trouble concentrating on things, such as reading or watching television; Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+
+Severity Reasoning:
+
+The text indicates significant changes in behavior and focus, along with concerns from coworkers, suggesting a high level of distress and impairment.
+
+Classification Rationale:
+
+The presence of multiple symptoms that indicate severe impairment in daily functioning and emotional well-being supports the classification of severe.
+
+Intervention Strategy:
+
+Encourage seeking professional help for a comprehensive evaluation and support.

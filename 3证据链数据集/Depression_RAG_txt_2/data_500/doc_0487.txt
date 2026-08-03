@@ -1,0 +1,27 @@
+Post ID: 2804
+
+Label: severe
+
+Original Text:
+
+Hello people of this sub, recently i think im suffering with a light case of stress. I constantly think about dying and it terrifies me, especially after learning that stress can kill you. I dont really feel any of the sympthoms that usually come with stress like loss of apetite and rarely i haver my heart beating too fast and i wanted to know if my situation can turn into something worse like an heart attack or something like that. I know that my case isnt the worse one but it still freaks me out. Thanks for the help.
+
+PHQ-9 Evidence:
+
+Constantly thinking about dying.
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses persistent thoughts about dying, which aligns with Item 9 of the PHQ-9, indicating a significant level of distress and potential risk.
+
+Classification Rationale:
+
+Given the presence of thoughts about dying, this suggests severe depressive symptoms, warranting a classification of severe.
+
+Intervention Strategy:
+
+Encourage seeking professional help for a comprehensive evaluation and support.

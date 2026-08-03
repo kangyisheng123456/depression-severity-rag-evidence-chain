@@ -1,0 +1,27 @@
+====================
+Post ID: 433
+Label: moderate
+====================
+
+
+Original Text:
+
+I have several issues with anxiety, but urban driving is one of the worst. So of course, my wife drags me along to new york city and expects me to do the driving. Currently emotionally and physically exhausted. One of the worst things, one that i will cause me lose sleep at night is: im anxious because im unsure if paid a toll while traveling in a tunnel from JFK to jersey city. My rental has an easy pass, but it was dark, i was confused.
+
+
+
+PHQ-9 Evidence:
+
+Currently emotionally and physically exhausted. One of the worst things, one that I will cause me lose sleep at night is: I'm anxious because I'm unsure if paid a toll while traveling in a tunnel from JFK to Jersey City.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by emotional exhaustion)', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (implied by losing sleep at night)', '4': 'Feeling tired or having little energy (emotionally and physically exhausted)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by anxiety about driving)', '7': 'Trouble concentrating on things, such as reading or watching television (implied by confusion while driving)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of emotional and physical exhaustion, which aligns with moderate depressive symptoms. The anxiety related to driving and the impact on sleep further indicate a level of distress that is more than mild but does not reach severe levels.

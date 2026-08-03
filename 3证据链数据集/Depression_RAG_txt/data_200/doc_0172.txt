@@ -1,0 +1,27 @@
+====================
+Post ID: 285
+Label: minimum
+====================
+
+
+Original Text:
+
+The new man almost immediately moved to the flat previously shared with her ex, which I found strange, but I know she cannot be alone, perhaps because of her troubled childhood/daddy issues. She later confessed she was completely out of her mind in this period, and she would not do it if having a clear head. They never really ended contact, despite all the hurt. She even met with her ex after 3 months apart, confessing she misses him and cried. Since then things between them got complicated.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of being 'out of her mind' and crying, which may suggest emotional distress, but does not provide specific frequency or duration of symptoms as required for a formal PHQ-9 assessment.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied through emotional distress and crying', '3': 'Not mentioned', '4': "Implied through feeling 'out of her mind'", '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates some emotional distress but lacks sufficient evidence of persistent depressive symptoms over the past two weeks as required for a higher classification.

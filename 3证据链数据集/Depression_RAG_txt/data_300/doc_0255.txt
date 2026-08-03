@@ -1,0 +1,27 @@
+====================
+Post ID: 393
+Label: minimum
+====================
+
+
+Original Text:
+
+It makes sense to see danger around every corner. But I wish I could find a place where it isn't so dark. I read a story the other day about someone who couldn't work anymore and just needed to be at home. . .
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire to find a place that isn't dark, which may indicate feelings of hopelessness or sadness, but does not provide specific frequency or severity of symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied)', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of depressive symptoms occurring frequently enough to warrant a higher classification than minimum. The expression of wishing for a brighter place suggests some level of distress but lacks concrete symptoms.

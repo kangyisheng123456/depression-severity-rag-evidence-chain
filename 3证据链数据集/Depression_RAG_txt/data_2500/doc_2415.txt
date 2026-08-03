@@ -1,0 +1,27 @@
+====================
+Post ID: 2408
+Label: 
+====================
+
+
+Original Text:
+
+I regret signing up for class especially this  math class. I feel so pathetic I may drop out again. im so anxious in class, it is so long about 6 hours since it supposed to be help special type of class to pass a placement test since I failed that. I halfway made it to my second week. I cant take it anymore.
+
+
+
+PHQ-9 Evidence:
+
+I feel so pathetic I may drop out again. im so anxious in class, it is so long about 6 hours. I cant take it anymore.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (feeling pathetic)', '4': "Feeling tired or having little energy (implied by 'I can't take it anymore')"}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of low self-worth and emotional distress but does not specify symptom frequency or other PHQ-9 items. There is no clear evidence of multiple symptoms or their frequency to support a higher severity classification.

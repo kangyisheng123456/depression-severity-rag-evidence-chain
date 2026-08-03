@@ -1,0 +1,27 @@
+====================
+Post ID: 1009
+Label: minimum
+====================
+
+
+Original Text:
+
+He said all those things. I currently don’t have a passport. He sent it away because the W something tax return needs to be filed. Whatever that is. I’m British.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It discusses practical matters regarding a passport and tax return without indicating feelings of sadness, hopelessness, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

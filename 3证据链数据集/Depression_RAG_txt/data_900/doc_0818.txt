@@ -1,0 +1,27 @@
+====================
+Post ID: 1201
+Label: minimum
+====================
+
+
+Original Text:
+
+It wasn't a trap (like, wth?) and I just couldn't hide my emotions effectively. I know he has a lot on his mind lately and he's very anxious, but so do I, and I also feel it's unfair to him to use me as his emotional punching bag. I love the guy, but lately I've been thinking almost on daily basis whether to put an end to the relationship. I'm exhausted by his continuous lashing out and bullshit.
+
+
+
+PHQ-9 Evidence:
+
+Feeling exhausted by his continuous lashing out and thinking almost on a daily basis about ending the relationship.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of exhaustion and contemplation about the relationship, indicating some emotional distress, but does not report significant depressive symptoms or frequency of symptoms that would suggest a higher severity.

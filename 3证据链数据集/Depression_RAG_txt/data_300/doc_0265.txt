@@ -1,0 +1,27 @@
+====================
+Post ID: 410
+Label: mild
+====================
+
+
+Original Text:
+
+I'm scared to start the eviction process but I NEED to protect myself and my son. Hell, im even scared to  ask this asshole to take the trash out. I don't know what to do. I feel like an empty shell of a person with no strength to get out of this mess.  This is mostly a rant but does anyone have any advice or words of encouragement?
+
+
+
+PHQ-9 Evidence:
+
+Feeling like an empty shell of a person, lack of strength to get out of the mess.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by feeling like an empty shell)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by lack of strength)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of emptiness and a lack of strength, which suggests mild depressive symptoms. However, there are no indications of severe symptoms such as self-harm or persistent hopelessness.

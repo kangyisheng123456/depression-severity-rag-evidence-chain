@@ -1,0 +1,27 @@
+====================
+Post ID: 157
+Label: minimum
+====================
+
+
+Original Text:
+
+Yet I’ve already been through the worst and come out smarter and stronger. I’m not so afraid that I’m just running and not fighting it anymore. So WHAT exactly am I afraid of? WHAT is the reason of this fear? I mean what’s the worst that will happen and how can it be any worse than what he’s already put me through.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a sense of fear and reflection on past experiences but does not indicate persistent depressive symptoms such as loss of interest, sadness, sleep issues, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual reflects on their experiences and shows resilience, indicating no significant depressive symptoms as per the PHQ-9 criteria.

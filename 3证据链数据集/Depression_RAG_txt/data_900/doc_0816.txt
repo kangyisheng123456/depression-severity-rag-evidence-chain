@@ -1,0 +1,27 @@
+====================
+Post ID: 1195
+Label: mild
+====================
+
+
+Original Text:
+
+I'm completely devastated. My cat was just hit and killed by a car. I don't think I'm allowed to bury him in the garden (we rent) and I don't know what to do. I've searched online and found loads of pet cremation services but they all cost a fortune. I don't have a penny to my name as I'm unemployed.
+
+
+
+PHQ-9 Evidence:
+
+completely devastated, don't know what to do, unemployed, no money
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of devastation and hopelessness due to the loss of their pet, along with financial stress from being unemployed, which indicates mild depressive symptoms.

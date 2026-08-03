@@ -1,0 +1,27 @@
+====================
+Post ID: 244
+Label: mild
+====================
+
+
+Original Text:
+
+All of this has made me feel really horrible. It has destroyed my self esteem and made me feel depressed, unlovable, worthless, responsible, etc. It has also had severe and debilitating impacts on my mental and physical health.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of being horrible, depressed, unlovable, worthless, and responsible indicate negative self-perception and emotional distress. The mention of severe and debilitating impacts on mental and physical health suggests significant distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of worthlessness and depression, which align with mild depressive symptoms. However, the absence of specific frequency data for all nine items limits the ability to classify as moderate or severe.

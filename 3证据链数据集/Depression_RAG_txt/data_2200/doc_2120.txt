@@ -1,0 +1,27 @@
+====================
+Post ID: 2122
+Label: 
+====================
+
+
+Original Text:
+
+So when Markus asked me for a date night, just the two of us, I didn't hesitate. I have loved this man so much, I think I still do. These date nights made us feel like we're young again. Everything we used to do back when we were just dumb teenagers, we're doing again now. I was so happy I could cry.
+
+
+
+PHQ-9 Evidence:
+
+I have loved this man so much, I think I still do. These date nights made us feel like we're young again. I was so happy I could cry.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text expresses positive emotions and happiness associated with date nights, indicating minimal depressive symptoms.

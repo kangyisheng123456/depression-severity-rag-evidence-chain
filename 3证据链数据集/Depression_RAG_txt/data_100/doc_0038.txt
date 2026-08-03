@@ -1,0 +1,27 @@
+====================
+Post ID: 57
+Label: severe
+====================
+
+
+Original Text:
+
+Just looking acidentaly at news or pictures of weed in the web (specially while working) triggered this super anxious and horrible feeling. I would take around an hour or two to recover of this feeling. To this day I still suffer with this. When, at work, I will have an important meeting, I am praying that when I am in the computer, no article about marijuana or weed suddenly appears in the newsfeed...Can you imagine this? This is completly irrational.
+
+
+
+PHQ-9 Evidence:
+
+The individual experiences a super anxious and horrible feeling triggered by news or pictures of weed, taking around an hour or two to recover from this feeling. They express a fear of encountering articles about marijuana during important work meetings, indicating significant distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied through anxiety and distress).', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy (implied through the need for recovery time).', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure (implied through anxiety about work performance).', '7': 'Trouble concentrating on things (implied by anxiety affecting work meetings).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied through anxiety).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not explicitly mentioned, but the intensity of feelings may suggest distress).'}
+
+
+
+Severity Reasoning:
+
+The individual describes intense anxiety and distress that significantly impacts their ability to function at work, particularly during important meetings. The duration of recovery from these feelings suggests a high level of symptom severity.

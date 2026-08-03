@@ -1,0 +1,27 @@
+====================
+Post ID: 2189
+Label: minimum
+====================
+
+
+Original Text:
+
+My girlfriend and I met through a messaging app. We come from the same country and speak the same language, so there is a sense of familiarity and closeness right from the start. However, as we grow closer, I'm starting to feel like she does not value our relationship as much as I do. I always put her above all else. I always try to find ways to accommodate her busy schedule.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being undervalued in the relationship and prioritizes their girlfriend's needs above their own, which may indicate emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text suggests feelings of being undervalued and emotional distress, but does not indicate the presence of more severe depressive symptoms such as persistent sadness, sleep issues, or self-harm thoughts.

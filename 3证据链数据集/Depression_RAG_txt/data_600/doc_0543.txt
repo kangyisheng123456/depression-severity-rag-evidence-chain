@@ -1,0 +1,27 @@
+====================
+Post ID: 809
+Label: minimum
+====================
+
+
+Original Text:
+
+I was in a rabbit hole of youtube videos over the weekend, starting off from music videos, then vine compilations, and then somehow fight videos. On one of the side videos, I noticed a video involving "XYZ high school" where my boyfriend attended. The video was actually pretty clear and my blood kind of ran cold when I realized one of the 2 kids in the video was my boyfriend. It was absolutely brutal. And there's no doubt that this was him.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms or feelings of sadness, hopelessness, or other related issues. It describes a situation that caused a strong emotional reaction but does not indicate ongoing depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because there are no indications of depressive symptoms present in the text. The emotional reaction described does not meet the criteria for any level of depression severity.

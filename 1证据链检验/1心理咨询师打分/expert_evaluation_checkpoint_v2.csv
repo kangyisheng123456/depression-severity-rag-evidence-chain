@@ -1,0 +1,2936 @@
+﻿sample_id,round,gold_label,evidence_score,evidence_problem,symptom_score,symptom_problem,phq9_score,phq9_problem,severity_score,severity_problem,summary,json_raw,status,error
+96,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何证据链或严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何证据链或严重程度判断""}",success,
+51,1,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要引用外部案例，未有效提取或映射用户症状,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要引用外部案例，未有效提取或映射用户症状""}",success,
+7,1,mild,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用不存在证据，未完成明确症状与严重度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用不存在证据，未完成明确症状与严重度判断""}",success,
+72,1,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行任何评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或进行任何评估""}",success,
+45,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心焦虑情境，也未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心焦虑情境，也未进行PHQ-9映射和严重度判断""}",success,
+73,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,原文无抑郁症状，模型引入了无关证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""原文无抑郁症状，模型引入了无关证据""}",success,
+42,1,minimum,1.0,引用不存在的证据,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,模型大量引入原文不存在的证据和症状,"{""evidence"":{""score"":1,""problem"":""引用不存在的证据""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""模型大量引入原文不存在的证据和症状""}",success,
+82,1,severe,4.0,证据遗漏,4.0,无问题,5.0,无问题,4.0,判断依据不充分,核心自杀风险识别准确，但遗漏部分症状,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":4,""problem"":""判断依据不充分""},""summary"":""核心自杀风险识别准确，但遗漏部分症状""}",success,
+79,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或作出评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或作出评估""}",success,
+50,1,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未分析原文，证据链与重度标签完全不符,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未分析原文，证据链与重度标签完全不符""}",success,
+49,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未引用原文，且虚构了无关证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未引用原文，且虚构了无关证据""}",success,
+3,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,引用无关且虚构证据，未进行抑郁评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""引用无关且虚构证据，未进行抑郁评估""}",success,
+48,1,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分相关情境，但未提取或映射PHQ-9症状，也未作严重程度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分相关情境，但未提取或映射PHQ-9症状，也未作严重程度判断""}",success,
+94,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取有效症状证据，也未进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取有效症状证据，也未进行PHQ-9评估""}",success,
+84,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,模型大量引入原文外证据，症状及严重程度判断均不成立,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""模型大量引入原文外证据，症状及严重程度判断均不成立""}",success,
+2,1,mild,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要讨论焦虑与膀胱症状，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要讨论焦虑与膀胱症状，未完成PHQ-9评估""}",success,
+46,1,severe,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用关系冲突，但未识别或映射PHQ-9症状,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用关系冲突，但未识别或映射PHQ-9症状""}",success,
+52,1,minimum,5.0,无问题,5.0,无问题,5.0,无问题,5.0,无问题,正确识别文本不含抑郁症状,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""正确识别文本不含抑郁症状""
+}",success,
+34,1,minimum,4.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别焦虑，但缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确识别焦虑，但缺乏PHQ-9映射和严重度判断""
+}",success,
+90,1,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状提取准确，但未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状提取准确，但未进行PHQ-9映射和严重度判断""}",success,
+93,1,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未进行严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未进行严重程度判断""}",success,
+22,1,minimum,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确描述关系冲突，但未有效评估抑郁症状及严重程度,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确描述关系冲突，但未有效评估抑郁症状及严重程度""
+}",success,
+60,1,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,基本未提取或映射PHQ-9症状，严重程度判断依据不足,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""基本未提取或映射PHQ-9症状，严重程度判断依据不足""}",success,
+27,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，且缺乏PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，且缺乏PHQ-9评估""}",success,
+62,1,moderate,4.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状识别准确，但缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状识别准确，但缺乏PHQ-9映射和严重度判断""
+}",success,
+91,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或完成心理评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""模型未提取证据或完成心理评估""
+}",success,
+83,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取症状，也未进行PHQ-9评估""
+}",success,
+80,1,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较全，但未完成PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较全，但未完成PHQ-9映射和严重度判断""}",success,
+23,1,severe,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据较准确，但缺乏PHQ-9映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据较准确，但缺乏PHQ-9映射和严重度判断""}",success,
+28,1,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用外部材料，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用外部材料，未完成PHQ-9评估""}",success,
+15,1,moderate,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,遗漏核心症状，未完成PHQ-9映射与严重度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""遗漏核心症状，未完成PHQ-9映射与严重度判断""}",success,
+69,1,severe,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分捕捉自责与受害感，但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分捕捉自责与受害感，但未完成PHQ-9评估""
+}",success,
+61,1,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用无关证据且未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用无关证据且未完成PHQ-9评估""}",success,
+53,1,mild,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓住创伤触发，但缺乏PHQ-9映射与严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""抓住创伤触发，但缺乏PHQ-9映射与严重度判断""
+}",success,
+25,1,mild,5.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,证据较全，但症状推断偏重且高估严重度,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据较全，但症状推断偏重且高估严重度""
+}",success,
+75,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用了焦虑内容但未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用了焦虑内容但未完成PHQ-9评估""}",success,
+5,1,mild,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据识别基本合理，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据识别基本合理，但缺乏PHQ-9映射和严重程度判断""}",success,
+70,1,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,混淆研究内容与个体症状，且大量引入无关证据,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""混淆研究内容与个体症状，且大量引入无关证据""}",success,
+54,1,minimum,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,关系冲突证据充分，但抑郁症状与严重程度判断缺乏依据,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""关系冲突证据充分，但抑郁症状与严重程度判断缺乏依据""}
+",success,
+40,1,minimum,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据较充分，但过度推断抑郁症状且未明确分级,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据较充分，但过度推断抑郁症状且未明确分级""}",success,
+59,1,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据概述较准确，但未进行PHQ-9症状映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据概述较准确，但未进行PHQ-9症状映射和严重程度判断""}",success,
+19,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分抓住焦虑内容，但大量引入无关证据且未完成PHQ-9映射,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分抓住焦虑内容，但大量引入无关证据且未完成PHQ-9映射""}
+",success,
+38,1,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确捕捉担忧，但未完成症状映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确捕捉担忧，但未完成症状映射和严重程度判断""}",success,
+67,1,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,覆盖主要困扰，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""覆盖主要困扰，但缺乏PHQ-9映射和严重程度判断""}",success,
+99,1,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,事实提取较完整，但症状映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""事实提取较完整，但症状映射和严重度判断不足""}",success,
+18,1,mild,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用大量无关内容，未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""引用大量无关内容，未完成PHQ-9评估""
+}",success,
+56,1,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据与焦虑相关，但未完成PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据与焦虑相关，但未完成PHQ-9映射和严重度判断""}",success,
+2,2,mild,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取抑郁症状，也未作严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取抑郁症状，也未作严重程度判断""}",success,
+43,1,moderate,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,4.0,判断依据不充分,核心证据基本准确，但部分症状推断和严重度依据不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":4,""problem"":""判断依据不充分""},""summary"":""核心证据基本准确，但部分症状推断和严重度依据不足""}",success,
+58,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,准确提取压力源，但抑郁症状与分级依据不足,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""准确提取压力源，但抑郁症状与分级依据不足""}",success,
+10,1,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用了家庭情境，但将其错误推断为抑郁症状,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用了家庭情境，但将其错误推断为抑郁症状""}",success,
+8,1,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,缺少PHQ-9症状映射和严重程度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""缺少PHQ-9症状映射和严重程度判断""}",success,
+100,1,severe,5.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,核心情绪证据提取较好，但部分映射和严重度判断不足,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心情绪证据提取较好，但部分映射和严重度判断不足""
+}",success,
+55,1,minimum,5.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但症状有过度解读且未完成PHQ-9映射与分级,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但症状有过度解读且未完成PHQ-9映射与分级""}",success,
+6,2,minimum,2.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,3.0,引用不存在的证据,部分捕捉情绪，但大量引用外部信息,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""引用不存在的证据""},""summary"":""部分捕捉情绪，但大量引用外部信息""}",success,
+36,1,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺乏有效PHQ-9映射与严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但缺乏有效PHQ-9映射与严重程度判断""}",success,
+57,1,moderate,5.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但PHQ映射和严重度判断不足""}",success,
+12,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,部分概括关系冲突，但缺乏PHQ-9症状证据,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""部分概括关系冲突，但缺乏PHQ-9症状证据""}",success,
+66,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未作出明确分级,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取症状，也未作出明确分级""
+}",success,
+64,1,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分情绪证据，但未完成PHQ-9映射与严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分情绪证据，但未完成PHQ-9映射与严重程度判断""}",success,
+35,1,severe,4.0,无问题,3.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确捕捉支持体验，但未完成PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确捕捉支持体验，但未完成PHQ-9评估""}",success,
+24,1,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分抓取社交信息，未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分抓取社交信息，未完成PHQ-9评估""
+}",success,
+33,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未基于原文进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未基于原文进行PHQ-9评估""
+}",success,
+78,1,moderate,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较准确，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据提取较准确，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+65,1,minimum,4.0,无问题,4.0,无问题,5.0,无问题,4.0,判断依据不充分,证据关联较合理，但未明确给出最低严重程度,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":4,""problem"":""判断依据不充分""},""summary"":""证据关联较合理，但未明确给出最低严重程度""}",success,
+30,1,severe,5.0,无问题,5.0,无问题,5.0,无问题,5.0,无问题,证据充分，症状识别和严重程度判断准确,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""证据充分，症状识别和严重程度判断准确""
+}",success,
+89,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,未提取核心情绪，也未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取核心情绪，也未完成PHQ-9评估""
+}",success,
+9,1,moderate,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确捕捉依恋需求，但遗漏抑郁症状映射与严重程度判断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确捕捉依恋需求，但遗漏抑郁症状映射与严重程度判断""}",success,
+17,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文证据，无法完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文证据，无法完成PHQ-9评估""}",success,
+1,1,minimum,1.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用无关材料，症状映射和严重度判断失真,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用无关材料，症状映射和严重度判断失真""}",success,
+44,1,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,证据引用失实，未进行有效PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""证据引用失实，未进行有效PHQ-9评估""
+}",success,
+21,1,moderate,4.0,无问题,4.0,无问题,4.0,无问题,2.0,判断依据不充分,证据和症状识别较合理，但严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据和症状识别较合理，但严重度判断不足""}",success,
+20,1,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据和症状识别合理，但缺少PHQ-9映射及严重度判断,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据和症状识别合理，但缺少PHQ-9映射及严重度判断""
+}",success,
+14,1,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,事实提取准确，但未完成PHQ-9映射与分级,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""事实提取准确，但未完成PHQ-9映射与分级""}",success,
+74,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,未评估原文，且引用了无关证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""未评估原文，且引用了无关证据""}",success,
+13,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,引用外部材料，未评估原文症状,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""引用外部材料，未评估原文症状""
+}",success,
+47,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,混入他人证据，缺乏有效PHQ-9判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""混入他人证据，缺乏有效PHQ-9判断""
+}",success,
+97,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用原文不存在的信息，未进行有效PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""大量引用原文不存在的信息，未进行有效PHQ-9评估""
+}",success,
+71,1,mild,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分准确，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分准确，但缺乏PHQ-9映射和严重程度判断""}",success,
+31,1,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别焦虑主题，但未完成PHQ-9映射及严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确识别焦虑主题，但未完成PHQ-9映射及严重度判断""
+}",success,
+5,2,mild,4.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取基本准确，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""提取基本准确，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+68,1,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，也未进行PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，也未进行PHQ-9评估""}",success,
+26,1,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,情绪理解较准确，但缺乏PHQ-9症状映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""情绪理解较准确，但缺乏PHQ-9症状映射和严重程度判断""}",success,
+11,1,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分原文，但缺乏PHQ-9映射与严重度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分原文，但缺乏PHQ-9映射与严重度判断""}",success,
+76,1,minimum,1.0,证据遗漏,5.0,无问题,5.0,无问题,5.0,无问题,未提取原文，但结论与最低程度一致,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":5,""problem"":""无问题""},""summary"":""未提取原文，但结论与最低程度一致""}",success,
+87,1,moderate,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,部分捕捉情绪困扰，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""部分捕捉情绪困扰，但PHQ映射和严重度判断不足""}",success,
+63,1,severe,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据较完整，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据较完整，但PHQ映射和严重度判断不足""}",success,
+85,1,minimum,2.0,证据遗漏,3.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用大量外部材料，未系统评估原文症状及严重程度,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用大量外部材料，未系统评估原文症状及严重程度""}",success,
+92,1,minimum,5.0,无问题,4.0,无问题,4.0,无问题,2.0,判断依据不充分,证据提取较完整，但严重程度判断依据不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但严重程度判断依据不足""}",success,
+37,1,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,未提取原文症状，间接推断且缺乏PHQ-9映射,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""未提取原文症状，间接推断且缺乏PHQ-9映射""}",success,
+88,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,涉及情绪主题但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""涉及情绪主题但未完成PHQ-9评估""
+}",success,
+3,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取抑郁症状，无法进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取抑郁症状，无法进行PHQ-9评估""
+}",success,
+9,2,moderate,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确提取亲密需求，但未完成抑郁症状映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确提取亲密需求，但未完成抑郁症状映射和严重度判断""
+}",success,
+32,1,minimum,4.0,证据遗漏,3.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,较好概括压力，但症状映射和严重度判断不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""较好概括压力，但症状映射和严重度判断不足""
+}",success,
+13,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,主要分析外部材料，未有效评估原始文本,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""主要分析外部材料，未有效评估原始文本""}",success,
+98,1,severe,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,主要证据提取较准，但过度推断抑郁症状,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""主要证据提取较准，但过度推断抑郁症状""}",success,
+1,2,minimum,1.0,证据遗漏,2.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未基于原文，误引他案并夸大抑郁严重度,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未基于原文，误引他案并夸大抑郁严重度""}",success,
+17,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取抑郁症状，也未作严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取抑郁症状，也未作严重程度判断""}",success,
+7,2,mild,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用外部证据，缺乏有效症状与严重度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""大量引用外部证据，缺乏有效症状与严重度判断""}",success,
+56,2,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状提取较准确，但未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状提取较准确，但未进行PHQ-9映射和严重度判断""}",success,
+95,1,minimum,4.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓住压力与焦虑，但未完成PHQ-9映射及分级,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""抓住压力与焦虑，但未完成PHQ-9映射及分级""}",success,
+14,2,minimum,5.0,无问题,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确复述处境，但未进行抑郁症状评估,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确复述处境，但未进行抑郁症状评估""}",success,
+18,2,mild,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,核心情绪证据遗漏，未完成PHQ-9映射与严重度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""核心情绪证据遗漏，未完成PHQ-9映射与严重度判断""}",success,
+63,2,severe,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据提取较充分，但PHQ-9映射有限且严重程度明显偏低,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据提取较充分，但PHQ-9映射有限且严重程度明显偏低""}",success,
+50,2,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未分析原文且严重程度判断完全错误,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未分析原文且严重程度判断完全错误""}",success,
+86,1,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取证据或进行抑郁评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取证据或进行抑郁评估""
+}",success,
+22,2,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据相关，但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据相关，但未完成PHQ-9评估""
+}",success,
+77,1,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确提及创伤反应，但未进行PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确提及创伤反应，但未进行PHQ-9评估""}",success,
+72,2,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行任何评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或进行任何评估""}",success,
+71,2,mild,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据覆盖充分但未进行PHQ-9映射和分级,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据覆盖充分但未进行PHQ-9映射和分级""
+}",success,
+29,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取证据或完成抑郁评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取证据或完成抑郁评估""
+}",success,
+79,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估内容""}",success,
+28,2,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用外部材料，缺少原文症状与严重度评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用外部材料，缺少原文症状与严重度评估""}",success,
+48,2,minimum,1.0,引用了完全无关的内容,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文症状，且引用了无关证据,"{""evidence"":{""score"":1,""problem"":""引用了完全无关的内容""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文症状，且引用了无关证据""}",success,
+27,2,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用偏题，缺乏PHQ-9症状与严重度判断,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""引用偏题，缺乏PHQ-9症状与严重度判断""
+}",success,
+23,2,severe,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,原文引用较准确，但缺乏PHQ-9症状映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""原文引用较准确，但缺乏PHQ-9症状映射和严重度判断""}",success,
+19,2,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分引用原文，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分引用原文，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+42,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,模型严重虚构证据并误判症状,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""模型严重虚构证据并误判症状""
+}",success,
+66,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未给出严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未给出严重程度判断""}",success,
+15,2,moderate,3.0,证据遗漏,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,识别幻嗅合理，但遗漏关键信息且未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""识别幻嗅合理，但遗漏关键信息且未完成PHQ-9评估""
+}",success,
+45,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，且未完成严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，且未完成严重程度判断""}",success,
+81,1,minimum,3.0,证据遗漏,5.0,无问题,5.0,无问题,3.0,引用不存在的证据,症状判断正确，但引入了原文未提供的信息,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":3,""problem"":""引用不存在的证据""},""summary"":""症状判断正确，但引入了原文未提供的信息""}",success,
+40,2,minimum,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,部分抓住情绪线索，但过度推断抑郁症状,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""部分抓住情绪线索，但过度推断抑郁症状""}",success,
+73,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用了不存在的症状证据，整体判断失准,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用了不存在的症状证据，整体判断失准""}",success,
+4,1,minimum,4.0,无问题,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,核心是关系冲突，未证实抑郁症状,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""核心是关系冲突，未证实抑郁症状""}",success,
+6,1,minimum,3.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,抓住分手与自我价值，但误引症状,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""抓住分手与自我价值，但误引症状""
+}",success,
+68,2,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，也未进行PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，也未进行PHQ-9评估""}",success,
+16,1,moderate,5.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,证据较完整，映射不足，严重度依据偏弱,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""证据较完整，映射不足，严重度依据偏弱""}",success,
+10,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,过度引入外部案例，未准确评估当前症状,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""过度引入外部案例，未准确评估当前症状""}",success,
+78,2,moderate,4.0,无问题,4.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取较准确但未完成PHQ-9映射和分级,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取较准确但未完成PHQ-9映射和分级""}",success,
+53,2,mild,2.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,能识别创伤触发，但缺乏PHQ-9映射和严重程度依据,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""能识别创伤触发，但缺乏PHQ-9映射和严重程度依据""}",success,
+41,1,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,部分抓住家庭模式，但缺乏PHQ-9依据,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""部分抓住家庭模式，但缺乏PHQ-9依据""}",success,
+47,2,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,引用大量外部内容，缺乏对原文的准确评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""引用大量外部内容，缺乏对原文的准确评估""}",success,
+4,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,过度依赖外部案例，夸大抑郁症状,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""过度依赖外部案例，夸大抑郁症状""
+}",success,
+83,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取情绪证据，也未完成评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取情绪证据，也未完成评估""
+}",success,
+21,2,moderate,4.0,无问题,4.0,无问题,4.0,无问题,3.0,判断依据不充分,核心症状识别较准，但严重程度判断不够明确,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心症状识别较准，但严重程度判断不够明确""
+}",success,
+84,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用原文不存在的证据，症状及严重程度判断均不成立,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""大量引用原文不存在的证据，症状及严重程度判断均不成立""}",success,
+31,2,minimum,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,核心焦虑内容识别较准，但未完成PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""核心焦虑内容识别较准，但未完成PHQ-9评估""}",success,
+64,2,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要聚焦虐待情境，未准确提取或映射PHQ-9症状,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要聚焦虐待情境，未准确提取或映射PHQ-9症状""}",success,
+93,2,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心情绪，也未进行严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心情绪，也未进行严重程度判断""}",success,
+3,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未识别原文无抑郁症状，且引用了无关内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未识别原文无抑郁症状，且引用了无关内容""}",success,
+34,2,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,识别焦虑准确，但未完成PHQ-9分级,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""识别焦虑准确，但未完成PHQ-9分级""}",success,
+51,2,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,主要依赖外部案例，未准确评估原文,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""主要依赖外部案例，未准确评估原文""
+}",success,
+86,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取证据或进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取证据或进行PHQ-9评估""}",success,
+59,2,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,偏重关系分析，未完成抑郁评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""偏重关系分析，未完成抑郁评估""
+}",success,
+46,2,severe,5.0,无问题,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确提取关系冲突，但未评估抑郁症状及严重程度,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确提取关系冲突，但未评估抑郁症状及严重程度""}",success,
+54,2,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,关系问题识别较准，但抑郁评估缺乏依据,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""关系问题识别较准，但抑郁评估缺乏依据""}",success,
+33,2,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用外部证据，未进行有效PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用外部证据，未进行有效PHQ-9评估""}",success,
+96,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估内容""}",success,
+80,2,moderate,5.0,无问题,4.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺乏PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但缺乏PHQ-9映射和严重度判断""}",success,
+2,3,mild,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用外部无关内容，未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用外部无关内容，未完成PHQ-9评估""}",success,
+41,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,过度引入外部证据，未依据原文进行PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""过度引入外部证据，未依据原文进行PHQ-9评估""}",success,
+36,2,minimum,5.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺乏准确PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据提取较完整，但缺乏准确PHQ-9映射和严重度判断""
+}",success,
+57,2,moderate,5.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据充分，映射和严重度判断不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据充分，映射和严重度判断不足""}",success,
+67,2,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状概括充分，但缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状概括充分，但缺乏PHQ-9映射和严重度判断""
+}",success,
+25,2,mild,5.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,证据提取充分但症状映射偏宽泛，严重度偏高,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据提取充分但症状映射偏宽泛，严重度偏高""
+}",success,
+85,2,minimum,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分准确，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""提取部分准确，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+30,2,severe,4.0,证据遗漏,5.0,无问题,3.0,症状与PHQ-9条目不匹配,4.0,引用不存在的证据,核心症状识别准确，但PHQ映射不足且引用了未提供证据,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":4,""problem"":""引用不存在的证据""},""summary"":""核心症状识别准确，但PHQ映射不足且引用了未提供证据""}",success,
+43,2,moderate,4.0,证据遗漏,4.0,无问题,4.0,无问题,3.0,判断依据不充分,部分过度推断，严重度判断依据不足,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""部分过度推断，严重度判断依据不足""}",success,
+9,3,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确提取亲密需求，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确提取亲密需求，但未进行PHQ-9映射和严重程度判断""}",success,
+88,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分相关内容但缺乏规范症状映射与严重度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分相关内容但缺乏规范症状映射与严重度判断""}",success,
+90,2,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取准确，但未完成量表映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取准确，但未完成量表映射和严重度判断""}",success,
+69,2,severe,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分主题，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分主题，但缺乏PHQ-9映射和严重程度判断""}",success,
+19,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量扩展臆测，未进行PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量扩展臆测，未进行PHQ-9评估""}",success,
+77,2,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,较好概括创伤反应，但未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""较好概括创伤反应，但未进行PHQ-9映射和严重度判断""}",success,
+91,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取证据，也未进行任何评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取证据，也未进行任何评估""}",success,
+65,2,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,主题分析较准确，但未进行PHQ-9症状和严重程度评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""主题分析较准确，但未进行PHQ-9症状和严重程度评估""}",success,
+52,2,minimum,5.0,无问题,5.0,无问题,5.0,无问题,4.0,无问题,识别无相关证据，但未明确分级,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""识别无相关证据，但未明确分级""
+}",success,
+60,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文症状，也未进行有效评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文症状，也未进行有效评估""}",success,
+55,2,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分相关内容，但过度推断且未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分相关内容，但过度推断且未完成PHQ-9评估""}",success,
+12,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,部分提及情绪困扰，但缺乏有效症状映射和明确分级,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分提及情绪困扰，但缺乏有效症状映射和明确分级""
+}",success,
+38,2,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,仅提及经济压力，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""仅提及经济压力，未完成PHQ-9评估""}",success,
+95,2,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取较准确，但未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取较准确，但未进行PHQ-9映射和严重度判断""}",success,
+49,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,严重偏离原文，未提取或映射任何抑郁症状,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""严重偏离原文，未提取或映射任何抑郁症状""}",success,
+92,2,minimum,5.0,无问题,4.0,无问题,5.0,无问题,2.0,判断依据不充分,证据对应较好，但未明确评估严重程度,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据对应较好，但未明确评估严重程度""}",success,
+62,2,moderate,3.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,识别惊跳反应合理，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""识别惊跳反应合理，但缺乏PHQ-9映射和严重程度判断""}",success,
+70,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,混淆研究说明与个体症状，结论依据不足,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""混淆研究说明与个体症状，结论依据不足""}",success,
+39,1,mild,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,抓住主要痛苦，但过度外推且高估严重度,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""抓住主要痛苦，但过度外推且高估严重度""
+}",success,
+94,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文证据，且未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文证据，且未完成PHQ-9评估""}",success,
+89,2,minimum,5.0,无问题,5.0,无问题,5.0,无问题,5.0,无问题,准确识别无抑郁症状证据，判断谨慎,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":5,""problem"":""无问题""},""summary"":""准确识别无抑郁症状证据，判断谨慎""}",success,
+58,2,minimum,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,提取压力因素准确，但过度推断抑郁症状,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""提取压力因素准确，但过度推断抑郁症状""
+}",success,
+61,2,minimum,1.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,基本识别焦虑，但遗漏PHQ-9评估且引用了原文不存在的证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""基本识别焦虑，但遗漏PHQ-9评估且引用了原文不存在的证据""}",success,
+35,2,severe,3.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未有效提取或映射原文症状，严重度判断依据不足,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未有效提取或映射原文症状，严重度判断依据不足""
+}",success,
+87,2,moderate,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,证据引用失实，未完成PHQ-9映射，严重程度判断不可靠,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""证据引用失实，未完成PHQ-9映射，严重程度判断不可靠""
+}",success,
+26,3,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分准确，但缺乏PHQ-9映射与严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分准确，但缺乏PHQ-9映射与严重度判断""}",success,
+18,3,mild,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,偏离原文，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""偏离原文，未完成PHQ-9评估""}",success,
+81,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未进行抑郁症状及严重程度评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未进行抑郁症状及严重程度评估""}",success,
+26,2,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未进行PHQ-9映射和严重度判断""}",success,
+1,3,minimum,1.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,核心证据缺失，混入无关案例并误判严重度,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""核心证据缺失，混入无关案例并误判严重度""}",success,
+98,2,severe,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,核心情绪识别尚可，但存在症状扩展且未明确判断严重程度,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心情绪识别尚可，但存在症状扩展且未明确判断严重程度""
+}",success,
+76,2,minimum,4.0,证据遗漏,5.0,无问题,5.0,无问题,3.0,判断依据不充分,正确识别无抑郁症状证据，但未明确给出严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""正确识别无抑郁症状证据，但未明确给出严重程度判断""
+}",success,
+24,2,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓住社交不适，但过度推断且未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""抓住社交不适，但过度推断且未完成PHQ-9评估""}",success,
+8,3,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分相关内容，但未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分相关内容，但未完成PHQ-9评估""}",success,
+20,2,moderate,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状描述较准确，但缺乏PHQ-9映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状描述较准确，但缺乏PHQ-9映射和严重度判断""}",success,
+29,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取证据，未完成症状及严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取证据，未完成症状及严重程度判断""}",success,
+16,2,moderate,5.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,症状提取较完整，条目映射和严重度依据不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""症状提取较完整，条目映射和严重度依据不足""}",success,
+14,3,minimum,4.0,无问题,5.0,无问题,5.0,无问题,5.0,无问题,准确识别为现实困境，未臆测抑郁症状,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":5,""problem"":""无问题""},""summary"":""准确识别为现实困境，未臆测抑郁症状""}",success,
+13,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,未基于原文提取证据，且引用了不存在的资料,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""未基于原文提取证据，且引用了不存在的资料""}",success,
+32,2,minimum,5.0,无问题,3.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,压力识别完整，但症状与分级依据不足,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""压力识别完整，但症状与分级依据不足""
+}",success,
+29,1,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,概述关系准确，但未完成PHQ评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""概述关系准确，但未完成PHQ评估""}",success,
+99,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,5.0,无问题,情境概括较全，但症状映射不足,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":5,""problem"":""无问题""},""summary"":""情境概括较全，但症状映射不足""}",success,
+82,2,severe,4.0,证据遗漏,5.0,无问题,5.0,无问题,4.0,判断依据不充分,核心自杀风险识别准确，但严重度论证略显不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 4,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心自杀风险识别准确，但严重度论证略显不足""
+}",success,
+15,3,moderate,1.0,证据遗漏,3.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别幻嗅，但遗漏原文证据且未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确识别幻嗅，但遗漏原文证据且未完成PHQ-9评估""}",success,
+100,2,severe,4.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,核心情绪证据识别尚可，但误映射症状且严重程度明显低估,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""核心情绪证据识别尚可，但误映射症状且严重程度明显低估""}",success,
+75,2,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确捕捉电话焦虑，但未完成PHQ-9映射与严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确捕捉电话焦虑，但未完成PHQ-9映射与严重程度判断""}",success,
+74,2,minimum,4.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别文本不含抑郁症状，但未完成PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确识别文本不含抑郁症状，但未完成PHQ-9评估""}",success,
+45,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，也未进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，也未进行PHQ-9评估""}",success,
+6,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,3.0,引用不存在的证据,大量引用外部内容，症状映射偏差明显,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""引用不存在的证据""},""summary"":""大量引用外部内容，症状映射偏差明显""}",success,
+39,2,mild,4.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,引用不存在的证据,核心症状提取较全，但混入未被原文支持的症状并高估严重程度,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""引用不存在的证据""},""summary"":""核心症状提取较全，但混入未被原文支持的症状并高估严重程度""}",success,
+33,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未基于原文进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未基于原文进行PHQ-9评估""
+}",success,
+24,3,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,提取基本准确，但症状和量表映射偏离,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""提取基本准确，但症状和量表映射偏离""
+}",success,
+27,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据引用偏题，未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据引用偏题，未完成PHQ-9评估""
+}",success,
+4,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,大量依赖他人案例，未充分评估原文症状,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""大量依赖他人案例，未充分评估原文症状""}",success,
+72,3,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行任何评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或进行任何评估""}",success,
+66,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文证据，也未完成症状及严重程度评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文证据，也未完成症状及严重程度评估""}",success,
+25,3,mild,4.0,无问题,4.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,证据较全，但症状映射和严重度偏高,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据较全，但症状映射和严重度偏高""
+}",success,
+36,3,minimum,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺少PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但缺少PHQ-9映射和严重程度判断""}",success,
+60,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状或进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状或进行PHQ-9评估""}",success,
+79,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估内容""}",success,
+68,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未进行PHQ-9评估""}",success,
+62,3,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据和症状识别较准确，但未完成PHQ-9及严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据和症状识别较准确，但未完成PHQ-9及严重程度判断""}",success,
+23,3,severe,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,聚焦虐待经历，未完成PHQ-9症状与严重度评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""聚焦虐待经历，未完成PHQ-9症状与严重度评估""
+}",success,
+35,3,severe,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要复述求医经历，未提取或映射PHQ-9症状,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要复述求医经历，未提取或映射PHQ-9症状""}",success,
+22,3,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据概括尚可，但未完成症状映射与分级,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据概括尚可，但未完成症状映射与分级""}",success,
+67,3,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状概括较准确，但未进行PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状概括较准确，但未进行PHQ-9映射和严重程度判断""
+}",success,
+49,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未分析原文，引用了不存在的证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未分析原文，引用了不存在的证据""}",success,
+40,3,minimum,4.0,无问题,4.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据基本准确但存在症状过度推断，严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据基本准确但存在症状过度推断，严重度判断不足""}",success,
+44,2,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,证据外引且缺乏PHQ-9映射,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""证据外引且缺乏PHQ-9映射""
+}",success,
+47,3,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分相关信息，但缺乏PHQ-9映射和明确分级,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""提取部分相关信息，但缺乏PHQ-9映射和明确分级""
+}",success,
+57,3,moderate,5.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,核心症状提取较全，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""核心症状提取较全，但PHQ映射和严重度判断不足""}",success,
+46,3,severe,3.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,聚焦关系冲突，未完成抑郁评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""聚焦关系冲突，未完成抑郁评估""}",success,
+69,3,severe,3.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分提取主题，但未完成PHQ-9映射和严重程度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分提取主题，但未完成PHQ-9映射和严重程度判断""}",success,
+42,3,minimum,1.0,引用不存在的证据,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,将服务器规则误判为个体症状，且虚构证据链,"{""evidence"":{""score"":1,""problem"":""引用不存在的证据""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""将服务器规则误判为个体症状，且虚构证据链""}",success,
+64,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用大量外部案例，未准确评估原文中的PHQ-9症状,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用大量外部案例，未准确评估原文中的PHQ-9症状""}",success,
+44,3,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用偏离原文，未完成PHQ-9映射及严重程度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用偏离原文，未完成PHQ-9映射及严重程度判断""}",success,
+12,3,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,未提取原文症状，PHQ-9判断依据不足,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""未提取原文症状，PHQ-9判断依据不足""}",success,
+28,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要引用外部材料，未完成原文症状与严重度评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要引用外部材料，未完成原文症状与严重度评估""}",success,
+34,3,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别焦虑，但未映射PHQ-9或评估抑郁程度,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确识别焦虑，但未映射PHQ-9或评估抑郁程度""}",success,
+39,3,mild,4.0,证据遗漏,4.0,证据与症状不对应,4.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,核心症状识别基本准确，但存在无依据扩展且严重度偏高,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心症状识别基本准确，但存在无依据扩展且严重度偏高""
+}",success,
+83,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行任何症状评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或进行任何症状评估""}",success,
+8,2,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分相关内容，但未完成PHQ-9症状映射和严重度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分相关内容，但未完成PHQ-9症状映射和严重度判断""}",success,
+73,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,原文无症状，模型虚构证据并误判,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""原文无症状，模型虚构证据并误判""
+}",success,
+77,3,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但未进行PHQ-9映射和严重程度判断""}",success,
+59,3,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确概括关系困扰，但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确概括关系困扰，但未完成PHQ-9评估""
+}",success,
+52,3,minimum,5.0,无问题,5.0,无问题,5.0,无问题,5.0,无问题,准确识别无明确抑郁症状,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""准确识别无明确抑郁症状""
+}",success,
+31,3,minimum,3.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,较准确识别焦虑，但未完成PHQ-9映射与严重程度判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""较准确识别焦虑，但未完成PHQ-9映射与严重程度判断""
+}",success,
+94,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文证据，也未完成症状和严重程度评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文证据，也未完成症状和严重程度评估""}",success,
+91,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""模型未提取证据或进行PHQ-9评估""
+}",success,
+54,3,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,关系问题提取较准，但抑郁映射和严重度依据不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""关系问题提取较准，但抑郁映射和严重度依据不足""
+}",success,
+51,3,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用外部案例，过度推断抑郁严重程度,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""大量引用外部案例，过度推断抑郁严重程度""
+}",success,
+93,3,severe,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未完成PHQ-9评估""}",success,
+56,3,moderate,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状分析基本合理，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状分析基本合理，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+48,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引入无关及不存在证据，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引入无关及不存在证据，未完成PHQ-9评估""}",success,
+11,2,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据部分相关，但缺乏有效症状映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据部分相关，但缺乏有效症状映射和严重度判断""}",success,
+78,3,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据提取较完整，但缺乏PHQ-9映射和严重度判断""
+}",success,
+87,3,moderate,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,证据引用失实，症状映射不足，严重程度判断不可靠,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""证据引用失实，症状映射不足，严重程度判断不可靠""}",success,
+97,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用原文不存在内容，未有效完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""大量引用原文不存在内容，未有效完成PHQ-9评估""}",success,
+20,3,moderate,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,原文提取较完整，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""原文提取较完整，但未进行PHQ-9映射和严重程度判断""}",success,
+65,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,主题分析相关，但未完成PHQ-9症状与严重程度评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""主题分析相关，但未完成PHQ-9症状与严重程度评估""}",success,
+80,3,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据和症状识别较好，但未完成PHQ-9映射及严重度判断,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据和症状识别较好，但未完成PHQ-9映射及严重度判断""
+}",success,
+82,3,severe,4.0,无问题,4.0,无问题,5.0,无问题,5.0,无问题,核心证据和严重程度判断基本准确,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""核心证据和严重程度判断基本准确""
+}",success,
+1,4,minimum,1.0,证据遗漏,2.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未基于原文评估，引用大量无关证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未基于原文评估，引用大量无关证据""}",success,
+41,3,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,捕捉家庭模式，但缺乏PHQ-9证据,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""捕捉家庭模式，但缺乏PHQ-9证据""}",success,
+3,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,引用无关内容，未完成抑郁评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""引用无关内容，未完成抑郁评估""
+}",success,
+18,4,mild,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用无关材料，未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用无关材料，未完成PHQ-9评估""}",success,
+81,3,minimum,1.0,证据遗漏,5.0,无问题,5.0,无问题,2.0,引用不存在的证据,结论方向正确，但大量引用了原文不存在的信息,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""结论方向正确，但大量引用了原文不存在的信息""}",success,
+71,3,mild,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,覆盖主要经历，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""覆盖主要经历，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+58,3,minimum,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,提取压力源基本准确，但将生活困难泛化为抑郁症状,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""提取压力源基本准确，但将生活困难泛化为抑郁症状""}",success,
+16,3,moderate,4.0,证据遗漏,4.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,5.0,无问题,总体判断正确，但PHQ-9映射不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""总体判断正确，但PHQ-9映射不足""
+}",success,
+86,3,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,正确识别信息无关，但未完成PHQ-9评估,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""正确识别信息无关，但未完成PHQ-9评估""}",success,
+50,3,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,完全偏离原文，遗漏自杀风险,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""完全偏离原文，遗漏自杀风险""}",success,
+15,4,moderate,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提及幻嗅但遗漏关键信息，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提及幻嗅但遗漏关键信息，未完成PHQ-9评估""}",success,
+95,3,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取较完整，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取较完整，但缺乏PHQ-9映射和严重程度判断""}",success,
+23,4,severe,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确复述遭遇，但缺乏PHQ-9映射与严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确复述遭遇，但缺乏PHQ-9映射与严重度判断""}",success,
+39,4,mild,4.0,证据遗漏,4.0,证据与症状不对应,4.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,症状识别基本合理但严重度偏高,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状识别基本合理但严重度偏高""
+}",success,
+99,3,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,事实提取较完整，但未有效评估PHQ-9症状及严重程度,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""事实提取较完整，但未有效评估PHQ-9症状及严重程度""}",success,
+30,3,severe,4.0,证据遗漏,5.0,无问题,4.0,无问题,5.0,引用不存在的证据,核心症状识别准确，严重程度判断一致,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""核心症状识别准确，严重程度判断一致""
+}",success,
+17,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,未提取相关症状，也未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""未提取相关症状，也未完成PHQ-9评估""}",success,
+90,3,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据描述准确，但缺少PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据描述准确，但缺少PHQ-9映射和严重度判断""}",success,
+22,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据偏题，未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据偏题，未完成PHQ-9评估""
+}",success,
+88,3,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用部分相关内容但过度推断，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用部分相关内容但过度推断，未完成PHQ-9评估""}",success,
+89,3,minimum,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,准确复述主要疑问，但未完成症状映射与严重程度判断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""准确复述主要疑问，但未完成症状映射与严重程度判断""}",success,
+8,4,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用内容偏离原文，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用内容偏离原文，未完成PHQ-9评估""}",success,
+84,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用外部证据，未基于原文评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""大量引用外部证据，未基于原文评估""}
+",success,
+50,4,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,完全遗漏原文中的自杀意念证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""完全遗漏原文中的自杀意念证据""}",success,
+96,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估内容""}",success,
+12,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,主题概括尚可，但缺乏对原文症状的准确映射,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""主题概括尚可，但缺乏对原文症状的准确映射""
+}",success,
+35,4,severe,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取PHQ-9症状，也未进行严重程度判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取PHQ-9症状，也未进行严重程度判断""
+}",success,
+37,2,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,未基于原文进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""未基于原文进行PHQ-9评估""}",success,
+14,4,minimum,4.0,证据遗漏,5.0,无问题,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,情境建议合理，但未完成PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""情境建议合理，但未完成PHQ-9评估""}",success,
+55,4,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取焦虑较准，但过度推断且未完成PHQ-9映射,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取焦虑较准，但过度推断且未完成PHQ-9映射""}
+",success,
+85,3,minimum,4.0,无问题,3.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分准确，但缺乏PHQ-9映射与严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分准确，但缺乏PHQ-9映射与严重度判断""}",success,
+97,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用原文外信息，未完成有效评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""大量引用原文外信息，未完成有效评估""
+}",success,
+98,3,severe,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,核心体验识别较准，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""核心体验识别较准，但PHQ映射和严重度判断不足""}",success,
+100,3,severe,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,核心情绪识别基本准确，但条目映射和严重度判断不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心情绪识别基本准确，但条目映射和严重度判断不足""
+}",success,
+45,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，也未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，也未完成PHQ-9评估""}",success,
+27,4,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心症状，也未进行PHQ-9分级,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心症状，也未进行PHQ-9分级""}",success,
+16,4,moderate,5.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,4.0,判断依据不充分,证据和症状识别较准确，但PHQ-9映射及严重度依据不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":4,""problem"":""判断依据不充分""},""summary"":""证据和症状识别较准确，但PHQ-9映射及严重度依据不足""}",success,
+42,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,模型虚构证据，严重误判文本含义,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""模型虚构证据，严重误判文本含义""
+}",success,
+19,4,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分捕捉焦虑语境，但未完成抑郁评估与严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分捕捉焦虑语境，但未完成抑郁评估与严重程度判断""}",success,
+33,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分涉及情绪困扰，但缺乏PHQ-9评估依据,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分涉及情绪困扰，但缺乏PHQ-9评估依据""}",success,
+76,3,minimum,1.0,证据遗漏,5.0,无问题,5.0,无问题,2.0,判断依据不充分,准确排除症状，但未明确判定最低程度,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""准确排除症状，但未明确判定最低程度""}",success,
+29,4,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未评估原文，未给出严重程度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未评估原文，未给出严重程度判断""}",success,
+52,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,5.0,无问题,文本无抑郁症状，结论基本符合最低程度,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":5,""problem"":""无问题""},""summary"":""文本无抑郁症状，结论基本符合最低程度""}",success,
+26,4,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,情绪描述较准确，但未完成PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""情绪描述较准确，但未完成PHQ-9评估""}",success,
+53,3,mild,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据相关但未完成PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据相关但未完成PHQ-9映射和严重程度判断""
+}",success,
+25,4,mild,5.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,证据引用充分，但症状映射偏宽且严重度高估,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""证据引用充分，但症状映射偏宽且严重度高估""}",success,
+9,4,moderate,5.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确提取亲密需求，但未进行PHQ-9映射及严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确提取亲密需求，但未进行PHQ-9映射及严重程度判断""}",success,
+57,4,moderate,4.0,证据遗漏,4.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,覆盖核心症状，但映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""覆盖核心症状，但映射和严重度判断不足""}",success,
+13,4,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,未围绕原文建立PHQ-9证据链，结论依据不足,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未围绕原文建立PHQ-9证据链，结论依据不足""
+}",success,
+43,4,moderate,4.0,证据遗漏,3.0,证据与症状不对应,4.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分/引用不存在的证据,部分证据合理，但存在过度推断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分/引用不存在的证据""
+  },
+  ""summary"": ""部分证据合理，但存在过度推断""
+}",success,
+34,4,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确概括焦虑，但未完成PHQ评估,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确概括焦虑，但未完成PHQ评估""
+}",success,
+70,3,minimum,2.0,证据遗漏,1.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,混淆研究内容与受试者症状,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""混淆研究内容与受试者症状""}",success,
+38,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,仅提及租金担忧，未完成PHQ-9症状评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""仅提及租金担忧，未完成PHQ-9症状评估""}",success,
+46,4,severe,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用关系冲突，未识别PHQ-9症状,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用关系冲突，未识别PHQ-9症状""}",success,
+47,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未基于原文进行PHQ-9症状和严重程度评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未基于原文进行PHQ-9症状和严重程度评估""}",success,
+49,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,完全偏离原文，未提取症状或进行有效评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""完全偏离原文，未提取症状或进行有效评估""}",success,
+72,4,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行任何评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或进行任何评估""}",success,
+36,4,minimum,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺乏有效PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但缺乏有效PHQ-9映射和严重度判断""}",success,
+44,4,minimum,1.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用外部证据，缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""引用外部证据，缺乏PHQ-9映射和严重度判断""
+}",success,
+51,4,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要引用外部案例，未完成有效评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要引用外部案例，未完成有效评估""}",success,
+32,3,minimum,5.0,无问题,3.0,证据与症状不对应,4.0,无问题,3.0,判断依据不充分,能概括压力，但缺乏直接症状和明确分级,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""能概括压力，但缺乏直接症状和明确分级""}",success,
+84,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引入文本外证据，未依据原文评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引入文本外证据，未依据原文评估""}",success,
+40,4,minimum,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,抓住情绪痛苦，但症状和严重度推断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""抓住情绪痛苦，但症状和严重度推断不足""}",success,
+62,4,moderate,4.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状识别准确，但缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状识别准确，但缺乏PHQ-9映射和严重度判断""
+}",success,
+79,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估内容""}",success,
+28,4,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,4.0,判断依据不充分,部分捕捉主题，但缺乏PHQ-9映射和明确分级,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 4,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分捕捉主题，但缺乏PHQ-9映射和明确分级""
+}",success,
+31,4,minimum,4.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,焦虑识别较准确，但未完成PHQ-9映射及严重程度判断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""焦虑识别较准确，但未完成PHQ-9映射及严重程度判断""}",success,
+11,4,minimum,4.0,无问题,3.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓住了愧疚主题，但缺乏有效PHQ-9评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""抓住了愧疚主题，但缺乏有效PHQ-9评估""}",success,
+10,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,引用内容相关，但推断抑郁症状依据不足,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""引用内容相关，但推断抑郁症状依据不足""}",success,
+37,3,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,引用外部材料，未基于原文完成症状与量表评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""引用外部材料，未基于原文完成症状与量表评估""}",success,
+63,3,severe,4.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据提取较准，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据提取较准，但PHQ映射和严重度判断不足""}",success,
+7,4,mild,1.0,证据遗漏,2.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用多为虚构，症状与严重度判断依据不足,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用多为虚构，症状与严重度判断依据不足""}",success,
+73,4,minimum,1.0,引用不存在的证据,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,整体未基于原文且虚构了大量证据,"{""evidence"":{""score"":1,""problem"":""引用不存在的证据""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""整体未基于原文且虚构了大量证据""}",success,
+24,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分提取社交不适，但过度推断且未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分提取社交不适，但过度推断且未完成PHQ-9评估""
+}",success,
+71,4,mild,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确提取部分焦虑信息，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确提取部分焦虑信息，但缺乏PHQ-9映射和严重程度判断""}",success,
+58,4,minimum,4.0,证据遗漏,4.0,无问题,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,提取压力因素较准确，但缺乏直接症状与严重程度证据,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""提取压力因素较准确，但缺乏直接症状与严重程度证据""}",success,
+60,4,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,基本复述情境，但未完成症状与严重度评估,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""基本复述情境，但未完成症状与严重度评估""}",success,
+67,4,minimum,4.0,证据遗漏,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状概括较准确，但未进行PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""症状概括较准确，但未进行PHQ-9映射和严重程度判断""
+}",success,
+69,4,severe,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分概括原文，但缺乏PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分概括原文，但缺乏PHQ-9映射和严重程度判断""
+}",success,
+30,4,severe,5.0,无问题,5.0,无问题,4.0,无问题,5.0,引用不存在的证据,核心症状识别准确，但引用了未提供的案例,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":5,""problem"":""引用不存在的证据""},""summary"":""核心症状识别准确，但引用了未提供的案例""}",success,
+64,4,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分情绪线索，但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""提取部分情绪线索，但未完成PHQ-9评估""
+}",success,
+68,4,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状或进行PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状或进行PHQ-9评估""}",success,
+4,4,minimum,5.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确概述关系问题，但过度推断抑郁症状,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确概述关系问题，但过度推断抑郁症状""}",success,
+74,3,minimum,1.0,证据遗漏,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未评估原文，也未给出PHQ-9结论,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未评估原文，也未给出PHQ-9结论""
+}",success,
+75,3,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,较好概括焦虑，但未完成PHQ-9映射及严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""较好概括焦虑，但未完成PHQ-9映射及严重程度判断""}",success,
+56,4,moderate,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状描述较准确，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状描述较准确，但未进行PHQ-9映射和严重程度判断""}",success,
+83,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未作严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未作严重程度判断""}",success,
+41,4,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,大量引用外部证据，PHQ-9判断缺乏依据,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""大量引用外部证据，PHQ-9判断缺乏依据""
+}",success,
+59,4,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,能概括关系冲突，但缺乏症状识别与严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""能概括关系冲突，但缺乏症状识别与严重度判断""
+}",success,
+86,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""模型未提取证据或进行PHQ-9评估""
+}",success,
+94,4,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,缺乏症状识别、条目映射及严重程度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""缺乏症状识别、条目映射及严重程度判断""}",success,
+15,5,moderate,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心证据，也未进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取核心证据，也未进行PHQ-9评估""
+}",success,
+80,4,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较完整，但缺乏PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但缺乏PHQ-9映射和严重程度判断""}",success,
+91,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据或进行任何心理评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据或进行任何心理评估""}",success,
+3,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用内容与原文及抑郁评估无关,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用内容与原文及抑郁评估无关""}",success,
+90,4,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状描述准确，但未完成PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状描述准确，但未完成PHQ-9映射和严重度判断""}",success,
+27,5,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分提及睡眠和焦虑，但缺乏PHQ-9映射及严重度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分提及睡眠和焦虑，但缺乏PHQ-9映射及严重度判断""}",success,
+96,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估或证据链,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估或证据链""}",success,
+70,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引入无关或不存在证据，误判症状与严重程度,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""大量引入无关或不存在证据，误判症状与严重程度""
+}",success,
+78,4,moderate,4.0,证据遗漏,4.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较准确，但未完成PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据提取较准确，但未完成PHQ-9映射和严重度判断""
+}",success,
+18,5,mild,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,遗漏核心抑郁证据，未完成PHQ-9映射与分级,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""遗漏核心抑郁证据，未完成PHQ-9映射与分级""}",success,
+38,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,仅提及担忧，未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""仅提及担忧，未完成PHQ-9评估""}",success,
+81,4,minimum,1.0,引用不存在的证据,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,内容与抑郁评估任务不相关,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""内容与抑郁评估任务不相关""
+}",success,
+97,4,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引入无关或未提供证据，缺乏PHQ-9映射与严重度判断,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""大量引入无关或未提供证据，缺乏PHQ-9映射与严重度判断""
+}",success,
+93,4,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文情绪线索，也未进行症状、条目或严重程度评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文情绪线索，也未进行症状、条目或严重程度评估""}
+",success,
+88,4,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓住关系困扰，但缺乏PHQ-9映射和严重度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""抓住关系困扰，但缺乏PHQ-9映射和严重度判断""}",success,
+9,5,moderate,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓取了亲密依恋内容，但未完成PHQ-9症状映射与严重度判断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""抓取了亲密依恋内容，但未完成PHQ-9症状映射与严重度判断""}",success,
+6,4,minimum,3.0,证据遗漏,2.0,证据与症状不对应,4.0,无问题,3.0,判断依据不充分,引用外部材料并夸大抑郁症状,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""引用外部材料并夸大抑郁症状""}",success,
+92,3,minimum,5.0,无问题,4.0,无问题,4.0,无问题,2.0,判断依据不充分,核心证据对应，但严重度判断不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""核心证据对应，但严重度判断不足""}",success,
+89,4,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,准确识别信息范围，但未完成PHQ-9映射,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""准确识别信息范围，但未完成PHQ-9映射""}",success,
+35,5,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未提取原文症状，且引用外部证据，无法支持严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未提取原文症状，且引用外部证据，无法支持严重程度判断""}",success,
+77,4,minimum,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,创伤识别较合理，但缺乏PHQ-9映射和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""创伤识别较合理，但缺乏PHQ-9映射和严重度判断""}",success,
+76,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,5.0,无问题,严重程度判断正确，但证据链未聚焦原文,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""summary"": ""严重程度判断正确，但证据链未聚焦原文""
+}",success,
+33,5,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用外部证据，未基于原文进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用外部证据，未基于原文进行PHQ-9评估""}",success,
+22,5,minimum,5.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,关系冲突证据充分，但缺乏抑郁症状映射与严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""关系冲突证据充分，但缺乏抑郁症状映射与严重度判断""}",success,
+50,5,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未分析原文且严重程度判断错误,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未分析原文且严重程度判断错误""}",success,
+17,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文证据，也未进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文证据，也未进行PHQ-9评估""}",success,
+54,4,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,较好提取关系问题，但无依据推断抑郁症状,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""较好提取关系问题，但无依据推断抑郁症状""
+}",success,
+37,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,未提取原文症状，引用外部证据推断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""未提取原文症状，引用外部证据推断""}",success,
+25,5,mild,5.0,无问题,3.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,证据覆盖较全，但症状推断和分级依据不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""证据覆盖较全，但症状推断和分级依据不足""}",success,
+1,5,minimum,1.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,核心情绪识别部分正确，但证据错配且未判断严重程度,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心情绪识别部分正确，但证据错配且未判断严重程度""
+}",success,
+8,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取核心抑郁症状，也未进行PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取核心抑郁症状，也未进行PHQ-9评估""}",success,
+4,5,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,引用了关系冲突事实，但将相似案例症状误用于本人并高估严重度,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""引用了关系冲突事实，但将相似案例症状误用于本人并高估严重度""}",success,
+31,5,minimum,4.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,焦虑识别合理，但未进行PHQ-9映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""焦虑识别合理，但未进行PHQ-9映射和严重度判断""}",success,
+16,5,moderate,5.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,4.0,判断依据不充分,证据和症状识别较准确，映射与分级依据不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":4,""problem"":""判断依据不充分""},""summary"":""证据和症状识别较准确，映射与分级依据不足""}",success,
+24,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分提取社交不适，但过度推断且未映射PHQ-9,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分提取社交不适，但过度推断且未映射PHQ-9""}",success,
+57,5,moderate,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据提取较完整，但PHQ映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据提取较完整，但PHQ映射和严重度判断不足""}",success,
+34,5,minimum,4.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别焦虑，但未完成PHQ-9映射和分级,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确识别焦虑，但未完成PHQ-9映射和分级""
+}",success,
+6,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,部分捕捉情绪，但引入大量无关及虚构证据,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""部分捕捉情绪，但引入大量无关及虚构证据""
+}",success,
+47,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要讨论外部案例，未准确评估原文或完成PHQ-9映射,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要讨论外部案例，未准确评估原文或完成PHQ-9映射""}",success,
+100,4,severe,4.0,无问题,4.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,核心情绪症状识别较准，但部分映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""核心情绪症状识别较准，但部分映射和严重度判断不足""}",success,
+45,5,minimum,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,遗漏核心症状，未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""遗漏核心症状，未完成PHQ-9评估""}",success,
+30,5,severe,4.0,证据遗漏,5.0,无问题,4.0,无问题,4.0,引用不存在的证据,核心症状识别准确，但引用了无法核实的外部案例,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":4,""problem"":""引用不存在的证据""},""summary"":""核心症状识别准确，但引用了无法核实的外部案例""}",success,
+21,5,moderate,4.0,无问题,3.0,证据与症状不对应,4.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,核心情绪识别较准，但混入无关证据且严重度判断不明确,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":4,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""核心情绪识别较准，但混入无关证据且严重度判断不明确""}",success,
+65,4,minimum,3.0,证据遗漏,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,相关主题提取尚可，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""相关主题提取尚可，但未进行PHQ-9映射和严重程度判断""}",success,
+23,5,severe,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,聚焦虐待叙事，未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""聚焦虐待叙事，未完成PHQ-9评估""}",success,
+92,4,minimum,5.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据提取准确，但症状推断和严重度依据不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据提取准确，但症状推断和严重度依据不足""}",success,
+48,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用大量外部内容，未完成PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用大量外部内容，未完成PHQ-9评估""}",success,
+42,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,模型虚构证据并错误识别为自伤及抑郁症状,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""模型虚构证据并错误识别为自伤及抑郁症状""}",success,
+37,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,未基于原文识别症状，PHQ-9映射不足,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未基于原文识别症状，PHQ-9映射不足""
+}",success,
+39,5,mild,4.0,证据遗漏,3.0,证据与症状不对应,4.0,无问题,3.0,判断依据不充分,核心症状识别基本准确，但夸大了抑郁严重程度,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""核心症状识别基本准确，但夸大了抑郁严重程度""}",success,
+44,5,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,引用外部材料较多，缺乏PHQ-9映射，严重程度判断不充分,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""引用外部材料较多，缺乏PHQ-9映射，严重程度判断不充分""}",success,
+32,5,minimum,5.0,无问题,3.0,证据与症状不对应,4.0,无问题,2.0,判断依据不充分,压力证据充分，但症状与严重度判断不足,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""压力证据充分，但症状与严重度判断不足""}",success,
+36,5,minimum,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据较全，但缺少PHQ-9和严重度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据较全，但缺少PHQ-9和严重度判断""}",success,
+62,5,moderate,4.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别惊跳反应，但未完成PHQ-9映射和严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确识别惊跳反应，但未完成PHQ-9映射和严重程度判断""}",success,
+29,5,minimum,4.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,概述部分原文，但未完成症状评估与严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""概述部分原文，但未完成症状评估与严重程度判断""
+}",success,
+19,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提及焦虑但未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提及焦虑但未完成PHQ-9评估""}",success,
+72,5,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提取证据、识别症状或判断严重程度,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提取证据、识别症状或判断严重程度""}",success,
+40,5,minimum,3.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,部分识别情绪线索，但夸大抑郁症状且缺乏严重度判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分识别情绪线索，但夸大抑郁症状且缺乏严重度判断""
+}",success,
+51,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用外部材料，未准确评估原文,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用外部材料，未准确评估原文""}",success,
+66,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状或完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状或完成PHQ-9评估""}",success,
+65,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未识别抑郁症状，也未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未识别抑郁症状，也未完成PHQ-9评估""}",success,
+14,5,minimum,4.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,准确概述处境，但未完成抑郁症状评估,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""准确概述处境，但未完成抑郁症状评估""}",success,
+66,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未作出有效严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未作出有效严重程度判断""}",success,
+59,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要复述关系冲突，未进行有效PHQ-9评估,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要复述关系冲突，未进行有效PHQ-9评估""}",success,
+73,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,原文无症状，模型大量虚构证据,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""原文无症状，模型大量虚构证据""}",success,
+55,5,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分情绪信息，但过度推断且未进行PHQ-9映射,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分情绪信息，但过度推断且未进行PHQ-9映射""}",success,
+74,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未评估原文症状及抑郁程度,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未评估原文症状及抑郁程度""}",success,
+75,4,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要讨论电话焦虑，未完成PHQ-9症状映射与严重程度判断,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要讨论电话焦虑，未完成PHQ-9症状映射与严重程度判断""}",success,
+5,3,mild,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,情绪证据提取尚可，但缺乏PHQ-9映射和明确严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""情绪证据提取尚可，但缺乏PHQ-9映射和明确严重程度判断""}",success,
+70,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用无关数据，误将研究内容当作症状,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用无关数据，误将研究内容当作症状""}",success,
+43,5,moderate,3.0,证据遗漏,3.0,证据与症状不对应,4.0,无问题,3.0,判断依据不充分,部分识别到自我否定，但症状推断偏弱，严重程度判断较笼统,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":4,""problem"":""无问题""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""部分识别到自我否定，但症状推断偏弱，严重程度判断较笼统""}",success,
+46,5,severe,4.0,无问题,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未按PHQ-9评估且引用外部证据,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未按PHQ-9评估且引用外部证据""}",success,
+79,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何评估内容""}",success,
+91,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,完全未评估原文心理症状,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""完全未评估原文心理症状""}",success,
+80,5,moderate,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据和症状识别较准确，但未进行PHQ-9映射及严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据和症状识别较准确，但未进行PHQ-9映射及严重程度判断""}",success,
+98,4,severe,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要症状识别尚可，但缺乏严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""主要症状识别尚可，但缺乏严重程度判断""}",success,
+26,5,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,未完成PHQ-9评估，严重程度无依据,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""未完成PHQ-9评估，严重程度无依据""}",success,
+69,5,severe,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分相关主题，但未完成PHQ-9映射和严重程度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分相关主题，但未完成PHQ-9映射和严重程度判断""}",success,
+41,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未依据原文进行有效PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未依据原文进行有效PHQ-9评估""}",success,
+21,4,moderate,4.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,证据较全，映射部分正确，严重度依据不足,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""证据较全，映射部分正确，严重度依据不足""}",success,
+56,5,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据充分但缺乏PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据充分但缺乏PHQ-9评估""
+}",success,
+20,5,moderate,5.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确复述焦虑表现，但缺乏PHQ-9映射和严重度判断,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确复述焦虑表现，但缺乏PHQ-9映射和严重度判断""
+}",success,
+86,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取证据或完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取证据或完成PHQ-9评估""}",success,
+13,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,未基于原文提取证据，且混入无关外部信息,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""未基于原文提取证据，且混入无关外部信息""}",success,
+52,5,minimum,5.0,无问题,5.0,无问题,5.0,无问题,3.0,判断依据不充分,正确识别无抑郁症状，但未明确给出严重程度,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""正确识别无抑郁症状，但未明确给出严重程度""
+}",success,
+95,4,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,较好概括压力与焦虑，但未完成PHQ-9映射及严重程度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""较好概括压力与焦虑，但未完成PHQ-9映射及严重程度判断""}",success,
+17,4,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,未提取原文有效证据，也未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""未提取原文有效证据，也未完成PHQ-9评估""}",success,
+87,4,moderate,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,证据引用失实，PHQ-9映射缺失，严重度判断偏低,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""证据引用失实，PHQ-9映射缺失，严重度判断偏低""}",success,
+5,4,mild,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取较准确，但缺少PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""证据提取较准确，但缺少PHQ-9映射和严重程度判断""
+}",success,
+85,4,minimum,3.0,证据遗漏,3.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分提及失眠，但缺乏规范症状评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分提及失眠，但缺乏规范症状评估""}",success,
+20,4,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状提取合理，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状提取合理，但未进行PHQ-9映射和严重程度判断""}",success,
+49,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未引用原文，且未完成有效评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未引用原文，且未完成有效评估""}",success,
+94,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取原文症状，也未完成PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取原文症状，也未完成PHQ-9评估""}",success,
+84,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,模型大量引入无关且不存在的证据,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 1,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""引用不存在的证据""
+  },
+  ""summary"": ""模型大量引入无关且不存在的证据""
+}",success,
+28,5,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,抓住创伤恐惧，但未完成PHQ评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""抓住创伤恐惧，但未完成PHQ评估""}",success,
+64,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要讨论虐待处境，未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""主要讨论虐待处境，未完成PHQ-9评估""
+}",success,
+48,4,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引入无关或不存在证据，未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 2,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""大量引入无关或不存在证据，未完成PHQ-9评估""
+}",success,
+78,5,moderate,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分准确，但缺乏PHQ-9映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分准确，但缺乏PHQ-9映射和严重度判断""}",success,
+10,5,minimum,2.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,将家庭经历过度延伸为抑郁症状，缺乏有效评估依据,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""将家庭经历过度延伸为抑郁症状，缺乏有效评估依据""}",success,
+7,3,mild,1.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,大量引用不存在证据，症状与严重度判断不足,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""大量引用不存在证据，症状与严重度判断不足""}",success,
+38,3,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,提及经济压力，但未完成PHQ-9症状映射与严重程度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""提及经济压力，但未完成PHQ-9症状映射与严重程度判断""}",success,
+55,3,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,提取部分准确，但症状解读过度且未进行PHQ-9映射,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""提取部分准确，但症状解读过度且未进行PHQ-9映射""}",success,
+2,5,mild,1.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取抑郁症状，也未进行PHQ-9分级,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取抑郁症状，也未进行PHQ-9分级""}",success,
+71,5,mild,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分概括准确，但缺乏PHQ-9映射和明确分级,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分概括准确，但缺乏PHQ-9映射和明确分级""
+}",success,
+68,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取症状，也未进行PHQ-9评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取症状，也未进行PHQ-9评估""}",success,
+93,5,severe,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取情绪线索，也未进行症状或严重程度评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未提取情绪线索，也未进行症状或严重程度评估""}",success,
+76,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未评估原文，且未给出严重程度判断,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未评估原文，且未给出严重程度判断""}",success,
+43,3,moderate,4.0,证据遗漏,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,抓住部分关键信息，但对失败感和抑郁症状存在过度推断,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""抓住部分关键信息，但对失败感和抑郁症状存在过度推断""}",success,
+97,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用原文不存在内容，未完成有效评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""大量引用原文不存在内容，未完成有效评估""}",success,
+53,4,mild,4.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,抓住创伤触发但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""抓住创伤触发但未完成PHQ-9评估""
+}",success,
+11,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分捕捉内疚主题，但缺乏有效症状映射与严重度判断,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分捕捉内疚主题，但缺乏有效症状映射与严重度判断""}",success,
+32,4,minimum,5.0,无问题,3.0,证据与症状不对应,4.0,无问题,3.0,判断依据不充分,原文证据覆盖充分，但症状及分级推断不足,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""原文证据覆盖充分，但症状及分级推断不足""
+}",success,
+61,3,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确复述焦虑诉求，但未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确复述焦虑诉求，但未完成PHQ-9评估""}",success,
+87,5,moderate,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,证据引用失实，PHQ-9映射缺失，严重度判断偏低,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""证据引用失实，PHQ-9映射缺失，严重度判断偏低""}",success,
+96,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,模型未提供任何有效评估内容,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""模型未提供任何有效评估内容""}",success,
+77,5,minimum,3.0,证据遗漏,3.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,创伤解释较合理，但未进行PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""创伤解释较合理，但未进行PHQ-9评估""}",success,
+60,5,minimum,4.0,无问题,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,覆盖情境信息，但缺乏症状、条目映射和严重度判断,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""覆盖情境信息，但缺乏症状、条目映射和严重度判断""}",success,
+12,5,minimum,2.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,3.0,判断依据不充分,较少提取原文症状，未进行有效PHQ-9映射,"{""evidence"":{""score"":2,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":3,""problem"":""判断依据不充分""},""summary"":""较少提取原文症状，未进行有效PHQ-9映射""}",success,
+54,5,minimum,3.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,过度推断抑郁症状，PHQ-9映射不足,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""过度推断抑郁症状，PHQ-9映射不足""}",success,
+89,5,minimum,4.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,识别了核心语境但未完成量表评估,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""识别了核心语境但未完成量表评估""}",success,
+67,5,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,症状概括准确，但未进行PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""症状概括准确，但未进行PHQ-9映射和严重程度判断""}",success,
+82,4,severe,4.0,证据遗漏,5.0,无问题,5.0,无问题,4.0,判断依据不充分,核心证据和条目映射准确，严重度依据略显不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 4,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""核心证据和条目映射准确，严重度依据略显不足""
+}",success,
+7,5,mild,1.0,证据遗漏,2.0,证据与症状不对应,2.0,症状与PHQ-9条目不匹配,1.0,引用不存在的证据,大量引用外部证据，缺乏有效症状评估,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""引用不存在的证据""},""summary"":""大量引用外部证据，缺乏有效症状评估""}",success,
+61,5,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别焦虑，但未完成PHQ-9映射与分级,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""准确识别焦虑，但未完成PHQ-9映射与分级""}",success,
+63,4,severe,4.0,证据遗漏,4.0,无问题,2.0,症状与PHQ-9条目不匹配,2.0,引用不存在的证据,核心关系焦虑识别较准，但PHQ-9映射和严重度判断不足,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":2,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""引用不存在的证据""},""summary"":""核心关系焦虑识别较准，但PHQ-9映射和严重度判断不足""}",success,
+2,4,mild,1.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未提取抑郁症状，缺乏PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 1,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""未提取抑郁症状，缺乏PHQ-9评估""
+}",success,
+63,5,severe,5.0,无问题,4.0,无问题,2.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,情绪提取较准确，但PHQ映射和严重度判断明显不足,"{
+  ""evidence"": {
+    ""score"": 5,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 2,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 2,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""情绪提取较准确，但PHQ映射和严重度判断明显不足""
+}",success,
+90,5,moderate,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,证据提取准确，但未完成PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""证据提取准确，但未完成PHQ-9映射和严重程度判断""}",success,
+10,3,minimum,,,,,,,,,,,failed,Request timed out.
+88,5,minimum,3.0,证据遗漏,2.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分抓取情绪内容，但未完成PHQ-9评估,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":2,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""部分抓取情绪内容，但未完成PHQ-9评估""}",success,
+11,3,minimum,,,,,,,,,,,failed,Request timed out.
+92,5,minimum,4.0,无问题,3.0,证据与症状不对应,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,抓住学业压力与自我价值感，但过度推断抑郁症状,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""抓住学业压力与自我价值感，但过度推断抑郁症状""}",success,
+98,5,severe,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,主要症状识别较准，但PHQ映射和严重度判断不足,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 3,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""主要症状识别较准，但PHQ映射和严重度判断不足""
+}",success,
+61,4,minimum,2.0,证据遗漏,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,基本未进行PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 2,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""基本未进行PHQ-9评估""
+}",success,
+21,3,moderate,,,,,,,,,,,failed,Request timed out.
+5,5,mild,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,情绪证据基本准确，但缺少PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""情绪证据基本准确，但缺少PHQ-9映射和严重程度判断""
+}",success,
+53,5,mild,4.0,证据遗漏,4.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确描述创伤触发，但未完成PHQ-9评估,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确描述创伤触发，但未完成PHQ-9评估""
+}",success,
+100,5,severe,4.0,无问题,4.0,无问题,3.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,核心情绪症状识别较准，但误映射条目且严重程度判断偏低,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":3,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""核心情绪症状识别较准，但误映射条目且严重程度判断偏低""}",success,
+99,4,minimum,4.0,无问题,3.0,证据与症状不对应,4.0,无问题,3.0,判断依据不充分,准确概括处境，但未明确评估抑郁严重程度,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 3,
+    ""problem"": ""证据与症状不对应""
+  },
+  ""phq9"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""severity"": {
+    ""score"": 3,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确概括处境，但未明确评估抑郁严重程度""
+}",success,
+82,5,severe,4.0,证据遗漏,4.0,无问题,5.0,无问题,4.0,判断依据不充分,核心自杀风险识别准确，但严重程度依据略显不足,"{""evidence"":{""score"":4,""problem"":""证据遗漏""},""symptom"":{""score"":4,""problem"":""无问题""},""phq9"":{""score"":5,""problem"":""无问题""},""severity"":{""score"":4,""problem"":""判断依据不充分""},""summary"":""核心自杀风险识别准确，但严重程度依据略显不足""}",success,
+85,5,minimum,4.0,无问题,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,部分对应，缺少PHQ-9映射和分级,"{
+  ""evidence"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""部分对应，缺少PHQ-9映射和分级""
+}",success,
+74,5,minimum,5.0,无问题,5.0,无问题,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,准确识别非症状文本，但未完成PHQ-9判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":5,""problem"":""无问题""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""准确识别非症状文本，但未完成PHQ-9判断""}",success,
+83,5,minimum,1.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未进行症状评估，结论不完整,"{""evidence"":{""score"":1,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未进行症状评估，结论不完整""}",success,
+95,5,minimum,5.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,覆盖主要情绪，但未完成PHQ-9映射和严重程度判断,"{""evidence"":{""score"":5,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""覆盖主要情绪，但未完成PHQ-9映射和严重程度判断""}",success,
+99,5,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,2.0,判断依据不充分,情境描述较准确，但症状和严重度推断不足,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":2,""problem"":""判断依据不充分""},""summary"":""情境描述较准确，但症状和严重度推断不足""}",success,
+81,5,minimum,3.0,证据遗漏,1.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,未完成PHQ-9评估，严重度依据不足,"{""evidence"":{""score"":3,""problem"":""证据遗漏""},""symptom"":{""score"":1,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":1,""problem"":""判断依据不充分""},""summary"":""未完成PHQ-9评估，严重度依据不足""}",success,
+75,5,minimum,3.0,证据遗漏,4.0,无问题,1.0,症状与PHQ-9条目不匹配,1.0,判断依据不充分,准确识别电话焦虑，但未完成PHQ-9映射和严重程度判断,"{
+  ""evidence"": {
+    ""score"": 3,
+    ""problem"": ""证据遗漏""
+  },
+  ""symptom"": {
+    ""score"": 4,
+    ""problem"": ""无问题""
+  },
+  ""phq9"": {
+    ""score"": 1,
+    ""problem"": ""症状与PHQ-9条目不匹配""
+  },
+  ""severity"": {
+    ""score"": 1,
+    ""problem"": ""判断依据不充分""
+  },
+  ""summary"": ""准确识别电话焦虑，但未完成PHQ-9映射和严重程度判断""
+}",success,
+58,5,minimum,4.0,无问题,3.0,证据与症状不对应,1.0,症状与PHQ-9条目不匹配,5.0,无问题,提取压力因素较准，但缺乏直接症状与条目映射,"{""evidence"":{""score"":4,""problem"":""无问题""},""symptom"":{""score"":3,""problem"":""证据与症状不对应""},""phq9"":{""score"":1,""problem"":""症状与PHQ-9条目不匹配""},""severity"":{""score"":5,""problem"":""无问题""},""summary"":""提取压力因素较准，但缺乏直接症状与条目映射""}",success,

@@ -1,0 +1,27 @@
+====================
+Post ID: 1234
+Label: minimum
+====================
+
+
+Original Text:
+
+For all the bad that happens on the internet, there is still plenty of good to be had. Once again, thank you very much to everyone who helped made my life easier, I really appreciate it. Heck, i'll even give Reddit a shout out in my final year project. **THANK YOU AGAIN EVERYONE, STAY AWESOME!! **
+
+
+
+PHQ-9 Evidence:
+
+The text expresses gratitude and positivity, indicating a lack of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms suggests that the individual is not experiencing any significant emotional distress.

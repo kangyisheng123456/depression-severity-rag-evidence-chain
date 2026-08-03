@@ -1,0 +1,27 @@
+====================
+Post ID: 406
+Label: moderate
+====================
+
+
+Original Text:
+
+I was physically and sexually abused by my mom as a kid. She would pull my pants down and fondle my genitals from the time I was a child up until I moved out for college. This is something where I know it happened, and I can remember time after time how it had happened. About a month ago, though, I had a really vivid and visceral nightmare about a form of sexual abuse that I can't place in a timeline like I can with the other types of abuse. In this nightmare, my mom and I are naked in bed and she is touching me, until I get so scared that I push her away and fall out of the bed.
+
+
+
+PHQ-9 Evidence:
+
+The text describes experiences of physical and sexual abuse, vivid nightmares related to these experiences, and feelings of fear and distress associated with the memories.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by distress over past abuse).', '2': 'Feeling down, depressed, or hopeless (implied by the impact of abuse).', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (implied by vivid nightmares).', '4': 'Feeling tired or having little energy (implied by emotional distress).', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by the trauma of abuse).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by the fear and distress in the nightmare).'}
+
+
+
+Severity Reasoning:
+
+The individual describes significant trauma and distress related to past abuse, which can lead to moderate depressive symptoms. The vivid nightmares and emotional impact suggest a level of severity that aligns with moderate depression.

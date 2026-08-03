@@ -1,0 +1,27 @@
+====================
+Post ID: 2220
+Label: minimum
+====================
+
+
+Original Text:
+
+My mother is a narcissist. A few months ago I pulled up my credit report and discovered that my mother had stolen my identity in 2015– but had just paid off the balance. I asked her about it and she admitted it without apologizing. A few weeks ago I was thinking about what I owe in student loans, and it wasn’t adding up. I asked her if she ever pulled out extra money for herself, and she snapped.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms or feelings of sadness, hopelessness, or other related issues. It primarily discusses a situation involving identity theft and family conflict without indicating emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms or feelings suggests that the individual is not experiencing significant emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 349
+Label: minimum
+====================
+
+
+Original Text:
+
+-when talking to someone i get out of breath easily while talking (newest one) -can't sit properly, I have to sit in a weird position or else its really uncomfortable -easily startled (for example, im sitting in my room, watching youtube and all of a sudden someone opens the door and I get startled) in general im really not a easy to scare person, but this is ridicilous.. Im wondering if I can get rid of these symptoms, if its possible, sometimes I think that im neck deep in this anxiety that there is no way back to 100% normal... but then again sometimes I tell myself everything will be good again. So yea, some tips ,similar experiences / symptoms / if and how did you get rid of them are gladly appreciated:) Thanks !
+
+
+
+PHQ-9 Evidence:
+
+The text mentions symptoms such as getting out of breath easily while talking, discomfort in sitting, and being easily startled. However, there are no direct mentions of depressive symptoms such as little interest or pleasure in doing things, feeling down or hopeless, or other specific PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Easily startled could relate to anxiety symptoms but does not map directly to PHQ-9 items.', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anxiety and discomfort but does not report any depressive symptoms that would align with the PHQ-9 criteria for minimum, mild, moderate, or severe depression. The absence of specific depressive symptoms supports the minimum label.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2372
+Label: minimum
+====================
+
+
+Original Text:
+
+I phoned my actual therapist, but mostly I sat alone and chained smoked, if someone talked to me I tried to be nice and polite, and I simply reminded myself that all the evidence showed this would be possible in September, that only by acting out could I fuck it up. So I left well, pretending hopefulness I did not feel, with everyone's well wishes. Now I return tomorrow. Disability is paying for my ride, I am taking the train for the first time. It was really a wonderful place.
+
+
+
+PHQ-9 Evidence:
+
+I sat alone and chained smoked, if someone talked to me I tried to be nice and polite, pretending hopefulness I did not feel.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (implied by sitting alone and smoking) 2. Feeling down, depressed, or hopeless. (implied by pretending hopefulness) 4. Feeling tired or having little energy. (implied by sitting alone)
+
+
+
+Severity Reasoning:
+
+The evidence suggests minimal depressive symptoms, as the individual is able to engage in social niceties and has a plan for the future, despite feeling a lack of genuine hopefulness.

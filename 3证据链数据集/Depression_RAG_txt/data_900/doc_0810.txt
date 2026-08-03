@@ -1,0 +1,27 @@
+====================
+Post ID: 1196
+Label: moderate
+====================
+
+
+Original Text:
+
+I keep getting this... creeping/moving feeling in my stomach. Right below where my ribs part, maybe slightly to the right. I have no idea what it is but I've never had stomach issues with my anxiety. It just started in the past couple of weeks. Admittedly my anxiety has been a lot worse lately.
+
+
+
+PHQ-9 Evidence:
+
+Anxiety has been a lot worse lately.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy (implied by increased anxiety).
+
+
+
+Severity Reasoning:
+
+The individual reports a significant increase in anxiety, which can correlate with depressive symptoms, particularly if it affects daily functioning.

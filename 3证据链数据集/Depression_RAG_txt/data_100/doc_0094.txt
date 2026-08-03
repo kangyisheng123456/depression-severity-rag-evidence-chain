@@ -1,0 +1,27 @@
+====================
+Post ID: 146
+Label: severe
+====================
+
+
+Original Text:
+
+They’re like flashbacks and everything I hated that he did , I want this new person to do to me to the point where I break down again. What the fuck is wrong with me please. These are violent degrading fantasies and they make me feel like a really disturbed person. The thought after an orgasm literally makes me cry. Someone out there has to know what I’m talking about please.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of distress, violent degrading fantasies, and emotional breakdowns, which suggest significant emotional turmoil and possible self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by distress and breakdown)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by emotional breakdown)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied by feeling disturbed)', '7': 'Trouble concentrating on things (implied by distress and flashbacks)', '8': 'Moving or speaking so slowly or being unusually fidgety (not explicitly mentioned)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself (implied by violent fantasies and emotional distress)'}
+
+
+
+Severity Reasoning:
+
+The presence of violent degrading fantasies, emotional breakdowns, and significant distress indicates severe depressive symptoms. The text reflects a high level of emotional pain and possible self-harm thoughts.

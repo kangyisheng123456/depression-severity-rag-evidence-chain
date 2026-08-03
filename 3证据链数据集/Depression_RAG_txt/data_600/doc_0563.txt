@@ -1,0 +1,27 @@
+====================
+Post ID: 837
+Label: minimum
+====================
+
+
+Original Text:
+
+I think it was last year, we could hear the little girl crying out so loud inside their home, we called the cops. This is just a rumor, but our next-door neighbors say that the house is actually under police watch, and that they're drug dealers. The dad is some heavily obese man who should probably invest in larger shirts, and he doesn't leave the home. There are always cars coming and going from the house, sometimes the same cars, other times cars we've never seen before. Ya know, to buy drugs and shit.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms such as little interest or pleasure in doing things, feeling down, trouble sleeping, fatigue, poor appetite, feelings of worthlessness, trouble concentrating, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'.

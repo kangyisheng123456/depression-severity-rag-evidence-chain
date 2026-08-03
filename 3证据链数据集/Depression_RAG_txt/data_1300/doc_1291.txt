@@ -1,0 +1,27 @@
+====================
+Post ID: 1843
+Label: minimum
+====================
+
+
+Original Text:
+
+The day I actually did it he wasn't there. He had stormed off shouting 'you're fucking useless'. At the time, this had spurred me on and I actually ended up riding without any help. We used to work together as he is a builder, so he would ask me to get him a Philips screwdriver. As an adult I assume most people know what a Philips screwdriver is but as a young boy I didn't.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being called 'useless' and a sense of inadequacy, but does not provide evidence of persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests a moment of feeling inadequate but lacks the frequency and duration required to classify as mild or higher severity.

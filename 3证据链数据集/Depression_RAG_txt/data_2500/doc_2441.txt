@@ -1,0 +1,27 @@
+====================
+Post ID: 2437
+Label: 
+====================
+
+
+Original Text:
+
+Sure it was almost 3 years ago (in July) two months into my first job out of university. I got bit in the leg and continued on like it was nothing. I only fell apart October 2016. I must have been living in survival mode until I got the call that the man who saved my life was getting recognized with a bravery award. Hearing those words, I literally felt my chest rip open and haven't been able to close the wound since.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a significant emotional response to a past event, specifically feeling a deep emotional pain ('felt my chest rip open') after hearing about a bravery award. However, there are no clear indications of persistent depressive symptoms over the past two weeks as per the PHQ-9 criteria.
+
+
+
+PHQ-9 Symptom Mapping:
+
+The emotional response could relate to Item 2 (Feeling down, depressed, or hopeless), but it does not provide evidence of frequency or duration to classify it as a symptom occurring over the past two weeks.
+
+
+
+Severity Reasoning:
+
+The severity label 'minimum' is reasonable because the text does not provide sufficient evidence of ongoing depressive symptoms that would meet the criteria for mild or higher severity. The emotional response described appears to be tied to a specific event rather than a sustained depressive state.

@@ -1,0 +1,27 @@
+Post ID: 148
+
+Label: minimum
+
+Original Text:
+
+If I continue, I start to physically feel like I'm floating and nauseated. My instincts tell me to run.  I am to begin to treatment next week and was wondering if anyone has used a weighted blanket. If so, did it help with the physical symptoms? Ive expressed my fear to the specialist I am seeing.
+
+PHQ-9 Evidence:
+
+The text mentions feelings of floating and nausea, which may indicate physical symptoms related to anxiety or distress, but does not explicitly mention any of the nine PHQ-9 symptoms occurring during the past two weeks.
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the symptoms described do not align with the specific items listed.
+
+Severity Reasoning:
+
+The individual expresses a fear and mentions upcoming treatment, but there are no clear indicators of depressive symptoms as defined by the PHQ-9. The absence of specific symptoms suggests minimal impact on mood or functioning.
+
+Classification Rationale:
+
+Given the lack of explicit depressive symptoms and the mention of seeking treatment, the severity label of 'minimum' is appropriate as it indicates none or minimal depressive symptoms.
+
+Intervention Strategy:
+
+Consider exploring relaxation techniques, mindfulness practices, or discussing the use of a weighted blanket with a healthcare provider to address physical symptoms and anxiety.

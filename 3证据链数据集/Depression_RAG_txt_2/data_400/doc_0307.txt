@@ -1,0 +1,27 @@
+Post ID: 101
+
+Label: moderate
+
+Original Text:
+
+She's the first person I've ever really opened up to. I haven't told her everything about whats happened, but she does know about my anxiety (which I get from my PTSD) and she reacts sportively to it. To some extent, I let me be "myself" around her, whatever I am. She's moving. She's moving to Maryland.
+
+PHQ-9 Evidence:
+
+The text mentions anxiety related to PTSD, which can be associated with depressive symptoms, but does not provide specific frequency information for the nine PHQ-9 items. The mention of opening up to someone and feeling able to be 'myself' suggests some level of emotional struggle, but does not explicitly indicate the frequency of depressive symptoms.
+
+PHQ-9 Symptom Mapping:
+
+The text does not explicitly map to specific PHQ-9 items due to lack of frequency information. However, anxiety and PTSD can relate to feelings of being down or hopeless, which may connect to items 1 and 2.
+
+Severity Reasoning:
+
+The known severity label is moderate, which may be inferred from the mention of anxiety and PTSD, indicating a level of emotional distress. However, without specific frequency data, this remains an estimate.
+
+Classification Rationale:
+
+The classification as moderate is based on the context of anxiety and PTSD, which can contribute to moderate depressive symptoms, but the lack of specific symptom frequency limits the ability to confirm this categorically.
+
+Intervention Strategy:
+
+Encourage the individual to seek professional support, such as therapy, to address anxiety and PTSD. Suggest building a support network and engaging in self-care practices to manage emotional distress.

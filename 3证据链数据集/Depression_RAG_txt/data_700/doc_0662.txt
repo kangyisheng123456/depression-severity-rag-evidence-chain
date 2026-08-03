@@ -1,0 +1,27 @@
+====================
+Post ID: 974
+Label: moderate
+====================
+
+
+Original Text:
+
+My main thing lately is that everything is making me feel overwhelmed and stressed out even in non-stressful situations, just every day life. I have a good life that is a lot less stressful than most but it seems to cause me a lot more stress than it would to anyone else like my wife for example. I feel like I'm always on the edge and my head is going to explode in angry/frustration over nothing at all. I've been checked out many times, full blood work and other tests and everything perfect with my health as far as my Dr is concerned. I've always had an idea in my head that I would do anything and everything to avoid taking medications and I've been convinced that I can deal with this on my own and if I can't then I'm doing something wrong.
+
+
+
+PHQ-9 Evidence:
+
+Feeling overwhelmed and stressed out in non-stressful situations, feeling on edge, experiencing anger/frustration over nothing.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being overwhelmed and stressed, which indicates a level of emotional distress. The mention of feeling on edge and experiencing frustration suggests a significant impact on their daily life, aligning with moderate depressive symptoms.

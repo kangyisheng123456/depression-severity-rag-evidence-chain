@@ -1,0 +1,27 @@
+Post ID: 1272
+
+Label: severe
+
+Original Text:
+
+In a shame spiral, validation after asking feedback from peers, I'm over-reacting or too sensitive. Thank god my GF still loves me. I am in states of hypervigilance, catastrophizing, and hypersensitivity and it blows. Just needing to write this out, it helps. Thank you for reading.
+
+PHQ-9 Evidence:
+
+states of hypervigilance, catastrophizing, and hypersensitivity
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+Severity Reasoning:
+
+The presence of hypervigilance, catastrophizing, and hypersensitivity suggests significant emotional distress, which aligns with severe depressive symptoms.
+
+Classification Rationale:
+
+The text indicates a high level of emotional turmoil and distress, which supports the classification of severe based on the potential implications of the symptoms described.
+
+Intervention Strategy:
+
+Encourage seeking professional support to address emotional distress and explore coping strategies.

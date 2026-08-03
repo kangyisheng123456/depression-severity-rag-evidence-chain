@@ -1,0 +1,27 @@
+====================
+Post ID: 2196
+Label: 
+====================
+
+
+Original Text:
+
+When I asked her how it happened, she said her brother had accidentally elbowed her in the face when they were 'rough-housing'. There was something about the way she said it that seemed a bit off to me - like she had been practising her excuse (or maybe that was in my head). Whatever the case it struck me as maybe a little weird that a couple of 20-something siblings would be play-fighting with each other like 10 year olds. This morning, after an absence of several days, she arrived at the office with a broken wrist. Her arm is in a cast and she has metal rods holding the broken bones in place.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It describes an incident involving a broken wrist and a sibling interaction, but does not mention feelings of sadness, hopelessness, or any other symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 are present in the text.
+
+
+
+Severity Reasoning:
+
+Given that there are no depressive symptoms indicated in the text, the severity label of 'minimum' is reasonable as it reflects the absence of any significant depressive symptoms.

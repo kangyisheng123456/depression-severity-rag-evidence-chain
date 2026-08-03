@@ -1,0 +1,27 @@
+====================
+Post ID: 1268
+Label: severe
+====================
+
+
+Original Text:
+
+It did take a long time after we got together to believe he wouldn't, but now I actually believe he'd lay down his life to protect me. And I don't think I deserve that. I'm just so sad and filled with so much self-loathing today. The memories literally make me sick, make me vomit, which I don't need to be doing right now after a major surgery. I just want to erase it all.
+
+
+
+PHQ-9 Evidence:
+
+sad, filled with self-loathing, memories make me sick, make me vomit, just want to erase it all
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant sadness, self-loathing, and distressing memories that lead to physical symptoms like vomiting. The desire to erase these feelings indicates a profound level of emotional pain.

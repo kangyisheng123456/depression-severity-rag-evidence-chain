@@ -1,0 +1,27 @@
+====================
+Post ID: 2003
+Label: minimum
+====================
+
+
+Original Text:
+
+After that I ran to Mexico, just across the border to heal. I needed my daughter to get better to press charges. I didn’t want to risk him walking away free because my daughter wouldn’t talk. She was physically and emotionally hurt. For years without sleep, several visits to the ER because of panick attacks, plus terrible head aches caused by a cyst in the back left side of her brain.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions the daughter being physically and emotionally hurt, experiencing panic attacks, and having terrible headaches, but does not provide specific frequency information for any of the PHQ-9 items. The mention of needing to heal and the context of the situation suggests distress but does not indicate the presence of depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items can be directly mapped due to lack of frequency information.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because, while there are indications of distress related to the daughter's situation, there are no clear symptoms of depression as defined by the PHQ-9, nor is there sufficient information to assess the frequency of any symptoms.

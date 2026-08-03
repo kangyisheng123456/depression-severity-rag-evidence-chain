@@ -1,0 +1,27 @@
+====================
+Post ID: 558
+Label: moderate
+====================
+
+
+Original Text:
+
+Hello All, I'm 27yrs old male, 100kg 194cm. For one year and half maybe I'm suffering from: **Chronic daily headache (dull behind left eye, pressure like)** * When try to think or remember something it seems to getting worse
+
+
+
+PHQ-9 Evidence:
+
+Chronic daily headache (dull behind left eye, pressure like) and difficulty thinking or remembering.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': '0', '2': '0', '3': '0', '4': '2', '5': '0', '6': '0', '7': '2', '8': '0', '9': '0'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing chronic daily headaches that worsen with cognitive effort, indicating a level of fatigue and trouble concentrating.

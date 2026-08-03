@@ -1,0 +1,27 @@
+====================
+Post ID: 501
+Label: moderate
+====================
+
+
+Original Text:
+
+I was also forced (with threat of prison time) to get asleep apnea test. Fastest response from the VA I’ve ever seen. Within 36 hours I was diagnosed and set up with a CPAP machine. Matches up with my ex-wife’s thoughts that I don’t sleep more than 30 min before coughing myself awake and throwing fists. Burn pits fucking suck.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions difficulty sleeping, as indicated by the statement about not sleeping more than 30 minutes before waking up due to coughing. This aligns with PHQ-9 item 3 (Trouble falling or staying asleep). Additionally, the mention of being forced to undergo a sleep apnea test due to threats suggests a level of distress related to sleep issues, which could indicate feelings of being overwhelmed or hopeless, aligning with item 2 (Feeling down, depressed, or hopeless).
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant sleep disturbances and a sense of distress related to their situation, which suggests moderate depressive symptoms. The mention of being forced into a medical test under threat indicates a level of stress and helplessness, contributing to the overall assessment of moderate severity.

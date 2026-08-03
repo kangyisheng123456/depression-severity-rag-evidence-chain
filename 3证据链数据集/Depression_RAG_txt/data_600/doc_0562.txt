@@ -1,0 +1,27 @@
+====================
+Post ID: 843
+Label: minimum
+====================
+
+
+Original Text:
+
+ *Disclaimer: This Discord is not at all affiliated with this subreddit and is not moderated by anyone from the moderating team here. * Hi all! I run a general mental health peer support chatroom on Discord for people 18\+. At over 2600 members, we still maintain a close community\-oriented atmosphere with rules in place and moderators present at all times.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms of depression or related experiences. It focuses on the operation of a mental health peer support chatroom without mentioning any personal feelings or experiences of the author or participants.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms extracted from the text to map to PHQ-9 items.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms or experiences in the text supports the classification of 'minimum' severity.

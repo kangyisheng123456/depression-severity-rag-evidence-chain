@@ -1,0 +1,27 @@
+====================
+Post ID: 559
+Label: minimum
+====================
+
+
+Original Text:
+
+<url> My mother is 60 years old and has been somewhat homeless for over 2 years now in a city about a 3 hour drive away from me. She often meets people on the street that allow her to stay with them for a little while, but it seems that many get tired of her mania/excessive talking and lock her out. Also, important to note: she is an alcoholic, very intelligent (was a biologist), has had mental issues since 2005, and has been in and out of correctional facilities for various things related to drugs/drinking and violating parole. I haven't noticed her in a depressive state for over 3 years now.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates that the individual has not been in a depressive state for over 3 years, suggesting a lack of depressive symptoms during that time.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms over the past 3 years supports the classification of minimum severity, as there are no indications of current depressive feelings or behaviors.

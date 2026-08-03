@@ -1,0 +1,27 @@
+====================
+Post ID: 1368
+Label: moderate
+====================
+
+
+Original Text:
+
+But I told him that I’m not over it and his response was kinda like “ I feel so guilty, it makes my life hard, I wish you could just forgive me.” So now I feel pressured to forgive him and it’s frustrating because he didn’t give a damn about my feelings when I was 9 and crying my eyes out because I just saw my dad push mom and hit her. In fact, I remember him telling me to shut up. He didn’t give a damn about my brother when he pushed him against a wall to yell at him when he was only in middle school. And I can’t help but feel like that fueled my brothers heroin addiction that almost killed him and still could cause he recently relapsed. I’m just so angry and I don’t want to be.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anger and frustration related to past trauma and current pressures to forgive, indicating emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual demonstrates significant emotional distress, including feelings of anger and frustration, which aligns with moderate depressive symptoms. The reference to past trauma and its impact on family dynamics suggests a deeper emotional struggle.

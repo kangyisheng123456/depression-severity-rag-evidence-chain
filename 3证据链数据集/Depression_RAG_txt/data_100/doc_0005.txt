@@ -1,0 +1,27 @@
+====================
+Post ID: 14
+Label: minimum
+====================
+
+
+Original Text:
+
+My mom finally had a response, basically my brother works very hard (and he does, he does manual work, which I know is very hard) but nothing regarding me. I don't know what to do- maybe I am overreacting but I don't know.  P.s. my brother stays out of everything, he is kind and asks me questions but doesn't play games with my sister and is usually out of the room doing something.   **tl;dr**:I feel like no matter what I do - my family is disappointed at me and if I ask to not be fun of it just gets worse.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of disappointment and a sense of being misunderstood by family, which may indicate low mood or feelings of inadequacy, but does not provide specific frequency or severity of symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Feeling like family is disappointed', '2': 'Feeling down or hopeless about family dynamics'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of multiple depressive symptoms or their frequency, suggesting that the individual may be experiencing mild emotional distress rather than significant depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 110
+Label: minimum
+====================
+
+
+Original Text:
+
+My heart races and my hands start to sweat, I immediately feel as if I need to pee and then worry as there’s no bathroom (on the train at least). The unknown is the problem here – how long will I be trapped? I know this is stupid – I know I am fine, I know in all likelihood we will be moving again shortly, but it’s the constant what ifs that set me off. I look around and everyone else looks perfectly calm – perhaps mumbling at the inconvenience, but I am gripped with fear. I hate it.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of fear and anxiety, particularly in a situation where the individual feels trapped. There is no mention of depressive symptoms such as low mood, lack of interest, or energy loss, which are key indicators in the PHQ-9 assessment.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Feelings of restlessness or anxiety in a confined space could relate to item 8, but it does not indicate a depressive symptom.', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses anxiety and fear rather than depressive symptoms. The absence of key depressive indicators such as low mood, lack of interest, or energy loss supports a classification of minimum severity.

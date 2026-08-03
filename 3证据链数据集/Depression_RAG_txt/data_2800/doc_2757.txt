@@ -1,0 +1,27 @@
+====================
+Post ID: 2756
+Label: 
+====================
+
+
+Original Text:
+
+This is mostly a reminder to myself to use the pill box I purchased awhile ago rather than just taking pills straight from the bottle. I just felt like I needed to get this out there somewhere, somehow. UPDATE 02/02/17:  If you're like me, you obsessively search forums like this one, so I thought I'd post what happened since then. It took me awhile to find a psychiatrist that was accepting patients, but I finally saw one yesterday. In regards to the strange symptoms I had as a result of taking the 2nd pill by accident, she said that "since 20mg is already the max dose of Lexapro, taking 40mg could produce psychotic symptoms."
+
+
+
+PHQ-9 Evidence:
+
+The text mentions the need to use a pill box and discusses symptoms related to taking medication, but does not provide specific evidence of depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating that there are no or minimal depressive symptoms present based on the provided text.

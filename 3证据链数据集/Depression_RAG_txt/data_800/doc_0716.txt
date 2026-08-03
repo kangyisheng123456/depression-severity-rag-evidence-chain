@@ -1,0 +1,27 @@
+====================
+Post ID: 1059
+Label: mild
+====================
+
+
+Original Text:
+
+I am obviously devastated. I feel disappointed, angry, sad and rejected. I'm constantly asking myself why she no longer wants to live with me. She says she wants to have her own space to go to when she wants to be at ease, "not that she doesn't feel at ease with me, it's just different". I tried to make her see that we're supposed to make a new home for ourselves where we will both feel at ease, but to no avail.
+
+
+
+PHQ-9 Evidence:
+
+I feel disappointed, angry, sad and rejected.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of disappointment, anger, sadness, and rejection, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as significant self-harm thoughts or pervasive hopelessness.

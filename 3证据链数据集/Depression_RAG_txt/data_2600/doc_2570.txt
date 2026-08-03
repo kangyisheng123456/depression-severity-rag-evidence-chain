@@ -1,0 +1,27 @@
+====================
+Post ID: 2571
+Label: 
+====================
+
+
+Original Text:
+
+I feel like one of my worst symptoms is nightmares. Not because they are overly terrifying, I don't wake up covered in sweat or out of breath. I just wake up feeling mentally and to a lesser degree physically exhausted. It just ruins my mood for the day and feels so hard to snap out of. I mostly just dream of killing my family and friends, or other random people, or people killing me or people dying.
+
+
+
+PHQ-9 Evidence:
+
+Nightmares leading to mental and physical exhaustion, difficulty snapping out of a bad mood, and dreams involving violence towards self and others.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of nightmares causing significant mental and physical exhaustion, along with feelings of being unable to improve mood and violent dream content, indicates severe distress.

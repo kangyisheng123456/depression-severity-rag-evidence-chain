@@ -1,0 +1,27 @@
+====================
+Post ID: 2347
+Label: minimum
+====================
+
+
+Original Text:
+
+Edit: She has seen a therapist that diagnosed her with PTSD based on a fear of tornadoes (that she has never been directly affected by other than her parent, father, having them go into a basement as one was nearby). I believe this to be a slight misdiagnosis and the focus of the treatment to be incorrect. I'm looking for support from others that have had similar experiences and perhaps know a bit more about the differences between PD, PTSD, and CPTSD. Going to attempt to summarize the background info with bullet points. -Together for 5 years, married for 1.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide specific evidence of depressive symptoms as per the PHQ-9 criteria. It discusses a diagnosis of PTSD and seeks support for understanding different disorders, but does not mention any symptoms related to depression such as loss of interest, feelings of hopelessness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration difficulties, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 are explicitly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label 'minimum' is reasonable as there are no indications of depressive symptoms present in the text. The focus is on PTSD and seeking support rather than expressing depressive feelings or behaviors.

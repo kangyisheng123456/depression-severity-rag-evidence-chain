@@ -1,0 +1,27 @@
+====================
+Post ID: 1604
+Label: moderate
+====================
+
+
+Original Text:
+
+**Remember Need to Know**. Only tell people about your plans if they absolutely need to know and can be trusted. Limit the number of people that know your plan; even if you trust them, they may be tricked into giving up your location **Be careful of your browsing history**. Most browsers keep a record of websites you visit.
+
+
+
+PHQ-9 Evidence:
+
+The text suggests a level of distress and concern about safety and privacy, which may indicate feelings of anxiety or depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied feelings of being overwhelmed or distressed', '3': 'Not explicitly mentioned', '4': 'Implied feelings of being overwhelmed or distressed', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Implied concern for safety and potential self-harm'}
+
+
+
+Severity Reasoning:
+
+The presence of implied distress and concern for safety suggests moderate depressive symptoms, as the individual may be experiencing significant emotional turmoil.

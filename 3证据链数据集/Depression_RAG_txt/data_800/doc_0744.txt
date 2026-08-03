@@ -1,0 +1,27 @@
+====================
+Post ID: 1089
+Label: minimum
+====================
+
+
+Original Text:
+
+I wouldn't say I'm a generally anxious person, but I have severe anxiety when it comes to my living space. I've lived alone in various apartments for a few years now, and I don't ever let people come over. I'm pretty messy, but not anything extreme enough to justify keeping people away. My boyfriend has only been over a handful of times and I do my best to rush him out. I'll go out of my way to keep people out.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses severe anxiety about their living space and avoids having people over, indicating a level of distress related to their environment. However, there are no specific depressive symptoms mentioned in the text.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the text does not indicate symptoms of depression such as loss of interest, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or suicidal thoughts.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because the text does not provide evidence of depressive symptoms as defined by the PHQ-9. The focus is on anxiety related to living space rather than depressive feelings.

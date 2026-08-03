@@ -1,0 +1,27 @@
+====================
+Post ID: 975
+Label: minimum
+====================
+
+
+Original Text:
+
+I have been living in <location> at a homeless shelter run by the Salvation Army since the beginning of February (I know it hasn't been that long but still), and I started a new job a month or so later around the beginning of March. I don't know if my boss did a google search of the address I have on record or maybe drove past it one day, but I overheard him talking to another one of the staff about how 'the homeless population here in Toronto is getting pretty bad, and how there might be a lot once the weather improves because of the people trying to leave the USA because of Trump' And since I heard this conversation, I went from having 3 shifts of 4 hours per week (12 hours per week), down to this week I have 1 shift that's only 3 hours, and he's blaming how our sales are really slow, which they are down by an average of 4% compared to last year according to the reports that are printed automatically each day. It also doesn't help that since I started a month ago, we had 11 employees and as of this morning we now have 16. Tell me why the hell if business is so slow, why did we increase the number of staff by almost 50%?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of concern about their job security and the perception of their living situation, but does not report specific depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. The individual discusses situational stressors but does not indicate feelings of sadness, hopelessness, or other symptoms that would suggest depression.

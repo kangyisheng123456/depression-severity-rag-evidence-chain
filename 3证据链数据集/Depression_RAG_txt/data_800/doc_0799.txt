@@ -1,0 +1,27 @@
+====================
+Post ID: 1175
+Label: mild
+====================
+
+
+Original Text:
+
+I started freaking out, went to the hospital because I couldn't breath. Occasionally I still feel anxiety when alone and bored at my house. My depression is now not a problem at all but the legacy it left is annoying. I feel so terrible being honest about that evil summer but recognizing my post traumatic stress makes me so happy. Any advice I've only recently been honest with myself and I think its about time I realized its not regular anxiety but ptsd.
+
+
+
+PHQ-9 Evidence:
+
+I feel so terrible being honest about that evil summer but recognizing my post traumatic stress makes me so happy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being terrible about past experiences, indicating some level of depressive symptoms, but also mentions that their depression is not a problem at all now, suggesting minimal impact on their current functioning.

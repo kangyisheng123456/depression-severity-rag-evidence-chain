@@ -1,0 +1,27 @@
+====================
+Post ID: 374
+Label: mild
+====================
+
+
+Original Text:
+
+Throwaway because this is an embarrassing issue (although everyone who knows me knows I have it). I’m sorry this is so long, I feel like I have no one to talk to about this and need to vent. I (21F) cry over the smallest things that I know I shouldn’t cry over. I have always been like this even since I was little. Whenever I get in an argument with someone, I cry and it eats away at me.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of crying over small things and emotional distress during arguments, indicating potential depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Crying over small things may relate to little interest or pleasure in doing things.', '2': 'Feeling overwhelmed by emotions suggests feeling down, depressed, or hopeless.', '4': 'Crying and emotional distress may indicate feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual experiences emotional distress and crying, which aligns with mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent low mood or self-harm thoughts.

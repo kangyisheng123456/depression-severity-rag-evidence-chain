@@ -1,0 +1,27 @@
+Post ID: 1326
+
+Label: severe
+
+Original Text:
+
+Weird title I know but I really couldn’t find any other way to describe what I’m feeling and I really struggled to think if I should post this on here or another group So for as long as I can remember I’ve always been attracted to women and only women I had absolutely no interest in men at all A few years back I had my first relationship which was really manipulative and physically abusive and I haven’t been on any dates since then Recently though (like in the last two weeks) it’s accused to me that bar an old crush from before my ex “kinda-sorta” coming back I haven’t found any women attractive at all in a while at least a year and whenever I see someone I would have normally found attractive I just get a nervous/uncomfortable feeling I can’t really describe I’m not sure if this is a response to how my ex used to get abusive if she thought I was attracted to her (like she’d insist I must want to rape her if I called her beautiful for example) and I know for a long time afterwards I felt disgusted with myself if I found someone attractive so this may just be the next step in that, like my mind doesn’t want me to feel bad for finding someone attractive so it stops finding people attractive
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of discomfort and nervousness when encountering potential attractions, which may stem from past trauma. They also mention feeling disgusted with themselves for finding someone attractive, indicating a significant emotional struggle.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The individual describes a significant emotional response to attraction, including discomfort and self-disgust, which suggests a deeper psychological impact likely related to past trauma. This aligns with severe depressive symptoms.
+
+Classification Rationale:
+
+Given the emotional distress and the impact of past abusive experiences on current feelings of attraction, the symptoms indicate a severe level of depression.
+
+Intervention Strategy:
+
+Encouragement to seek professional help, such as therapy, to address trauma and emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2395
+Label: 
+====================
+
+
+Original Text:
+
+You are being invited to participate in a research study for Heather Cornett’s dissertation at Texas Woman’s University. The purpose of the current study is to examine the role of self-advocacy in those with a severe and persistent mental illness (SPMI) and how it relates to self-stigma and life satisfaction. The research is intended to supply the researcher with information about strategies that could improve life satisfaction in individuals diagnosed with an SPMI. Completion time for the survey is approximately 15-25 minutes. Participants are only allowed to participate once in the current study.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any symptoms of depression but implies a context of mental health research, which may suggest mild depressive symptoms in individuals with severe and persistent mental illness (SPMI).
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 are directly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is mild, which may be reasonable given the context of the study focusing on individuals with SPMI, who may experience mild depressive symptoms as part of their condition.

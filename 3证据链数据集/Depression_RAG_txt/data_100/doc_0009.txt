@@ -1,0 +1,27 @@
+====================
+Post ID: 16
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm in a well paid job. I have beautiful friends, and most of the best ones are women. I'm finally at a point in my life where I feel safe, have come to terms with the past, am able to give time and money to help others. And yet despite all these blessings I've been paralysed for the last week, unable to function at work. By a lie.
+
+
+
+PHQ-9 Evidence:
+
+Unable to function at work for the last week, feeling paralyzed despite having a well-paid job and supportive friends.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by feeling paralyzed)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by being unable to function)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Trouble concentrating on things (implied by inability to function at work)', '8': 'Moving or speaking so slowly that other people could have noticed (implied by feeling paralyzed)', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses an inability to function at work for a week, which indicates significant impairment in daily activities, aligning with moderate depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2730
+Label: minimum
+====================
+
+
+Original Text:
+
+iIfelt forced to quit that job because being homeless in oakland sucks alot. Advice: dont be too proud to accept help from people who care. Lots of folks have been through tough shit and can understand. 2. Leave when you get homeless.
+
+
+
+PHQ-9 Evidence:
+
+Feeling down, depressed, or hopeless.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being forced to quit a job and experiencing homelessness, which suggests some level of distress or hopelessness.

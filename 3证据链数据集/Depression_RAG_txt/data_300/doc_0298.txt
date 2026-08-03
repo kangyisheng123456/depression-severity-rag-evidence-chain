@@ -1,0 +1,27 @@
+====================
+Post ID: 462
+Label: mild
+====================
+
+
+Original Text:
+
+I’ve started trying to write things down more. Not necessarily journal but just writing down little ideas I have in various notebooks. I’ve come to realize that when my PTSD is in full steam, my handwriting is different. I’m known in my family/friend group for having great penmanship. But now, the handwriting doesn’t even look close to before.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a change in handwriting quality, which may suggest feelings of distress or difficulty concentrating, potentially linked to PTSD symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Implied through the mention of handwriting change', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Implied through the mention of PTSD affecting handwriting', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a change in handwriting associated with PTSD, which may indicate some level of distress or difficulty concentrating, but does not provide evidence of more severe depressive symptoms.

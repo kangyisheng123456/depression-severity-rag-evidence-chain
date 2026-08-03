@@ -1,0 +1,27 @@
+Post ID: 1669
+
+Label: mild
+
+Original Text:
+
+As a high school junior, I'm always severely depressed whenever I make poor grades on something to the extent I'm always on the verge of crying. Every time this happens, I always feel like my future is bleak and hopeless, my rank is gonna drop like hell, and I'm worthless compared to the other people who do better than me. I'm always driven to think lesser of myself in comparison to other people and I always hate myself because of it. Now the pain is becoming unbearable to the point I nearly start screaming, sobbing alone in my bedroom out of grief. It's only the beginning of my junior year and I feel like hell has already descended upon me and there's little I can actually do.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of worthlessness, hopelessness about the future, and self-hatred, particularly in relation to academic performance. They mention being on the verge of crying and experiencing unbearable pain, which suggests significant emotional distress.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual reports feelings of worthlessness and hopelessness, which are indicative of depressive symptoms. However, there is no explicit mention of suicidal thoughts or self-harm, and the overall expression of distress suggests a level of emotional pain that aligns with mild depression rather than moderate or severe.
+
+Classification Rationale:
+
+The combination of feelings of worthlessness and hopelessness, along with emotional distress, supports a classification of mild depression. The absence of more severe symptoms or explicit self-harm thoughts keeps the classification within the mild range.
+
+Intervention Strategy:
+
+Encouragement to seek support from a trusted adult or mental health professional, along with strategies for managing academic stress and self-compassion exercises.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2389
+Label: 
+====================
+
+
+Original Text:
+
+Hey. I have PTSD from something totally different than my topic. I've been going to therapy for it, and it has been doing wonders for my triggers! I haven't felt this healthy in years. But, as therapy often does, it brought up some stuff I thought I had handled but turned out to be bigger than I thought.
+
+
+
+PHQ-9 Evidence:
+
+I haven't felt this healthy in years.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feeling healthy and does not indicate significant depressive symptoms.

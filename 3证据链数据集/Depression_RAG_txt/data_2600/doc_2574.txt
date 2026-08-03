@@ -1,0 +1,27 @@
+====================
+Post ID: 2573
+Label: 
+====================
+
+
+Original Text:
+
+I'm fine, or so I thought. All my issues with anger, alcohol abuse, frequent bouts of depression, difficulties focusing or concentrating at work, I attributed to my bipolar disorder, and that was all I worked on. I've tried so many different types of medications and combinations thereof, more than 10 for sure, and even underwent electro-convulsive therapy, but nothing helped. It was not until this past summer that I thought to try therapy, something I had actively avoided. I didn't think that talking about anything would affect my bipolar disorder, and I **really** didn't want to talk about my trauma.
+
+
+
+PHQ-9 Evidence:
+
+frequent bouts of depression, difficulties focusing or concentrating at work
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'frequent bouts of depression', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'difficulties focusing or concentrating at work', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports frequent bouts of depression and difficulties concentrating, which align with moderate depressive symptoms as per the PHQ-9 classification.

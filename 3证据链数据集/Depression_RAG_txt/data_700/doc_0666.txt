@@ -1,0 +1,27 @@
+====================
+Post ID: 982
+Label: minimum
+====================
+
+
+Original Text:
+
+A sustained loud noise like music doesn't bother me. Basically, I just scare very easily and have a visible response. It's pretty embarrassing in social and professional settings to the point people think I'm faking but I really can't control my reaction. I was diagnosed Bipolar and BPD however this symptom in particular doesn't really match up with either of those. As far as I know I'm not officially diagnosed PTSD, doctors I've seen have confirmed symptoms seeing as I had a very traumatic childhood.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses a visible response to loud noises and mentions feeling embarrassed in social and professional settings, indicating a heightened sensitivity to stimuli. They also reference a traumatic childhood, which may contribute to their emotional responses.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by embarrassment and sensitivity); Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by visible response to stimuli).
+
+
+
+Severity Reasoning:
+
+The evidence suggests some emotional distress related to social situations and past trauma, but does not indicate the presence of significant depressive symptoms as defined by the PHQ-9.

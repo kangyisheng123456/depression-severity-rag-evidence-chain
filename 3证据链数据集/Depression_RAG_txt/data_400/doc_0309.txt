@@ -1,0 +1,27 @@
+====================
+Post ID: 486
+Label: severe
+====================
+
+
+Original Text:
+
+But there is no certainty, and I am so scared I am going to fuck this up. I want so bad to do the work, be better, and show kindness to those who have been so kind to me. But none of that seems meaningful in the dead of night when I cannot sleep and get so sad and ruminating. I just do not know what to do to improve it or fix it. This is longer than I intended, thank you to anyone who reads this, any ideas or advice at all are appreciated.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of sadness, ruminating thoughts, and difficulty sleeping, which are consistent with depression symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress, feelings of hopelessness, and ruminating thoughts, which align with severe depressive symptoms.

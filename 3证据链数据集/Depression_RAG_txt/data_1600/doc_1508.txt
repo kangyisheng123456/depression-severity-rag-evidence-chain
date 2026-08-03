@@ -1,0 +1,27 @@
+====================
+Post ID: 2137
+Label: severe
+====================
+
+
+Original Text:
+
+Its hard knowing that everyone around you doesn't have these issues, It's hard that it takes an extreme amount of work just to make a normal day in life go by smoothly(which it almost never does) At first I felt like I had a grasps on this whole PTSD thing because it made sense when I first got diagnosed but the longer it's been the harder this is to deal with. Do you know what it's like to constantly feel uncomfortable in your own skin but you can never turn it off? this is the answer I give when people ask me what's wrong, because there's always more than one thing going on at the same time. I find myself drinking more than i'd like to admit,I never drank before this, anything to take the edge off. I feel like I'm having to teach myself everything all over again, I don't even know how to formulate that into words.
+
+
+
+PHQ-9 Evidence:
+
+Constantly feeling uncomfortable in your own skin, drinking more than I'd like to admit, difficulty making a normal day go by smoothly, feeling like I'm having to teach myself everything all over again.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress and discomfort, indicating a struggle with daily functioning and coping mechanisms, such as increased alcohol consumption. These factors suggest a high level of symptom severity.

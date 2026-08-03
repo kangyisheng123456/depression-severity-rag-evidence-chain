@@ -1,0 +1,27 @@
+====================
+Post ID: 2609
+Label: 
+====================
+
+
+Original Text:
+
+For a while now I honestly feel like my brain just broke. I am so embarrassed. I used to be really quick at replying to stuff, really good at video games (I would play competitively!! ), The world was easy to navigate... Now it feels like someone beat me with a rock in the head and I never recovered from the concussion. Everything seems so... Fast.
+
+
+
+PHQ-9 Evidence:
+
+I honestly feel like my brain just broke. I am so embarrassed. I used to be really quick at replying to stuff, really good at video games. Now it feels like someone beat me with a rock in the head and I never recovered from the concussion. Everything seems so... Fast.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of embarrassment and a significant change in cognitive function, indicating trouble concentrating and a loss of interest in activities they previously enjoyed.

@@ -1,0 +1,27 @@
+====================
+Post ID: 399
+Label: minimum
+====================
+
+
+Original Text:
+
+This kind of thing just makes me want to stop. Why do people go out of their way to be negative to someone asking a question and trying to get help? It stresses me out.. Anyone else have this issue or get anxious over this? Or am I just being silly?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of stress and anxiety related to negative interactions, but does not indicate persistent depressive symptoms or significant impairment.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Stress and anxiety may suggest low energy but not clearly defined', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Anxiety over negative interactions may suggest trouble concentrating', '8': 'Not explicitly mentioned', '9': 'No thoughts of self-harm or death mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses stress and anxiety but does not report significant depressive symptoms or a consistent pattern of distress over the past two weeks.

@@ -1,0 +1,27 @@
+====================
+Post ID: 643
+Label: minimum
+====================
+
+
+Original Text:
+
+You were so kind, thoughtful, and helpful. And right. I felt so exposed and vulnerable that I forgot a few things: my husband has *never* done something he knew would hurt me. More importantly, when I am not ok, he isn’t either, even though it doesn’t show. I don’t have a family of my own that I can trust, and it sucks.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of vulnerability and lack of trust in family, but does not indicate persistent depressive symptoms or frequency of symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things (implied vulnerability), 2. Feeling down, depressed, or hopeless (implied feeling exposed and vulnerable), 6. Feeling bad about yourself (implied lack of trust in family).
+
+
+
+Severity Reasoning:
+
+The expressions of vulnerability and lack of trust do not indicate the presence of significant depressive symptoms as per the PHQ-9 criteria. There are no clear indicators of persistent sadness, loss of interest, or other symptoms that would suggest a higher severity.

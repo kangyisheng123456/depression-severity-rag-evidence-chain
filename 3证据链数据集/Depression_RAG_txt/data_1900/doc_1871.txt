@@ -1,0 +1,27 @@
+====================
+Post ID: 2638
+Label: moderate
+====================
+
+
+Original Text:
+
+But sometimes I feel bad that he has to see me freak out, or the flashbacks. When I black out. I feel bad. That's why I'm gonna do it. i'm gonna get better.
+
+
+
+PHQ-9 Evidence:
+
+feel bad that he has to see me freak out, or the flashbacks. When I black out. I feel bad.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of distress and guilt, indicating emotional pain and possible self-harm thoughts, which align with moderate depressive symptoms.

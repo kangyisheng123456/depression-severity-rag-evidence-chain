@@ -1,0 +1,27 @@
+====================
+Post ID: 742
+Label: moderate
+====================
+
+
+Original Text:
+
+I struggle to know what it is I should do most of the time... during this anticipatory stage. If my anxiety oscillated between normal followed by panic, I wouldn’t feel so confused and constantly question what I should be doing right now. There aren’t any damn patterns. Further, It seems like most of the anxiety coping techniques (deep breathing, exercise, meditation, etc) are only effective at keeping the feelings at bay while you’re doing them. 30 minutes later you’re right back where you started.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates confusion and constant questioning about what to do, which may relate to trouble concentrating (Item 7). The mention of anxiety oscillating between normal and panic suggests feelings of being overwhelmed, which could relate to feeling down or hopeless (Item 2). The reference to coping techniques being temporarily effective implies a struggle with energy and motivation (Item 4).
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 4: Feeling tired or having little energy; Item 7: Trouble concentrating on things, such as reading or watching television.
+
+
+
+Severity Reasoning:
+
+The presence of multiple symptoms, including feelings of confusion, lack of concentration, and feelings of being overwhelmed, aligns with moderate depressive symptoms. The individual expresses a struggle with managing their emotional state, indicating a level of distress that is more than mild but not reaching severe levels.

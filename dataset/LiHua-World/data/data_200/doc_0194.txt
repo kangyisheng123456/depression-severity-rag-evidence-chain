@@ -1,0 +1,27 @@
+Post ID: 2656
+
+Label: moderate
+
+Original Text:
+
+And it's like that all the time when similar experiences occur. Now this probably has connections to the social anxiety and depression I suffer from (heck I'm feeling anxious rn as I type this) but it's so weird. I mean I guess it kinda makes sense if I'm so insecure, right? Does anyone else suffer from similar forms of anxiety or sort of related? Interested to know.
+
+PHQ-9 Evidence:
+
+suffer from social anxiety and depression, feeling anxious
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless; 7. Trouble concentrating on things, such as reading or watching television; 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by anxiety and depression).
+
+Severity Reasoning:
+
+The individual expresses feelings of anxiety and acknowledges suffering from social anxiety and depression, which suggests a moderate level of distress and impairment.
+
+Classification Rationale:
+
+The presence of anxiety and depression symptoms, along with the acknowledgment of insecurity, aligns with a moderate classification based on the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage seeking professional support, such as therapy or counseling, to address anxiety and depressive symptoms.

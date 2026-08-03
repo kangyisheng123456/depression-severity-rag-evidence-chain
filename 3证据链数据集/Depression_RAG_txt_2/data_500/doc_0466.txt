@@ -1,0 +1,27 @@
+Post ID: 511
+
+Label: moderate
+
+Original Text:
+
+This is all 1 days worth of stuff and it’s not even everything but this has been going on for months. My mum says she doesn’t know what to do with me that I’ve always been mildly anxious but it’s just completely spiralled out of control since Christmas time. Also I can’t sleep I’m getting 5 hours ish a night and I used to get 8 hours everyday. I don’t know what to do whether I’m justified going to a doctor or I’m just being stupid and making people with real anxiety and other mental illness look bad I feel like I’m being stupid and I hate my personality. Edit:sorry I haven’t posted on here before so I’m a bit worried I’ve come to the wrong sub or written it wrong.
+
+PHQ-9 Evidence:
+
+The individual reports feeling anxious, difficulty sleeping (5 hours a night instead of the usual 8), and feelings of self-doubt and hatred towards their personality.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling anxious and self-doubt can relate to feeling down or hopeless.', '3': 'Trouble sleeping (5 hours instead of 8).', '4': 'Feeling tired or having little energy is implied by the mention of sleep issues.', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about oneself is indicated by self-hatred.', '7': 'Not explicitly mentioned.', '8': 'Not explicitly mentioned.', '9': 'No direct mention of thoughts of self-harm or death.'}
+
+Severity Reasoning:
+
+The individual exhibits symptoms such as sleep disturbance, feelings of self-doubt, and anxiety that have escalated over time, indicating a moderate level of distress.
+
+Classification Rationale:
+
+The combination of sleep issues, self-perception problems, and anxiety suggests a moderate level of depressive symptoms, aligning with the PHQ-9 classification for a score of 10-14.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as a therapist or counselor, to address anxiety and depressive symptoms. Suggest practicing self-care strategies, such as maintaining a regular sleep schedule, engaging in physical activity, and exploring mindfulness or relaxation techniques.

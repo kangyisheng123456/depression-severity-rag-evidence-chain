@@ -1,0 +1,27 @@
+====================
+Post ID: 1777
+Label: minimum
+====================
+
+
+Original Text:
+
+I've heard it's less activating and more calming than Zoloft, as it's the most serotonin selective. I've also heard Trazodone may be an option, for someone who wants SSRI-like-effects without any activation. Additionally, my Psych doctor mentioned Gabapentin as a way to directly target anxiety without any of the long-term concerns of daily benzo use. (though I've read it's not without its own drawbacks.) Obviously, this wouldn't have any serotonergic effect, but could be a good alternative to the Xanax.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses medication options for anxiety and mentions no depressive symptoms or feelings of sadness, hopelessness, or other related issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

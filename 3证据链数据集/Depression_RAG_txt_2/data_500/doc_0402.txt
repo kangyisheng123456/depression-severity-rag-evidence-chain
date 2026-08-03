@@ -1,0 +1,27 @@
+Post ID: 339
+
+Label: moderate
+
+Original Text:
+
+Most of 2017, I stayed at around 135 and have been really good about hiding my fat with very flattering clothes but over the last 3 months, I have gained 15lbs as a result of traveling for work, moving to a new city and the holidays. I have always been very unhappy with the way I look and I envy girls who are slim. I obsess about this in my head 24/7 and even though I try to stay positive, the truth about how I REALLY feel comes out almost every time I go out drinking with friends and I become extremely negative and sometimes cry alone. My bf has told me that he is unhappy with my weight and he also hates seeing me unhappy. A summary of my bf: he is a complete workaholic, he loves me to death, he tells me how beautiful I am every day, he has dumped me 3 times because of my weight, he thinks I am an excuse maker and he does not know if he will commit to me.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of unhappiness with their appearance, obsessing about weight, and experiencing negative emotions when socializing, including crying alone. There is also mention of feeling unhappy due to their boyfriend's comments about their weight.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Obsessing about appearance and feeling unhappy with how they look.', '2': 'Expressing feelings of unhappiness and negativity.', '4': 'Feeling extremely negative and crying alone.', '6': 'Feeling bad about oneself due to weight and relationship issues.'}
+
+Severity Reasoning:
+
+The individual exhibits moderate depressive symptoms, as they express persistent negative feelings about their appearance and emotional distress related to their relationship and self-image. The frequency of these feelings suggests a moderate level of severity.
+
+Classification Rationale:
+
+The combination of negative self-perception, emotional distress, and the impact of these feelings on social interactions aligns with a moderate classification on the PHQ-9 scale.
+
+Intervention Strategy:
+
+Encourage seeking support from a mental health professional, consider joining a support group for body image issues, and explore healthy coping strategies for managing negative emotions.

@@ -1,0 +1,27 @@
+====================
+Post ID: 175
+Label: severe
+====================
+
+
+Original Text:
+
+I know there are a lot of bad stories on here about therapy. But I was wondering about good experiences. My own experience was six weeks ago. I slipped and went on s bender, I fell into a depressive, suicidal crisis. I phoned every crisis line that exists, for ten hours, well getting drunker and drunker.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a depressive, suicidal crisis and mentions phoning crisis lines for ten hours while getting drunker, which suggests significant distress and potential self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': "Feeling down, depressed, or hopeless (implied by 'fell into a depressive, suicidal crisis')", '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by the depressive state)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied by the crisis state)', '7': 'Not explicitly mentioned', '8': 'Moving or speaking so slowly or being unusually fidgety (implied by the crisis state)', '9': "Thoughts that you would be better off dead or thoughts of hurting yourself (implied by 'suicidal crisis')"}
+
+
+
+Severity Reasoning:
+
+The presence of a depressive, suicidal crisis and the act of reaching out to crisis lines for an extended period indicates severe distress and potential risk of self-harm.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2068
+Label: 
+====================
+
+
+Original Text:
+
+Are there any recommendations I should bring up with my doctor? I know going to reddit for medication advice is generally not a good idea, however the psychiatrists and other doctor's I've seen do not seem to have much greater advice. Weight gain is a primary concern as I have a heart condition where weight cannot be increased. Citalopram (Celexa) Escitalopram (Lexapro, Cipralex)
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses concern about weight gain and mentions a heart condition, which may indicate feelings of distress related to health issues. However, there are no explicit symptoms of depression listed in the text.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 are directly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is moderate, but the text does not provide sufficient evidence of depressive symptoms to support this classification. The concerns raised are more about medication and health rather than specific depressive symptoms.

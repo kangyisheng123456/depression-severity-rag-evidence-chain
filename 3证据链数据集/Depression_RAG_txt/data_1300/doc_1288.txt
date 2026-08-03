@@ -1,0 +1,27 @@
+====================
+Post ID: 1838
+Label: minimum
+====================
+
+
+Original Text:
+
+“Take all your problems and rip ‘em apart... carry them off in a shopping cart... one thing you should’ve known from the start... **your problems in hand are lighter than at heart. **” The things that seperate us from taxonomically lower lifeforms are our abilities to record and rationalize information. So do just that: record and rationalize.
+
+
+
+PHQ-9 Evidence:
+
+The text suggests a rationalization of problems and implies a lighter emotional burden, indicating a lack of significant depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not at all', '2': 'Not at all', '3': 'Not at all', '4': 'Not at all', '5': 'Not at all', '6': 'Not at all', '7': 'Not at all', '8': 'Not at all', '9': 'Not at all'}
+
+
+
+Severity Reasoning:
+
+The absence of any explicit symptoms of depression in the text supports a classification of minimum severity.

@@ -1,0 +1,27 @@
+====================
+Post ID: 42
+Label: minimum
+====================
+
+
+Original Text:
+
+After unsuccessfully looking for a girlfriend on dating sites and personals, I made a simple post on CL looking for a friend that basically said that my life was too much of a mess for me to really date, but I'm trying to be more social, etc. I was upfront with the fact that I have PTSD and am getting help. I was expecting mostly spam messages from bots, etc... surprisingly like 90% replies were just mostly people telling me to grow up without even knowing what my life is like or what I've gone through. The other 10% were adult babysitters and spam. This is kind of what lead to my isolation in the first place.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of isolation and frustration due to negative responses from others, but does not explicitly mention symptoms such as low interest, depressed mood, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied feelings of frustration and isolation, but not explicitly stated', '3': 'Not mentioned', '4': 'Implied feelings of being overwhelmed, but not explicitly stated', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of isolation and frustration but does not report any specific depressive symptoms that would indicate a higher severity level. The absence of explicit symptoms aligns with a minimum severity classification.

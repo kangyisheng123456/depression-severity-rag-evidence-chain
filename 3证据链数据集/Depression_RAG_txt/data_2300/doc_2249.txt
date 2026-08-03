@@ -1,0 +1,27 @@
+====================
+Post ID: 2248
+Label: 
+====================
+
+
+Original Text:
+
+We are 100% no contact, and have decided we won't talk to each other for at least a few months, or until we're ready to talk and maybe try to be friends. He says he still cares deeply for me and loves me, but this is for the best. I wish it was easier to get over, but it isn't. What advice do y'all have? Thanks!
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses difficulty in getting over a relationship, indicating emotional distress, but does not report any specific depressive symptoms such as loss of interest, sleep issues, or feelings of worthlessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Wish it was easier to get over (implies feeling down)', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates some emotional distress related to a relationship but does not provide evidence of significant depressive symptoms as outlined in the PHQ-9. The individual expresses a desire to move on but does not report pervasive feelings of sadness or hopelessness.

@@ -1,0 +1,27 @@
+====================
+Post ID: 409
+Label: moderate
+====================
+
+
+Original Text:
+
+But even after that he still says things that makes me feel uncomfortable. For example, when I suggest we do something or go somewhere that could be somewhat unique/interesting (e.g., watching a documentary about sex workers in their 60s, or going to a church in Vienna to listen to the choir boys sing), his first reaction via text is "wtf?" I instantly feel bad and angry because he is saying wtf to my plans and interests. When I confront him about it, he says he "wasn't saying it to me." His excuse is that he was saying wtf about [insert whatever the subject matter was].
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of discomfort, anger, and feeling bad when their interests are dismissed, indicating emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual experiences significant emotional distress and discomfort in response to interactions, which suggests moderate depressive symptoms.

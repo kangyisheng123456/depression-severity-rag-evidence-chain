@@ -1,0 +1,27 @@
+Post ID: 1806
+
+Label: severe
+
+Original Text:
+
+Physical abuse wise my dad had beat me several times, I never really understood that it was abuse until not that long ago, things like hitting my legs together what seemed like as hard as he could, hitting me on the face as hard as he could, threatening to choke me out, etc. it overall made me feel pretty disassociated, I just didn't really understand why though, my relationship with my parents became this extremely hollow thing that felt like an obligation rather than having genuine parents. as I got older from 10 on they became increasingly mentally abusive on top of it, at age 11 my dad found out that I'm trans by looking on my computer and screamed at me for an hour and threatened to hospitalize me (He didnt know mental hospitals wont hospitalize people for it, and might've ended up trying to put me into conversion therapy or something) this is around where my mental health completely snapped, going into 7th grade, hitting age 12, I started becoming extremely suicidal, I thought about hanging myself at school or stabbing myself, it became too much to bear, not being able to be openly trans, being beaten, feeling on edge non stop, feeling completely invalidated to the core of who I am as a person. I became morbidly depressed and stayed that way from then on.
+
+PHQ-9 Evidence:
+
+The individual describes experiences of physical abuse, feelings of disassociation, a hollow relationship with parents, extreme suicidal thoughts, and a long-term state of morbid depression.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Disassociation and hollow relationship with parents indicate little interest or pleasure in doing things.', '2': 'Describes feeling morbidly depressed and invalidated.', '3': 'Implied trouble sleeping due to extreme mental distress.', '4': 'Describes feeling on edge and overwhelmed, indicating low energy.', '6': 'Feeling invalidated and like a failure due to parental abuse.', '9': 'Explicit mention of suicidal thoughts, including thoughts of hanging and stabbing.'}
+
+Severity Reasoning:
+
+The individual reports multiple severe symptoms, including persistent suicidal thoughts and a long-term state of morbid depression, which align with the criteria for severe depression.
+
+Classification Rationale:
+
+Given the presence of significant suicidal ideation and the impact of abuse on mental health, the classification of severe is appropriate.
+
+Intervention Strategy:
+
+Immediate mental health support and safety assessment are recommended, including therapy and potential crisis intervention.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2345
+Label: 
+====================
+
+
+Original Text:
+
+My wife suffers from chronic migraines, of which, she is allergic to most of the medications they have out there for this. Our options for relief comes in the form of Methadone that is the only thing that helps, I know what a lot of you are thinking and no we do not do drugs or anything that the stigma of methadone has with it. I paid for her meds no problem for a while while she was filing for disability which many of you know is a very lengthy process. While I was working there I heard rumors that there was a commission system set up for vip hosts that includes giving the surcharges of the bottle sales to the vip host. I asked each manager and none of them could say one way or the other (strange right?).
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any direct evidence of depressive symptoms. It discusses the challenges related to a spouse's chronic migraines and medication issues, but does not mention feelings of sadness, hopelessness, or any other symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports the classification of 'minimum' severity. There are no indications of low interest, feelings of hopelessness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.

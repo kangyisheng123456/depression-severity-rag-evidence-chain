@@ -1,0 +1,27 @@
+====================
+Post ID: 224
+Label: severe
+====================
+
+
+Original Text:
+
+Kind of starting to worry that I’m doing something really wrong. Now I’m wondering if I should even attempt talking to him anymore or if I should just block him and move on. What would you do in this situation?   ---   **tl;dr**: I think I’m getting ghosted by the guy I like and now idk what to do ¯\_(ツ)_/¯
+
+
+
+PHQ-9 Evidence:
+
+The text expresses worry and uncertainty about a relationship, which may indicate feelings of hopelessness or low self-worth, but does not provide specific frequency information for PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied through worry and uncertainty', '3': 'Not explicitly mentioned', '4': 'Implied through worry', '5': 'Not explicitly mentioned', '6': 'Implied through feelings of self-doubt', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant worry and uncertainty about their relationship, which may indicate underlying depressive symptoms. However, without specific frequency data, a formal PHQ-9 score cannot be calculated.

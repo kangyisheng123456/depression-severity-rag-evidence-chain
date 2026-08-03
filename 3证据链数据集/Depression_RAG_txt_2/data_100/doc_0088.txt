@@ -1,0 +1,27 @@
+Post ID: 1825
+
+Label: severe
+
+Original Text:
+
+Does anyone else feel the same way? I am just too numb and burned out. I can love people but I can't fall in love with them. I can't give them what they need, the regular sex or the emotional intimacy, and I just end up feeling guilty. I can get along with them just fine, I can respect them and consider their feelings, but that's not enough.
+
+PHQ-9 Evidence:
+
+I am just too numb and burned out. I can't give them what they need, the regular sex or the emotional intimacy, and I just end up feeling guilty.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'numbness and inability to feel pleasure in relationships', '4': 'burned out and feeling tired', '6': "feeling guilty about not meeting others' emotional needs"}
+
+Severity Reasoning:
+
+The individual expresses feelings of numbness and burnout, which can indicate a significant lack of emotional engagement and energy. The guilt associated with not being able to provide emotional intimacy further suggests a deeper emotional struggle.
+
+Classification Rationale:
+
+The presence of multiple symptoms indicating emotional numbness, fatigue, and guilt aligns with the criteria for severe depression, as these feelings can significantly impair functioning and well-being.
+
+Intervention Strategy:
+
+Encourage seeking professional support to explore these feelings and develop coping strategies, as well as considering therapy to address emotional numbness and guilt.

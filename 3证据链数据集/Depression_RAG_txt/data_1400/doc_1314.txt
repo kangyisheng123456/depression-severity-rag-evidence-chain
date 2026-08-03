@@ -1,0 +1,27 @@
+====================
+Post ID: 1869
+Label: minimum
+====================
+
+
+Original Text:
+
+I don't know what to do. We have two weeks. My girlfriend is a single mom with two kids, but her ex-spouse is primary and she pays him child support. We are both struggling to get sustainable work, currently jobless, will lose the kids, and simply can't get funds to continue living in the rental we're currently in. Time is ticking and I'm very scared.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of fear and stress regarding their current situation, including joblessness and financial instability.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual describes a challenging life situation that may lead to feelings of fear and stress, but does not provide evidence of persistent depressive symptoms over the past two weeks.

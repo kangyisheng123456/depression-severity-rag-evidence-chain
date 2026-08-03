@@ -1,0 +1,27 @@
+====================
+Post ID: 1986
+Label: mild
+====================
+
+
+Original Text:
+
+-What should I do when I move out? -What should I know before moving out? -How can I prepare? -I'm planning on going to a community college and then transferring to a university to get a Pharm D. Should I wait a year, work and save money before going into school? I'm getting desperate and I don't really know who or what to ask anymore
+
+
+
+PHQ-9 Evidence:
+
+I'm getting desperate and I don't really know who or what to ask anymore
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The expression of feeling desperate suggests a sense of hopelessness, which aligns with feeling down or depressed. Additionally, the mention of not knowing who or what to ask indicates potential trouble concentrating or making decisions.

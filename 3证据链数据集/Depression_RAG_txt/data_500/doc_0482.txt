@@ -1,0 +1,27 @@
+====================
+Post ID: 730
+Label: severe
+====================
+
+
+Original Text:
+
+Not sure why but I’m really off today. I can’t stop feeling like a screw up even though I’ve really done nothing wrong today. I feel like it might have been triggered by seeing an old family friend who asked how my abuser was or because I am having an injury flare up after doing really well. I just feel useless and unlovable. I have convinced myself even my husband doesn’t like me.
+
+
+
+PHQ-9 Evidence:
+
+Feeling like a screw up, feeling useless and unlovable, convinced that even my husband doesn’t like me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and hopelessness, indicating significant emotional distress. The mention of feeling like a screw up and unlovable suggests a deep sense of failure and self-criticism, which aligns with severe depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 274
+Label: minimum
+====================
+
+
+Original Text:
+
+I have no one to relate with, and if I can't get around it, I'll be eventually separated because I can't afford to fail another PFT because of it. I'm not here for sympathy about what lead to my anxiety. I want to put that out there. And I'm not sorry if anyone gets offended by my dark sense of humor. That's the only way I've found temporarily deal with it.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of isolation and anxiety, but does not indicate persistent depressive symptoms such as loss of interest, hopelessness, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'No evidence of little interest or pleasure in doing things.', '2': 'Implied feelings of anxiety and isolation, but not explicitly feeling down or hopeless.', '3': 'No mention of sleep disturbances.', '4': 'No mention of fatigue or low energy.', '5': 'No mention of appetite changes.', '6': 'No evidence of feeling bad about oneself or failure.', '7': 'No mention of trouble concentrating.', '8': 'No evidence of psychomotor agitation or retardation.', '9': 'No explicit thoughts of self-harm or death, though dark humor is mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anxiety and isolation but does not report the core symptoms of depression as outlined in the PHQ-9, leading to a classification of minimum severity.

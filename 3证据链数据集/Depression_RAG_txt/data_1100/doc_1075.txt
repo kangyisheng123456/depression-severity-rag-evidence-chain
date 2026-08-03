@@ -1,0 +1,27 @@
+====================
+Post ID: 1545
+Label: severe
+====================
+
+
+Original Text:
+
+She also told me that I was an idiot for wasting my life, or attempting to end it anyways. I came out of that appointment in tears. That was a horrible day and I still think about it. It made me feel like I had nothing to complain about. Its only taken me until the last couple of weeks to finally accept that I did nothing wrong.
+
+
+
+PHQ-9 Evidence:
+
+attempting to end it, feeling like I had nothing to complain about, came out of that appointment in tears, still think about it
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way; Item 4: Feeling tired or having little energy
+
+
+
+Severity Reasoning:
+
+The presence of thoughts of self-harm and persistent feelings of hopelessness indicate significant distress and impairment, aligning with severe depression.

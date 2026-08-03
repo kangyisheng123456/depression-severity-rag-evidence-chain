@@ -1,0 +1,27 @@
+====================
+Post ID: 2368
+Label: minimum
+====================
+
+
+Original Text:
+
+So I got freaked out and cancelled again. Now I’m worried they’ll find out about it later and send me to collections to damage my credit and ruin my life without me ever knowing. I hope this sounds crazy to everyone else as well because it’s eating me alive. Nothing helps at this point, not even medication. Why do I always do this?
+
+
+
+PHQ-9 Evidence:
+
+Worry about being sent to collections and damaging credit, feeling overwhelmed ('it's eating me alive'), and stating that nothing helps, not even medication.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant worry and distress, indicating feelings of hopelessness and difficulty coping, but does not report a total score that meets the criteria for mild depression.

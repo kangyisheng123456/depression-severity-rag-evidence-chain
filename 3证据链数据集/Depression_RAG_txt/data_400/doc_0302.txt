@@ -1,0 +1,27 @@
+====================
+Post ID: 467
+Label: moderate
+====================
+
+
+Original Text:
+
+I meant this stuff, and I think I still sort of do. The reason I've been so angry recently is just the general stuff with my family, but also my dad specifically. He's been awful to me in the past couple of days, everything I say or do no matter how good I'm trying to be is bad and horrible and stupid, and if I disagree with him even slightly he gets angry. But I think I might deserve it. I feel like a bad person.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anger, self-blame, and a sense of worthlessness, indicating potential depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by feeling like a bad person)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by emotional distress)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (expressed as feeling like a bad person)', '7': 'Trouble concentrating on things (implied by emotional turmoil)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and self-blame, which are significant indicators of moderate depressive symptoms. The emotional distress related to family dynamics further supports this classification.

@@ -1,0 +1,27 @@
+====================
+Post ID: 375
+Label: severe
+====================
+
+
+Original Text:
+
+My therapist says this is a normal behavior to display. Having been ripped from my children and left on the streets is very hard and i honeslty want to give up. But the anxiety swirls to the point i keep trying to find where i went wrong. It replays and plays in my head over and over like a horror movie. The feeling of wanting to die because at that point i had nothing left.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of wanting to give up and wanting to die, which corresponds to Item 9. Additionally, the mention of anxiety and the repetitive negative thoughts about past actions suggest issues with concentration (Item 7) and possibly feelings of worthlessness (Item 6).
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'Item 2': 'Feeling down, depressed, or hopeless.', 'Item 6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', 'Item 7': 'Trouble concentrating on things, such as reading or watching television.', 'Item 9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of thoughts of wanting to die and feelings of hopelessness indicates severe depressive symptoms. The text reflects significant emotional distress and a sense of despair, which aligns with a severe classification.

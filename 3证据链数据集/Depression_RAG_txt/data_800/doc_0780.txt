@@ -1,0 +1,27 @@
+====================
+Post ID: 1150
+Label: minimum
+====================
+
+
+Original Text:
+
+How can I be a good boyfriend in this situation? I don't think she should “give up having friends” and I think she should hold on to the ones who suffer from similar issues and understand (and some of them are also great, kind people that she should hold on to regardless). I think spending time with other people than me is good for her, but she is so afraid of ruining things for others. TL;DR: Girlfriend has anxiety attacks and cancels plans with friends, not all friends are very understanding. I know how to comfort her when she's feeling down, but how do I otherwise support and advise her in the best possible way?
+
+
+
+PHQ-9 Evidence:
+
+Girlfriend has anxiety attacks and cancels plans with friends.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates that the girlfriend experiences anxiety attacks and has difficulty maintaining social plans, which may suggest some level of distress. However, there is no indication of persistent depressive symptoms or a significant impact on daily functioning.

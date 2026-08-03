@@ -1,0 +1,27 @@
+====================
+Post ID: 610
+Label: severe
+====================
+
+
+Original Text:
+
+And then I just want it to go away. I dont know what to do about this, I feel like the world doesn't want me to talk about it. It's to uncomfortable for people... But I hate these feelings and they are just the tip of the iceburg that is ptsd. I felt like I needed to say something somwhere though.
+
+
+
+PHQ-9 Evidence:
+
+I just want it to go away. I hate these feelings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The expression of wanting feelings to go away and hating those feelings indicates significant distress, which aligns with severe depressive symptoms.

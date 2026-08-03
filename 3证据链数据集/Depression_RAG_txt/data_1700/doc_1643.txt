@@ -1,0 +1,27 @@
+====================
+Post ID: 2324
+Label: minimum
+====================
+
+
+Original Text:
+
+Yesterday afternoon, two black males attacked me from behind, took my phone, and shoved me to the ground. The police came and did all the investigation he could and I came to my hotel I'm currently staying at (I'm traveling right now-yes female solo travel can be dangerous lol), slightly scraped and shaken but no major injuries. The police weren't hopeful that they will get to find my phone with all of my not-backed up travel photos but at least I survived the day and I can get a new phone! Money doesn't concern me, I'm just really bugged that I won't have all of my photos from two-week travel. The thing is, I was scrolling through youtube to find phone reviews (so that I can get a new one and not regret it lol) and clicked on a video with a black male person showed up.
+
+
+
+PHQ-9 Evidence:
+
+slightly scraped and shaken but no major injuries; bugged that I won't have all of my photos from two-week travel
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feeling shaken and bugged, which indicates some emotional distress but does not suggest significant depressive symptoms.

@@ -1,0 +1,27 @@
+Post ID: 943
+
+Label: minimum
+
+Original Text:
+
+I've suffered from a mild anxiety disorder w/ depression (diagnosed) for about 4 years, all while I've been with my (now) DH. DH is logical/rational to a fault, and while generally supportive, cannot understand how I feel and act when depressed, or suffering from particularly bad anxiety. No matter how I try to explain to him, tell him that I literally cannot help it or just magically lift myself out of it, he insists that I'm being "dramatic". It makes me feel all the more vulnerable, and all the more difficult to speak for myself. What advise/experience do you have for helping someone understand who has never experienced depression and/or anxiety that the disorder is "real" and not in active control of the victim?
+
+PHQ-9 Evidence:
+
+suffered from a mild anxiety disorder w/ depression (diagnosed) for about 4 years, cannot help it or just magically lift myself out of it, feel all the more vulnerable
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The individual describes experiencing depression and feelings of vulnerability, which suggests the presence of depressive symptoms. However, the text does not provide specific frequency information for all nine items, making it difficult to assign a higher severity label.
+
+Classification Rationale:
+
+Given the lack of detailed symptom frequency and the mention of mild anxiety and depression, the label 'minimum' is reasonable as it indicates none or minimal depressive symptoms.
+
+Intervention Strategy:
+
+Encourage open communication and education about depression and anxiety, possibly suggesting resources or support groups that can help the partner understand the conditions better.

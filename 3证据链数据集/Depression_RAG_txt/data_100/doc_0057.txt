@@ -1,0 +1,27 @@
+====================
+Post ID: 93
+Label: minimum
+====================
+
+
+Original Text:
+
+* The route you intend to take when leaving, where you plan on going and who will help you along the way * Where your emergency clothing, supplies, money, and documents are kept. Also, try to hide the fact that those things are being moved at all * Any emergency code words, such as those used with children to indicate safety or danger * New, private bank accounts
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms from the PHQ-9 items. It discusses planning for safety and emergency preparedness, which may indicate distress but does not provide evidence of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is 'minimum' because the text does not indicate the presence of any depressive symptoms as defined by the PHQ-9.

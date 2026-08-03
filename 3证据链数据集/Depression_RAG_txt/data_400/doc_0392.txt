@@ -1,0 +1,27 @@
+====================
+Post ID: 613
+Label: moderate
+====================
+
+
+Original Text:
+
+So im feeling a bit defeated; I finally went to my dr at the beginning of last month about my PPD and anxiety, also my workplace is very stressful and my marriage feels like it's crumbling because we are always arguing... my dr prescribed me Zoloft, I really wish now I had journaled how it made me feel, but thinking back, I had some nausea and then started to feel anxiety relief within a week, and overall better mood in a few weeks. Last week, I was working nights and forgot to take my Zoloft four days in a row... I went into a crisis/withdrawal, started taking it again and on day three I felt AWFUL. I went to a walkin because my dr was away that day. She prescribed me Paxil, to start at 10mg and then increase it to 20 after a week.
+
+
+
+PHQ-9 Evidence:
+
+feeling defeated; anxiety; nausea; mood improvement with medication; crisis/withdrawal symptoms after missing medication; stressful workplace; marital conflict
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned (no direct report of little interest or pleasure)', '2': 'Feeling defeated (feeling down, depressed, or hopeless)', '3': 'Not mentioned (no sleep issues reported)', '4': 'Not mentioned (no explicit tiredness or low energy)', '5': 'Nausea mentioned but not appetite changes', '6': 'Not mentioned (no feelings of failure or self-blame stated)', '7': 'Not mentioned (no trouble concentrating stated)', '8': 'Not mentioned (no psychomotor changes stated)', '9': 'Not mentioned (no suicidal thoughts or self-harm mentioned)'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of defeat and anxiety related to postpartum depression and stressful life circumstances, with some mood improvement on medication but also crisis symptoms during withdrawal. The presence of multiple symptoms over a period and impact on functioning supports a moderate severity classification rather than mild or minimum.

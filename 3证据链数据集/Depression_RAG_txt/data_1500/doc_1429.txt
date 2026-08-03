@@ -1,0 +1,27 @@
+====================
+Post ID: 2044
+Label: minimum
+====================
+
+
+Original Text:
+
+You have mental noise: These are thoughts that arise spontaneously and we have no control over. For some people these are very negative. Behind this mental noise we have the observer however, this is you. When you are engaged in a activity that creates flow, your mental noise is reduced, and the observer has complete control. Engaging in mediation allows us to get in contact with this observer, separating us from our mental noise.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses mental noise and the ability to engage in activities that create flow, suggesting a lack of significant depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of any depressive symptoms or significant emotional distress.

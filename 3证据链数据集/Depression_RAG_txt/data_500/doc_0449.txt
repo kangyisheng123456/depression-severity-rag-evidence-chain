@@ -1,0 +1,27 @@
+====================
+Post ID: 689
+Label: moderate
+====================
+
+
+Original Text:
+
+i probably havesevere gad. at least i think i do. i need to get help because im avoiding anything i can. school starts again in a few weeks, and im an upcoming sophmore. i want to stop skipping lunch because all of the people in there make me anxious and i cant bring myself to look up i stare at the ground 99% of the time whenever i walk through the halls because i cant stand to make eye contact.
+
+
+
+PHQ-9 Evidence:
+
+avoiding anything, skipping lunch, feeling anxious, staring at the ground, unable to make eye contact
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling anxious (related to feeling down, depressed, or hopeless)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by avoidance behavior)', '5': 'Skipping lunch (poor appetite)', '6': 'Not explicitly mentioned', '7': 'Trouble concentrating (implied by anxiety and avoidance)', '8': 'Moving or speaking slowly (implied by staring at the ground and avoiding eye contact)', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant anxiety and avoidance behaviors, which can be indicative of moderate depressive symptoms. The avoidance of social situations and inability to make eye contact suggest a level of distress that aligns with moderate severity.

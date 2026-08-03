@@ -1,0 +1,27 @@
+====================
+Post ID: 1944
+Label: minimum
+====================
+
+
+Original Text:
+
+He tells everyone we’re his life. My family victim blames and they’re are ok with a multi millionaire pedophile in the family. So they’re disgusting and no help. I wouldn’t be surprised if he’ll try to kill me one day. I’m moving soon if I can get a damn plan together to his parents, they understand he’s crazy, but he really messes with my head.
+
+
+
+PHQ-9 Evidence:
+
+He tells everyone we’re his life. My family victim blames and they’re are ok with a multi millionaire pedophile in the family. So they’re disgusting and no help. I wouldn’t be surprised if he’ll try to kill me one day. I’m moving soon if I can get a damn plan together to his parents, they understand he’s crazy, but he really messes with my head.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of hopelessness and a concern for personal safety, which are significant but do not provide a clear indication of persistent depressive symptoms over the past two weeks.

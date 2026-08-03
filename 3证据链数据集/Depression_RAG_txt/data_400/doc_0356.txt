@@ -1,0 +1,27 @@
+====================
+Post ID: 562
+Label: minimum
+====================
+
+
+Original Text:
+
+Some context: I manage a person who is young (late twenties, but when angry acts like a toddler throwing a tantrum), who is a gaslighting bully. She's well-connected at my workplace, so gets lots of support from her "friends" who she talks to and presents this alternative reality to them about her "version" of situations. This is problematic, because she also needs disciplinary action because of bullying behavior toward other staff, customers, and myself, but any movement toward that leads to a tantrum. She presents herself as friendly and sympathetic - often the "victim" of the situation - so people believe her. I suffer from anxiety, low self-esteem, and depression, so this is a nightmare for me.
+
+
+
+PHQ-9 Evidence:
+
+I suffer from anxiety, low self-esteem, and depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Low interest or pleasure in doing things (implied by low self-esteem and depression).', '2': 'Feeling down, depressed, or hopeless (explicitly stated as depression).', '4': 'Feeling tired or having little energy (implied by depression).'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing anxiety, low self-esteem, and depression, which suggests the presence of depressive symptoms. However, there is no indication of the frequency or severity of these symptoms, and they do not meet the criteria for moderate or severe depression based on the provided information.

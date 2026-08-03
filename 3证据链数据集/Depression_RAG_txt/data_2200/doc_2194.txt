@@ -1,0 +1,27 @@
+====================
+Post ID: 2191
+Label: 
+====================
+
+
+Original Text:
+
+for at least a month i was waking up from 4 hours of sleep to panic attacks. the only thing that calmed it was over the counter sleeping pills.I noticed it help my hypervigilence, i was no longer jumping and getting adrenaline rushes from every little sound. but i forget to take the sleeping pills from time to time like tonight. I slept 2 hours then woke up, no anxiety or panic attacks this time but unable to fall asleep and with much on my mind. I don't want this to affect my work but it has been.
+
+
+
+PHQ-9 Evidence:
+
+Waking up from 4 hours of sleep to panic attacks, hypervigilance, unable to fall asleep, much on my mind, affecting work.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant sleep disturbances and hypervigilance, which are indicative of moderate depressive symptoms. The impact on work further suggests a level of impairment consistent with moderate severity.

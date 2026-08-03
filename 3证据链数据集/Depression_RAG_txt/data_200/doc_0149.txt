@@ -1,0 +1,27 @@
+====================
+Post ID: 251
+Label: minimum
+====================
+
+
+Original Text:
+
+It stuck with me. It made me realize I wasn't as happy as I thought. After that my confusion took over. I drank, got high, made friends. I knew I was a mess but was working on it.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a realization of unhappiness and confusion, but does not specify symptoms such as persistent sadness, lack of interest, or significant functional impairment.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Realization of unhappiness (implied)', '3': 'Not mentioned', '4': 'Confusion and acknowledgment of being a mess (implied)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text reflects some awareness of unhappiness and confusion but lacks specific symptoms that would indicate more than minimal depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 432
+Label: minimum
+====================
+
+
+Original Text:
+
+What if they were met with a broken system, the same way I was when I tried to get help on my own? What if there were others I never knew about who tried to help me? It's really got me in a tizzy. I feel relieved. At least one person saw and tried to help.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of relief and acknowledges attempts to seek help, indicating minimal depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate significant depressive symptoms but rather reflects a sense of relief and acknowledgment of support, aligning with the minimum severity label.

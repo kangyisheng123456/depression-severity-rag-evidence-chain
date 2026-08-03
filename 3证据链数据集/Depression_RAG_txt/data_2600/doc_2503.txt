@@ -1,0 +1,27 @@
+====================
+Post ID: 2499
+Label: 
+====================
+
+
+Original Text:
+
+Sorry for such a jumbled mess of a post. Edit: I realize I never expanded on the dissociation or depression. Because of my dissociation, while he was being abusive he would often say things like, "You're just remembering wrong. (gaslighting/rewriting history)" "You have bad memory. That never happened."
+
+
+
+PHQ-9 Evidence:
+
+The text mentions dissociation and depression related to abuse and gaslighting, but does not specify symptom frequency or explicit PHQ-9 symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct PHQ-9 symptom items are explicitly described or quantified in the text. The mention of depression relates generally to item 2 (Feeling down, depressed, or hopeless), but frequency and severity are not stated.
+
+
+
+Severity Reasoning:
+
+The known severity label 'severe' likely reflects clinical judgment or additional information beyond the text, possibly including the presence of abuse and dissociation which are serious contextual factors. The text alone does not provide sufficient symptom frequency or detail to calculate a PHQ-9 score or confirm severity.

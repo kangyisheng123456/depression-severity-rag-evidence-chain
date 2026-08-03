@@ -1,0 +1,27 @@
+====================
+Post ID: 911
+Label: moderate
+====================
+
+
+Original Text:
+
+Kinda interesting how even when I’m not feeling awful, tiredness still makes me ruminate and feel angry. Hm. I wonder if it’s the biological sleepiness or if it’s kinda a pavlovian response because I’m so used to having terrible feelings when I sleep? Probably kinda both. Anyway, how are you all doing?
+
+
+
+PHQ-9 Evidence:
+
+Tiredness leading to rumination and feelings of anger.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy. Item 7: Trouble concentrating on things, such as reading or watching television.
+
+
+
+Severity Reasoning:
+
+The presence of tiredness and its impact on rumination and anger suggests a moderate level of depressive symptoms, as these feelings can significantly affect daily functioning and emotional well-being.

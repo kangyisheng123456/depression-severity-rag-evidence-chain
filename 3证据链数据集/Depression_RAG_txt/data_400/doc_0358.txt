@@ -1,0 +1,27 @@
+====================
+Post ID: 545
+Label: mild
+====================
+
+
+Original Text:
+
+I recently became depressed and am now understanding that I’ve also had anxiety my whole life but I am waiting to see a specialist to have a diagnosis. My doctor is pretty easy goin and will give me pretty much whatever medication I want. Lately I’ve been trying this and trying that to find a good combination of meds. My foquest would make me very depressed in the evenings and morning so I went off foquest and went on Wellbutrin XL at 150mg a day. This helped my depression but my attention, memory, and focus faltered.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports experiencing depression, particularly in the evenings and mornings, and mentions having anxiety throughout their life. They also note issues with attention, memory, and focus after changing medications.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things - Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless - Reported as experiencing depression.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early - Not explicitly mentioned.', '4': 'Feeling tired or having little energy - Not explicitly mentioned.', '5': 'Poor appetite or overeating - Not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down - Not explicitly mentioned.', '7': 'Trouble concentrating on things, such as reading or watching television - Mentioned issues with attention and focus.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless - Not explicitly mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way - Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing depression, which aligns with the criteria for mild depressive symptoms. The mention of anxiety and difficulties with attention and focus further supports the presence of mild symptoms.

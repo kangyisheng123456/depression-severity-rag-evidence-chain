@@ -1,0 +1,27 @@
+====================
+Post ID: 2431
+Label: 
+====================
+
+
+Original Text:
+
+I've mostly come to terms with it but every time i see his name or face or his girlfriend's it comes back. My question is, when the justice system fails, how do you deal with living near a child molester when you can't just pick up and leave? The only thing that prevents me from making sure he dissapears is the risk of getting caught and how that would hurt my family even more. It's just so hard seeing him walking around free after what he did and what i have no doubt he will do again. How do I deal with this when I am already prone to depression?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of distress and difficulty coping with the presence of a child molester, indicating a potential emotional struggle. They mention being prone to depression, which suggests a history of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual does not report specific depressive symptoms or frequency of occurrence that would indicate a higher severity level. The mention of being prone to depression does not provide enough evidence for moderate or severe classification.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2038
+Label: minimum
+====================
+
+
+Original Text:
+
+We met and it went really well - he's a super sweet, smart, and thoughtful kid (just like his dad). It turns out that the kid has (VERY recently - after I met his dad) been dealing with some mental health issues - he texted a friend that he was suicidal, and his parents have been scrambling to get him help because they are not sure if he has depression or something else. He's since started therapy and seems to be doing ok but obviously they are very concerned. I listened and was very supportive when he told me (I've dealt with my fair share of mentally ill family members) and I could tell he really appreciated it. We talked about it a few more times after that day.
+
+
+
+PHQ-9 Evidence:
+
+The kid has been dealing with some mental health issues and texted a friend that he was suicidal. He has since started therapy and seems to be doing ok.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The mention of suicidal thoughts indicates a significant concern for mental health, but the overall context suggests that the individual is receiving help and is currently doing okay.

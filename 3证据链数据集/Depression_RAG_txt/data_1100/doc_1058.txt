@@ -1,0 +1,27 @@
+====================
+Post ID: 1522
+Label: moderate
+====================
+
+
+Original Text:
+
+Now here I am, jobless and not in education. A useless person. I'm too anxious and to get a job because I knew that I would screw up and face angry people. I've seen so many therapists but they don't help much, just said that it's a teenage problem. 2 months of lexapro didn't do much but at least I got my muse back.
+
+
+
+PHQ-9 Evidence:
+
+jobless, not in education, feeling useless, too anxious to get a job, fear of screwing up and facing angry people, previous therapy not helping, mention of lexapro and getting muse back
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'not explicitly mentioned', '2': 'feeling useless', '3': 'anxiety affecting job search', '4': 'feeling anxious and possibly tired', '5': 'not explicitly mentioned', '6': 'feeling like a failure', '7': 'not explicitly mentioned', '8': 'not explicitly mentioned', '9': 'not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and anxiety about job performance, which aligns with moderate depressive symptoms. The mention of feeling useless and fear of failure indicates a significant impact on their self-esteem and functioning.

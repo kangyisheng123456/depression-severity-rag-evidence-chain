@@ -1,0 +1,27 @@
+Post ID: 928
+
+Label: severe
+
+Original Text:
+
+The problem is is that the kinds of mistakes I have made are the ones I can't even fix, because I won't be on shift to. I don't know what to say to be helpful, and to diffuse tensions. I am pretty sure all of my coworkers hate me. Just like everybody always has. I have already had panic attacks 3 different times at work now.
+
+PHQ-9 Evidence:
+
+I am pretty sure all of my coworkers hate me. I have already had panic attacks 3 different times at work now.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The presence of panic attacks and feelings of worthlessness, along with the belief that coworkers hate the individual, indicates significant distress and impairment.
+
+Classification Rationale:
+
+The evidence suggests severe depressive symptoms, particularly with the indication of panic attacks and negative self-perception.
+
+Intervention Strategy:
+
+Encourage seeking professional help for assessment and support, including therapy and coping strategies for managing anxiety and depressive symptoms.

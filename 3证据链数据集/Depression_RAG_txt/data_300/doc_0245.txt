@@ -1,0 +1,27 @@
+====================
+Post ID: 381
+Label: mild
+====================
+
+
+Original Text:
+
+This Crippling Pain Is Getting Stronger. Cant, you see I cant do this much longer This Fearless drip, The subconscious Tears. Hope someone Can see my Fear.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of crippling pain, fear, and subconscious tears, which may indicate emotional distress and a sense of hopelessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of emotional pain and fear suggests mild depressive symptoms, but there is no explicit mention of severe symptoms or self-harm.

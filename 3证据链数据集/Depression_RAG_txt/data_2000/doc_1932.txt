@@ -1,0 +1,27 @@
+====================
+Post ID: 2731
+Label: mild
+====================
+
+
+Original Text:
+
+When first diagnosed I was put on a daily prozac. 3 years later, I've managed to wean myself off and just use my klonopin only for the worst attacks. That actually seemed to work well and I've been off the prozac for about a year and even got off Facebook 3 months ago because it was becoming a point of unneeded drama, but I'm suddenly getting the depression symptoms again. I've walled myself off from most people and have become less communicative with my husband. I don't like going to our neighbors house because I have a paranoia that 2 of them don't like me.
+
+
+
+PHQ-9 Evidence:
+
+suddenly getting the depression symptoms again, walled myself off from most people, become less communicative with my husband, paranoia that 2 of them don't like me
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'walled myself off from most people', '2': 'suddenly getting the depression symptoms again', '4': 'become less communicative with my husband', '8': "paranoia that 2 of them don't like me"}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing symptoms such as withdrawal from social interactions and increased feelings of depression, which align with mild depressive symptoms.

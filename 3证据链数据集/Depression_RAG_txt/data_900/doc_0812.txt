@@ -1,0 +1,27 @@
+====================
+Post ID: 1198
+Label: mild
+====================
+
+
+Original Text:
+
+So I've been taking Zoloft for several months and it has been working well for anxiety/depression but I'm having some problems with it. The biggest problem is that my mind feels blank a majority of the time. When conversing with other people sometimes I feel as if I have nothing to say. I feel as if I am less witty, and also less creative. I've backed down my dosage from 100mg to 50mg with some success as I don't feel as 'spaced out'.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports feeling as if their mind feels blank a majority of the time, having nothing to say in conversations, feeling less witty, and feeling less creative.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (less creative)', '7': 'Trouble concentrating on things, such as reading or watching television (mind feels blank, having nothing to say)'}
+
+
+
+Severity Reasoning:
+
+The reported symptoms indicate mild difficulties with concentration and interest, which align with the mild severity classification.

@@ -1,0 +1,27 @@
+====================
+Post ID: 47
+Label: mild
+====================
+
+
+Original Text:
+
+Any tips for making more friends? Tl;dr: I've had very few friends throughout my life. Recently I've tried reaching out to a lot of people but almost all of them will decline my offer to hang out at some point. I guess maybe this has to do with how I am socially awkward in the past but I've also been told that I am trying too hard. Any tips for making more friends?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of social awkwardness and difficulty in making friends, which may indicate feelings of inadequacy or low self-esteem.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text suggests mild depressive symptoms related to social interactions and feelings of inadequacy, but does not indicate more severe symptoms such as persistent sadness or self-harm thoughts.

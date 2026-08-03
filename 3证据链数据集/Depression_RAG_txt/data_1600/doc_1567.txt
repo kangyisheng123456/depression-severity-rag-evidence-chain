@@ -1,0 +1,27 @@
+====================
+Post ID: 2219
+Label: minimum
+====================
+
+
+Original Text:
+
+Now they didn't know about HF autism then but the signs were there. Bullied in school and at home, I just shut down at about age 10. Went to school ,went home , didn't talk to anybody. The schools noticed. Parents were duly notified but nothing was done.
+
+
+
+PHQ-9 Evidence:
+
+Bullied in school and at home, I just shut down at about age 10. Went to school, went home, didn't talk to anybody.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (shut down, didn't talk to anybody) 2. Feeling down, depressed, or hopeless. (bullied in school and at home)
+
+
+
+Severity Reasoning:
+
+The text indicates experiences of bullying and social withdrawal, which may suggest some depressive symptoms. However, there is no indication of significant frequency or severity of symptoms that would elevate the classification beyond minimum.

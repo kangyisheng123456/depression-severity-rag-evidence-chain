@@ -1,0 +1,27 @@
+====================
+Post ID: 365
+Label: moderate
+====================
+
+
+Original Text:
+
+When I try to befriend artists or thinkers or doers. They often either shun me because my work has been sub par and nearly non existant and they don't see me as equal. Or they show sexual/romantic interest I don't reciprocate which makes me nervous and avoidant. Sometimes I am shunmed I think because they mistake my interest in making friends for a romantic interest. I am quite annoyed by all the assumptions/game playing/projecting that goes on in the world.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of being shunned and not equal to others, which may indicate feelings of worthlessness or low self-esteem. The mention of feeling nervous and avoidant in social situations suggests anxiety, which can be related to depressive symptoms. The annoyance with assumptions and game playing may reflect irritability or frustration, which can also be associated with depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and social anxiety, which align with moderate depressive symptoms. The frustration and nervousness in social interactions suggest a level of distress that is more than minimal but does not reach the severity of severe depression.

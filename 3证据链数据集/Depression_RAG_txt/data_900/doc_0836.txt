@@ -1,0 +1,27 @@
+====================
+Post ID: 1226
+Label: moderate
+====================
+
+
+Original Text:
+
+Not a huge amount of weight, but it was a big deal for me. I was on the treadmill every night for 45 minutes. I was doing good. Now I can't be on the treadmill or I start feeling ill again. Anyway, after the garbage issue I ended up in the hospital again.
+
+
+
+PHQ-9 Evidence:
+
+Feeling ill again after being unable to use the treadmill and ending up in the hospital.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feeling ill and has experienced a significant change in their ability to engage in physical activity, which may indicate moderate depressive symptoms.

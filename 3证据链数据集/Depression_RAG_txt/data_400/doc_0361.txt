@@ -1,0 +1,27 @@
+====================
+Post ID: 576
+Label: minimum
+====================
+
+
+Original Text:
+
+*Sigh* I fucking bailed on the plan today, to get my suicidal headcase of an ass to a hospital for admittance to a psych ward. My PTSD got triggered when I got in the ambulance, so I fucking jumped out the side door. They chased me down an alley and found me hiding behind a truck. Police got involved, more PTSD triggers, but he was nice and spoke French, which comforted me a little.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being a 'suicidal headcase' and mentions being triggered by PTSD, which indicates distress. However, there are no specific symptoms from the PHQ-9 items that indicate the presence of depressive symptoms such as loss of interest, feeling down, or trouble sleeping.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': "Implied through 'suicidal headcase'", '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': "Implied through 'suicidal headcase'"}
+
+
+
+Severity Reasoning:
+
+The individual expresses distress and suicidal thoughts, but there is insufficient evidence of the full range of depressive symptoms as outlined in the PHQ-9. The mention of PTSD and the context of the situation suggest significant emotional distress but do not meet the criteria for a higher severity classification.

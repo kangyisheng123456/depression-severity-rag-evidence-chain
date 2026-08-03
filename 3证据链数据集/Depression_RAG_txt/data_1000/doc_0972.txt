@@ -1,0 +1,27 @@
+====================
+Post ID: 1405
+Label: minimum
+====================
+
+
+Original Text:
+
+They’ve only kissed twice but I’ve read their texts and it seems like he definitely cares a lot about her, enough to share more with her about himself than he ever shared with me. Is it an emotional affair? He assured her he won’t cut off contact; is he in love with her? What do I next? **
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of concern and confusion about a partner's emotional connection with someone else, indicating emotional distress but does not explicitly mention symptoms of depression such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of specific depressive symptoms in the text supports a classification of minimum severity, as there are no indications of significant emotional distress or impairment.

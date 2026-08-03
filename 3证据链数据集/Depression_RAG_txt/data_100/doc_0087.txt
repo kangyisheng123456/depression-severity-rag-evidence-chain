@@ -1,0 +1,27 @@
+====================
+Post ID: 138
+Label: minimum
+====================
+
+
+Original Text:
+
+I was never given a birthday party because it was inconvenient to have a bunch of kids over. In my pre-teen years I faced several years of having nothing and having to hide when someone knocked on the door because they were debt collectors or people who demanded payment for something. I faced the threat of homelessness, I faced abuse and horrible living conditions, I was bullied to the point of having to go to several different schools. I grew up not being loved, not being cared about, and having to fend for myself because no one would come home until 9-10 at night. I grew up being ashamed of myself.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of being unloved, uncared for, and ashamed, as well as experiences of bullying and abuse. However, it does not explicitly mention symptoms such as little interest in activities, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Feeling unloved and uncared for could relate to feeling down, but not explicitly stated.', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Feeling ashamed could relate to feeling bad about oneself.', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text reflects a history of difficult experiences and emotional distress, but it lacks specific symptoms that would indicate moderate or severe depression. The feelings expressed do not meet the criteria for a higher severity classification.

@@ -1,0 +1,27 @@
+====================
+Post ID: 466
+Label: mild
+====================
+
+
+Original Text:
+
+Friends privy to the situation believe that she is just constantly keeping me on the back burner because I'm the safe option, when she isn't with somebody, or when she doesn't have anybody else. She knows I love her still, she knows I'd do just about anything for her, and want to be with her still to this day but nothing more than just an option. I always end up feeling the same in this situation though, worthless, low, wishing I was in a relationship with her.   ---   **tl;dr**: Me and ex have stayed in somewhat constant contact for 10 years, never get back together officially.
+
+
+
+PHQ-9 Evidence:
+
+Feeling worthless and low, wishing for a relationship.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling worthless, low.', '3': 'Not explicitly mentioned.', '4': 'Feeling low.', '5': 'Not explicitly mentioned.', '6': 'Feeling worthless.', '7': 'Not explicitly mentioned.', '8': 'Not explicitly mentioned.', '9': 'Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and low mood, which align with mild depressive symptoms. However, there are no indications of more severe symptoms such as persistent sadness or self-harm.

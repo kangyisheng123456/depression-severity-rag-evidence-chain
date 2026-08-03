@@ -1,0 +1,27 @@
+Post ID: 2469
+
+Label: moderate
+
+Original Text:
+
+I know no break up is fun, but you know what I mean. Without going into too much detail: she was unhappy, cheated on me, broke up with me, started dating other guy. We also live together. It's been three weeks and the stress had caused my stomach to twist into knots I cannot untie... Not really sure where else got with this. I just want to stop feeling like this.
+
+PHQ-9 Evidence:
+
+stress had caused my stomach to twist into knots I cannot untie
+
+PHQ-9 Symptom Mapping:
+
+4. Feeling tired or having little energy.
+
+Severity Reasoning:
+
+The individual expresses significant distress related to a breakup, indicating emotional turmoil and physical symptoms of stress, which aligns with moderate depressive symptoms.
+
+Classification Rationale:
+
+The evidence suggests a level of distress that is more than minimal but does not clearly indicate severe symptoms. The mention of stress affecting physical well-being supports a moderate classification.
+
+Intervention Strategy:
+
+Encourage seeking support from friends or a mental health professional to process feelings and develop coping strategies.

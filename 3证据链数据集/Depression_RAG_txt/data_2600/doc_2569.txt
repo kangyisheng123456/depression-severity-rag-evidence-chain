@@ -1,0 +1,27 @@
+====================
+Post ID: 2569
+Label: 
+====================
+
+
+Original Text:
+
+We've been living in my grandmother's house since loosing the apt. All of our possessions, as well as all of my grandmother's possessions were in the home at the time of the fire. The property was supposed to be sold on December 29th, but when my cousin who was also living on the property unexpectedly passed away on December 24th, the buyers backed out. Due to these circumstances, our home insurance had lapsed, so at the moment we have no resources to work with, except for the generosity of others. It's a massive tragedy for our family, because we didn't have any funds available for Christmas either, and between family, and friends, we were able to have a great holiday, but now all of those gifts are gone as well.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a significant loss of possessions due to a fire, the unexpected death of a family member, and financial difficulties during the holiday season. However, it does not explicitly mention symptoms such as low interest, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because, while the individual describes a tragic situation, there are no clear indications of depressive symptoms as defined by the PHQ-9. The text focuses on situational stress rather than persistent depressive symptoms.

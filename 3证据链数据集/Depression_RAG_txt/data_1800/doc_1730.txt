@@ -1,0 +1,27 @@
+====================
+Post ID: 2445
+Label: moderate
+====================
+
+
+Original Text:
+
+But I noticed recently, that my sleeping problems might have a reason. I first thought it‘s just something physical, the lack of iron in my blood or something.. never thought it would be something this deep. This post isn‘t especially for discussions, I just really wanted to post my story. Of course you can comment, I would love to discuss some stuff with you guys. Thank you for reading.
+
+
+
+PHQ-9 Evidence:
+
+sleeping problems
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.'}
+
+
+
+Severity Reasoning:
+
+The individual mentions sleeping problems, which can indicate a moderate level of depressive symptoms, especially if these issues have persisted over time.

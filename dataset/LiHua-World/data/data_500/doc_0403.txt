@@ -1,0 +1,27 @@
+Post ID: 488
+
+Label: severe
+
+Original Text:
+
+I've put him up in a motel for a few days, bought him a bike, and gave him some money, but I know I can't afford to have him stay at a motel forever (or even support him like that! ), the money will run out, and I just feel sick/stressed/sad because I don't even know what to do at this point or how to help anymore than what I've already done. I work full time and have to suppport myself and I live at home with my mother and she wants absolutely nothing to do with him. He needs help and I just don't what else I can do. Any advice or resources would be much appreciated!
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being sick, stressed, and sad, indicating emotional distress and a sense of helplessness in the situation.
+
+PHQ-9 Symptom Mapping:
+
+{'sick/stressed/sad': ['Feeling down, depressed, or hopeless.', 'Feeling tired or having little energy.']}
+
+Severity Reasoning:
+
+The text reflects significant emotional distress and a sense of being overwhelmed by the situation, which aligns with severe depressive symptoms.
+
+Classification Rationale:
+
+The individual is experiencing a high level of stress and sadness related to their inability to help someone in need, which suggests a severe impact on their emotional well-being.
+
+Intervention Strategy:
+
+Encourage seeking professional mental health support, explore community resources for assistance, and consider self-care strategies to manage stress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1792
+Label: minimum
+====================
+
+
+Original Text:
+
+You’re losing control Juststopthinking— —You’re panicking Stop —Panicking
+
+
+
+PHQ-9 Evidence:
+
+You’re losing control, panicking
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of losing control and panic, which may suggest some emotional distress. However, it does not provide sufficient evidence of persistent depressive symptoms over the past two weeks.

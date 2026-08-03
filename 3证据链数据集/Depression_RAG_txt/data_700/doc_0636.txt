@@ -1,0 +1,27 @@
+====================
+Post ID: 945
+Label: moderate
+====================
+
+
+Original Text:
+
+And I don't even remember. Please help me. He says it's ok and he forgives me. But it's NOT OKAY. my diagnoses and the symptoms of it is never an excuse to hurt the ones I love.
+
+
+
+PHQ-9 Evidence:
+
+He says it's ok and he forgives me. But it's NOT OKAY. my diagnoses and the symptoms of it is never an excuse to hurt the ones I love.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of guilt and inadequacy, indicating a level of distress that aligns with moderate depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 342
+Label: minimum
+====================
+
+
+Original Text:
+
+It's not a black nd white situation, I panicked, argued and a bunch over this with them, admittedly not helping my case, but I'm over that. I want help for my issues.  Enough sobbing, I sometimes feel so hopeless, but I need to remember that while I am down, I am not out. Employment, temporary housing, even just basic street smarts, I'd like to know how to cope with this situation. What to do, first 100 days and all.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feeling hopeless and experiencing panic and arguments, which may indicate emotional distress. However, there are no clear indications of persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'Feeling down, depressed, or hopeless': 'Sometimes feel hopeless'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness but does not report a consistent pattern of depressive symptoms or significant impairment in daily functioning. The overall tone suggests a desire for improvement and coping strategies rather than a pervasive depressive state.

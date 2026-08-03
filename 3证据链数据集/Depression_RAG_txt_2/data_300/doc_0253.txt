@@ -1,0 +1,27 @@
+Post ID: 9
+
+Label: severe
+
+Original Text:
+
+I don’t know that. I think I’m responsible for all of it. For the perpetrators, for the abuse, for the dysfunction, for my depression, my suicidal ideation, my pathetic life. All of it. I’m responsible.
+
+PHQ-9 Evidence:
+
+The text indicates suicidal ideation and feelings of responsibility for personal suffering, which suggests severe depressive symptoms.
+
+PHQ-9 Symptom Mapping:
+
+{'suicidal ideation': 'Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.', 'feeling responsible for dysfunction and depression': 'Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The presence of suicidal ideation and intense feelings of self-blame indicates a high level of distress and impairment, aligning with the severe category.
+
+Classification Rationale:
+
+The text reflects significant emotional pain and thoughts of self-harm, which are critical indicators of severe depression according to the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or counseling, and consider support groups for individuals experiencing similar feelings.

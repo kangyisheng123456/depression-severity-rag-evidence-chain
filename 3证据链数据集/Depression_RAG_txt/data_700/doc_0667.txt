@@ -1,0 +1,27 @@
+====================
+Post ID: 976
+Label: moderate
+====================
+
+
+Original Text:
+
+I've been skipping my classes and haven't gone out with any of my friends because I'm afraid I'm going to get sick when I go out. I'm supposed to go visit my boyfriend at his school tomorrow (I'm on spring break and he's not) and I'm already worrying about if I'm going to get sick and if I even want to go incase I start to feel nauseous and get a bad stomach ache while I'm there.... I'm wondering if anyone else deals with a lot of nausea from their anxiety and what they do to cope with it? I'm terrified of throwing up and so this is like the worst symptom I could ever have.... plus I always have this weird feeling in my chest/throat like something is coming up or is stuck and am belching a lot, like tiny burps. I feel like I'm crumbling and am starting to really slow down... My anxiety/depression has never gotten this bad before and I've just been a sad shell in my bed, can't even find the energy to turn on my TV and pay attention to anything.
+
+
+
+PHQ-9 Evidence:
+
+Skipping classes, not going out with friends due to fear of getting sick, worrying about nausea, feeling like a sad shell in bed, lack of energy to engage in activities.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling like a sad shell in bed.', '3': 'Worrying about getting sick and feeling nauseous.', '4': 'Lack of energy to turn on the TV.', '5': 'Nausea and stomach ache concerns.', '6': 'Feeling like something is stuck in the chest/throat.', '7': 'Difficulty concentrating on activities.', '8': 'Feeling like crumbling and slowing down.', '9': 'Fear of throwing up.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress related to anxiety and depression, including physical symptoms like nausea and a lack of energy, which aligns with moderate depressive symptoms.

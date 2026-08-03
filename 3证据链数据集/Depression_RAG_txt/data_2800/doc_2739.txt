@@ -1,0 +1,27 @@
+====================
+Post ID: 2725
+Label: 
+====================
+
+
+Original Text:
+
+I just couldn't cope, the abuse I already remembered was bad enough but this...this was just too much for me to deal with. 2 weeks ago I couldn't take it anymore and took a large overdose, which ended up with me being in hospital...I now have done a little damage to my heart and shall have to live with that...I should probably point out that I am under 7st and have had an eating disorder since I was 7...it was the only thing I could control...you see I had no safe place, I'd leave my abusive home and go to school...where I was the only ginger child...sure I don't need to point out how hard that was. This is going to stop quite abruptly now, for I don't really know what else to say right now.. Each and everyday is a constant struggle and I am tired of drs telling me to be strong and just get on with life...I am 26years old for 20years I have had to be strong and "survive" well I'm tired of surviving...that doesn't mean I want to die but I do want it all to stop, I want to <url> to be happy and trust people, to realise what love is, I mean I have an amazing partner who loves me dearly but I question him every damn day...you see he doesn't hurt me and love...well as my Dad taught me...love is to hurt and lie....but that isn't love at all is it? !
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions taking a large overdose, being in the hospital, feeling tired of surviving, and expressing a desire for life to stop, indicating significant distress and suicidal thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied by the statement about being tired of surviving).', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (not explicitly mentioned, but implied by overall distress).', '4': 'Feeling tired or having little energy (implied by the statement about being tired of surviving).', '5': 'Poor appetite or overeating (not explicitly mentioned).', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by the history of abuse and eating disorder).', '7': 'Trouble concentrating on things, such as reading or watching television (not explicitly mentioned).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (not explicitly mentioned).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (explicitly mentioned through the overdose and desire for life to stop).'}
+
+
+
+Severity Reasoning:
+
+The individual has expressed suicidal thoughts and has engaged in self-harm through an overdose, which are significant indicators of severe depression. Additionally, the ongoing struggle with past abuse and an eating disorder contributes to the severity of their symptoms.

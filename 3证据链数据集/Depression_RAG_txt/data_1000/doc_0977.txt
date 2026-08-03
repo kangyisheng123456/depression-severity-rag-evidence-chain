@@ -1,0 +1,27 @@
+====================
+Post ID: 1414
+Label: minimum
+====================
+
+
+Original Text:
+
+I am afraid of anything and everything at the same time I am afraid of what happened or what may happen. I am afraid the world, the earth, the skies, the stars, aliens, humans, animals, whatever fucking bullshit thought that had occurred in my head that makes my skin crawl. I am afraid of what I am or what I might become. I am afraid that I might go crazy or fight that I might become boring, or normal, or average, or weird, or some fucking hippie, or some fucking stupid hard-headed person.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses a pervasive sense of fear and anxiety about various aspects of life, including themselves and their potential future. However, there are no specific mentions of depressive symptoms such as loss of interest, feelings of hopelessness, sleep disturbances, fatigue, appetite changes, feelings of worthlessness, concentration issues, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the text primarily reflects anxiety rather than depressive symptoms.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because the text does not indicate the presence of any depressive symptoms as defined by the PHQ-9. The individual expresses fear and anxiety, which are not classified under the depressive symptoms measured by the PHQ-9.

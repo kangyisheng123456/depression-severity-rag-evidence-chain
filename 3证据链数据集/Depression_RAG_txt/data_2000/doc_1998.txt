@@ -1,0 +1,27 @@
+====================
+Post ID: 2822
+Label: minimum
+====================
+
+
+Original Text:
+
+The curfew at the shelter keeps me grounded and safe from myself. The rules and the structure with morning routine even though I've just felt it for one day, has already boosted me. I used to stay up until 2-3am, blowing all my money just binging and purging. Now I have to pause and ride out my emotions. I have to be in bed at 10pm.
+
+
+
+PHQ-9 Evidence:
+
+The curfew at the shelter keeps me grounded and safe from myself. The rules and the structure with morning routine even though I've just felt it for one day, has already boosted me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by past behavior of staying up late)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual describes a positive change in their routine and does not explicitly mention significant depressive symptoms. The mention of feeling grounded and safe suggests a lack of severe distress.

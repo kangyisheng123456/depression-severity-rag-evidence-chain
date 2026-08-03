@@ -1,0 +1,27 @@
+====================
+Post ID: 817
+Label: minimum
+====================
+
+
+Original Text:
+
+It's important that people know this when they claim platitudes about 'getting support' and 'healing' that require a stable home, friends, family or even relationships. I spent all of that time trying to get to this point by myself just so some selfish POS could slap me down again. I hate this. I posted this on twitter because I couldn't think and I just wanted to share something even anonymously, of course I got nothing. It's hard to admit sometimes, until you're desperate, but I wanted someone to care.
+
+
+
+PHQ-9 Evidence:
+
+I hate this. I wanted someone to care.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text expresses feelings of hopelessness and a desire for care, indicating some emotional distress, but does not provide evidence of more severe symptoms such as persistent sadness, sleep issues, or self-harm thoughts.

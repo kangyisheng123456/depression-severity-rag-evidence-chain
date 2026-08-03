@@ -1,0 +1,27 @@
+Post ID: 1172
+
+Label: moderate
+
+Original Text:
+
+I was recently diagnosed with PTSD (theoretically CPTSD but that's not an official diagnosis so whatever). It's been 3 years since I escaped my abuser who abused me for 3 years as well. However because I was so young (high school/college), people have disregarded the validity of my abuse- which results in me hiding it from the world. That sucks, but it's not as bad as what it does to me. On top of crippling anxiety about everyday life, I have a terrible fear of commitment that I didn't realize I had until I moved in with my current boyfriend.
+
+PHQ-9 Evidence:
+
+crippling anxiety about everyday life, terrible fear of commitment
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (implied by anxiety and fear of commitment) 2. Feeling down, depressed, or hopeless. (implied by the impact of PTSD and anxiety) 4. Feeling tired or having little energy. (implied by anxiety) 7. Trouble concentrating on things, such as reading or watching television. (implied by anxiety) 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way. (not explicitly mentioned but relevant due to PTSD context)
+
+Severity Reasoning:
+
+The individual expresses significant anxiety and fear related to their experiences, which can contribute to moderate depressive symptoms. The context of PTSD and the impact of past abuse suggest a level of distress that aligns with moderate severity.
+
+Classification Rationale:
+
+Given the reported symptoms and their impact on daily life, the classification of moderate is reasonable as it reflects a significant level of distress without reaching the threshold for severe.
+
+Intervention Strategy:
+
+Consider therapy focused on trauma and anxiety management, such as cognitive-behavioral therapy (CBT) or eye movement desensitization and reprocessing (EMDR), along with support groups for individuals with PTSD.

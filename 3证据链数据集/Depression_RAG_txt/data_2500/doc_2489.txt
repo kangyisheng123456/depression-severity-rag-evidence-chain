@@ -1,0 +1,27 @@
+====================
+Post ID: 2489
+Label: 
+====================
+
+
+Original Text:
+
+It’s only happened 3/4 times recently but I’ve been putting off having sex and I’m constantly worried that my girlfriend doesn’t think I’m into her or that I’m losing interest, and so on. I’ve only just mentioned to her that I might be struggling with some form of anxiety. It’s a vicious circle at the moment. It’s almost as if I can’t relax and if I have nothing to worry about I create something to worry about. What do you guys think?
+
+
+
+PHQ-9 Evidence:
+
+Worrying about girlfriend's perception and creating worries when there is nothing to worry about.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses concerns about their relationship and anxiety, indicating mild depressive symptoms without severe indicators.

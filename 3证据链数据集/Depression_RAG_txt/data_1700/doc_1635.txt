@@ -1,0 +1,27 @@
+====================
+Post ID: 2310
+Label: moderate
+====================
+
+
+Original Text:
+
+I've had anxiety for a few years (I'm seventeen) and only got diagnosed properly like 7 months ago alongside depression. Over the past few months I've developed a stutter and I've been unable to form proper sentences which has given me a fear of talking to friends and even just talking in general. I'm not the smartest person in my family and have got the lowest grades but I've always been excellent with my literacy but when I'm talking to either my family or friends, the words just can't come out. I've recently had something happen to nw  where I was used for comedy & told to "try electro shock therapy" to help my mental illnesses by some guy pretending to be there for me. This is only really related because this has made me really antisocial and I can't trust people anymore.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports developing a stutter and difficulty forming proper sentences, leading to a fear of talking to friends and in general. They express feelings of being used for comedy and experiencing distrust towards others, which contributes to their antisocial behavior.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Fear of talking to friends and in general.', '2': 'Feelings of being used and distrust towards others.', '4': 'Difficulty forming sentences and stuttering, leading to feelings of inadequacy.', '7': 'Inability to communicate effectively, impacting social interactions.'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits moderate depressive symptoms, as evidenced by their fear of social interaction, feelings of inadequacy, and the impact of their mental health on their communication abilities.

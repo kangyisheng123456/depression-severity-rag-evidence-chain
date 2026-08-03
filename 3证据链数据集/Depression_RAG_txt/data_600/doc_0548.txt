@@ -1,0 +1,27 @@
+====================
+Post ID: 816
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi all! I don’t exactly know where to start, but here goes. I have been on my own since 17, as I do not talk to my biological parents or my aunt that took care of me until 17. I went to college this last year in NC, but had to move back and stay with a friend due to low finances. While in college, I suffered from a concussion and mold poisoning from my dorm room.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions feeling isolated due to not talking to biological parents or their aunt, and they have experienced financial stress and health issues (concussion and mold poisoning).
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things (implied by isolation), 4. Feeling tired or having little energy (implied by health issues), 2. Feeling down, depressed, or hopeless (implied by isolation and financial stress).
+
+
+
+Severity Reasoning:
+
+The evidence suggests some feelings of isolation and stress, but there are no clear indications of significant depressive symptoms or frequency of symptoms that would elevate the severity beyond minimum.

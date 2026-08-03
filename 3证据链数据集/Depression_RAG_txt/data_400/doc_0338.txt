@@ -1,0 +1,27 @@
+====================
+Post ID: 535
+Label: minimum
+====================
+
+
+Original Text:
+
+It wasn't an issue, nobody needed to know, now I don't even know *what* people apparently "know" and are arguing about. Somewhere under all the anger about my mum making an issue out of nothing there's something that makes me wonder if it *is* a big deal. Maybe I'm just pretending I don't care? Maybe none of this even happened? I just don't know anymore.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses confusion and uncertainty about feelings and situations, but does not indicate persistent depressive symptoms such as low mood, loss of interest, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '5': 'Poor appetite or overeating.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of significant depressive symptoms as defined by the PHQ-9. The expressions of confusion and questioning do not meet the criteria for mild depression.

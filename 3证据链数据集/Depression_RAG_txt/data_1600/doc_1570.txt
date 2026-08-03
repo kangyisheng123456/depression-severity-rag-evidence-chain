@@ -1,0 +1,27 @@
+====================
+Post ID: 2232
+Label: minimum
+====================
+
+
+Original Text:
+
+He knows that I'm still on the fence about pot and, without me even asking, promised me that he would not do it. But, last March while he was gone, he got extremely drunk and ended up smoking. He got extremely sick and ended up vomiting and passing out on the bathroom floor of their bus, and called me the next day and told me everything. This was extremely difficult for me to process. I couldn't really understand how something that he swore off doing he just... ended up doing.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation involving difficulty processing a friend's actions related to substance use, but does not indicate any specific depressive symptoms such as sadness, loss of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any specific depressive symptoms in the text supports a classification of minimum severity.

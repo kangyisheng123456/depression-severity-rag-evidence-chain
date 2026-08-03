@@ -1,0 +1,27 @@
+Post ID: 753
+
+Label: minimum
+
+Original Text:
+
+There are many events thaat I have PTSD from, but somehow, even though it was one of the hardest things I have ever done. it hleped. I had to write all the sensory details i could remember. As I went on, I remembered more and more. I wrote how I felt back then.
+
+PHQ-9 Evidence:
+
+The individual mentions having PTSD from many events and describes the process of writing sensory details and feelings, indicating some emotional processing.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+Severity Reasoning:
+
+The text does not indicate the presence of any depressive symptoms as defined by the PHQ-9 items. The individual is engaging in a therapeutic process, which suggests a lack of significant depressive symptoms.
+
+Classification Rationale:
+
+Given that no symptoms from the PHQ-9 are present in the text, the classification of 'minimum' is appropriate as it indicates none or minimal depressive symptoms.
+
+Intervention Strategy:
+
+Continue to support emotional processing and therapeutic writing, while monitoring for any emerging symptoms.

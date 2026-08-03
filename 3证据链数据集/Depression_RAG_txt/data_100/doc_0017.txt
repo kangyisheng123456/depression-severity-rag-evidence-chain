@@ -1,0 +1,27 @@
+====================
+Post ID: 35
+Label: minimum
+====================
+
+
+Original Text:
+
+I clearly hold it to such high regards... I would think, "no one's this stupid" but apparently people are. If anyone is wondering why i didn't ignore it, I thought I wasn't being clear in what I was saying and thought if I just bluntly told it, it would understand and go away. When I kept saying it wasn't listening, for some reason, I believed I wasn't communicating clearly or I was being "too nice" by "hinting at it". Turns out abusers do this thing where they deliberately don't listen to people calling them out.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses frustration and confusion regarding communication with others, particularly in the context of dealing with abusers. However, it does not explicitly mention symptoms such as low mood, lack of interest, sleep disturbances, fatigue, or feelings of worthlessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of depressive symptoms as defined by the PHQ-9. It reflects frustration and a sense of being misunderstood rather than symptoms of depression.

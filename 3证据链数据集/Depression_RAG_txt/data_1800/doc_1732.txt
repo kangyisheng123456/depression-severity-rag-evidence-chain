@@ -1,0 +1,27 @@
+====================
+Post ID: 2447
+Label: moderate
+====================
+
+
+Original Text:
+
+I was having a mild form of attack during the appointment too, but I don't think the hot flash was there. Does anyone else experience this? Thanks everyone! EDIT:  I forgot to mention I'm doing nofap, but only today have I started doing it right, since until now I've still been edging which is bad. This might temporarily unbalance your hormones, so maybe it's contributing.
+
+
+
+PHQ-9 Evidence:
+
+mild form of attack, unbalance your hormones
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'mild form of attack', '4': 'unbalance your hormones'}
+
+
+
+Severity Reasoning:
+
+The mention of a 'mild form of attack' suggests some level of distress, but it does not provide a complete picture of depressive symptoms. The reference to hormonal imbalance could imply fatigue or energy issues, but it lacks specific frequency data.

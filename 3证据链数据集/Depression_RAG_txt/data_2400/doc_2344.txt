@@ -1,0 +1,27 @@
+====================
+Post ID: 2341
+Label: 
+====================
+
+
+Original Text:
+
+Now I know everyone is going to maybe think it's from the suboxone but it or at least used to be one of the things that helped my anxiety. If I admitted myself I am afraid they'd admit me and make me go cold turkey. I am unemployed and looking for employment. I live with my grandparents. I'm a 28 year old male.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses anxiety and concerns about potential hospitalization and withdrawal, but does not report any depressive symptoms such as lack of interest, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, restlessness, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. The individual expresses anxiety but does not indicate feelings of sadness, hopelessness, or other depressive symptoms.

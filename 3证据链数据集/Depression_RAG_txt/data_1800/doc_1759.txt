@@ -1,0 +1,27 @@
+====================
+Post ID: 2484
+Label: minimum
+====================
+
+
+Original Text:
+
+I am still rather lacking in social skills. Writing this is gradually helping me calm down. Does anybody else feel this way too? Several years ago I just gave up on life, not in the way suicidal people do, but, I just stopped putting in any effort to achieve any goals or plans since it wasn’t working, I stopped standing up for myself or resisting other people, I stopped doing anything that was hard or required effort or that caused me emotional pain, that triggered panic attacks. Not because I wanted to die but because I wanted to live, to live a life free of those burdens.
+
+
+
+PHQ-9 Evidence:
+
+Stopped putting in effort to achieve goals or plans; stopped standing up for self or resisting others; stopped doing anything hard or causing emotional pain; triggered panic attacks; feeling lacking in social skills; writing helps calm down; no suicidal intent expressed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Stopped putting in effort to achieve goals or plans (little interest or pleasure in doing things)', '2': 'Feeling lacking in social skills and emotional distress (feeling down, depressed, or hopeless - implied but not explicit)', '4': 'Stopped doing anything hard or causing emotional pain (feeling tired or having little energy - implied)', '8': 'Triggered panic attacks (restlessness or agitation - partially related to item 8)'}
+
+
+
+Severity Reasoning:
+
+The text indicates some withdrawal from effortful activities and emotional distress but lacks explicit frequency or severity of symptoms. There is no mention of sleep problems, appetite changes, concentration issues, or suicidal thoughts. The described symptoms suggest minimal to mild depressive features without clear evidence of moderate or severe depression.

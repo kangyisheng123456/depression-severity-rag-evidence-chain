@@ -1,0 +1,27 @@
+====================
+Post ID: 1319
+Label: minimum
+====================
+
+
+Original Text:
+
+I have been able to catch up a little bit on my rent that was behind with my income tax return, but I am still striving to catch up completely while I try to find part time work that I can perform. I am unable to work gainfully and I was denied Social Security Disability on the first two levels and have on 12/1/2017 filed for a hearing before a Administrative Law Judge. This is not expected to happen for over a year as the system is back logged and understaffed. In 2000, when I was 23, I was diagnosed with Multiple Sclerosis. Multiple Sclerosis a chronic, typically progressive disease involving damage to the sheaths of nerve cells in the brain and spinal cord, whose symptoms may include numbness, impairment of speech and of muscular coordination, blurred vision, and severe fatigue.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions severe fatigue, which can be associated with feeling tired or having little energy (Item 4). However, there are no indications of other depressive symptoms such as loss of interest, feelings of hopelessness, sleep disturbances, appetite changes, feelings of worthlessness, trouble concentrating, restlessness, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The presence of only one symptom (severe fatigue) does not meet the threshold for mild depressive symptoms, as there are no other symptoms reported that would indicate a higher severity level.

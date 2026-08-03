@@ -1,0 +1,27 @@
+Post ID: 173
+
+Label: severe
+
+Original Text:
+
+Should i be honest and say that i'm shy and worried about that and that i would like them to take control? I don't know, that sounds like something i would like to ask but it sound like it's not something a man should ask. At least i get that thoughts from a society's stand of view. A man should be like an animal when talking about sex. To me touching and fore play has the same sensual energy as the sex and it seems i'm afraid what people will think about that sensitive and emotional point of view of sex.
+
+PHQ-9 Evidence:
+
+The text expresses feelings of shyness, worry about societal expectations, and fear of judgment regarding emotional expression, which may indicate underlying depressive symptoms.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Shyness and worry about societal expectations may relate to feeling bad about oneself.', '2': 'The expression of fear and worry suggests feelings of being down or hopeless.', '6': 'Concerns about societal views on masculinity and emotional expression may indicate feelings of failure or inadequacy.'}
+
+Severity Reasoning:
+
+The presence of significant worry and fear of judgment, along with feelings of inadequacy, aligns with severe depressive symptoms as indicated by the known severity label.
+
+Classification Rationale:
+
+The text reflects deep emotional concerns and societal pressures that can contribute to a severe level of distress, warranting the severe classification.
+
+Intervention Strategy:
+
+Encourage seeking support from a mental health professional, consider joining support groups for emotional expression, and explore resources that promote healthy discussions about masculinity and vulnerability.

@@ -1,0 +1,27 @@
+====================
+Post ID: 273
+Label: minimum
+====================
+
+
+Original Text:
+
+He hasn't paid any child support. He isn't fulfilling the courts orders that would get him a chance to petition for supervised visitation. It feels like he's completely just disappeared from being a father but I still feel like he's going to come back. Even writing about it makes it hard to breathe. Is it silly?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of distress and difficulty breathing when discussing the situation, which may indicate emotional discomfort. However, there are no specific symptoms that align with the PHQ-9 items, such as persistent sadness, loss of interest, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Feeling tired or having little energy (implied by difficulty breathing)', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of depressive symptoms that would warrant a higher classification than 'minimum.' The feelings expressed are related to a specific situation rather than a pervasive depressive state.

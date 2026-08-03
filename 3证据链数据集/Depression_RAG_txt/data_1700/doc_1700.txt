@@ -1,0 +1,27 @@
+====================
+Post ID: 2404
+Label: mild
+====================
+
+
+Original Text:
+
+I wanted to go to this art school in an expensive city only because this place is wayyyyyyy cheaper then most art schools and it has all the majors I'm interested in, which I could use for like storyboards for movies and what not. They have really nice dorms and if I could just get the funding for school I could do that, but I have really bad mental illness and I need my cat, he checks to make sure I'm breathing at night and comforts me during panic attacks. Which means I'd need an apartment, and a job. I'm not against working my ass off, I'm just getting down right now, no responses to applications can do that. I'm in a state that doesn't even have a real art school.
+
+
+
+PHQ-9 Evidence:
+
+getting down right now, no responses to applications
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being down and hopeless due to a lack of responses to job applications, which indicates mild depressive symptoms.

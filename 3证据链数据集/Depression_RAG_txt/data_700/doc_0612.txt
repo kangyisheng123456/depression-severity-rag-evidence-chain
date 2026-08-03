@@ -1,0 +1,27 @@
+====================
+Post ID: 914
+Label: minimum
+====================
+
+
+Original Text:
+
+We’ve been together for two and half years but went through a rough patch not too long ago because I shipped off to basic. But now that I’m back we were good but now her depression, anxiety and suicidal tendencies are pushing me away. I’m trying my best to support her but it’s so hard because I’m just her boyfriend? Not her shrink or doctor. Idk what to do anymore because I try my best to help her but she doesn’t really care anymore.
+
+
+
+PHQ-9 Evidence:
+
+Her depression, anxiety and suicidal tendencies are pushing me away. She doesn’t really care anymore.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'depression', '9': 'suicidal tendencies'}
+
+
+
+Severity Reasoning:
+
+The text indicates presence of depressive feelings and suicidal thoughts but does not specify frequency or duration of symptoms. There is no detailed information on other PHQ-9 symptoms or their frequency, limiting the ability to calculate a strict PHQ-9 score.

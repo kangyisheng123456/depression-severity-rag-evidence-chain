@@ -1,0 +1,27 @@
+====================
+Post ID: 53
+Label: mild
+====================
+
+
+Original Text:
+
+I had crippling anxiety and depression during my college years and finally managed to graduate within the allotted semesters after getting diagnosed and learning to cope . I'm about to go in for a set of interviews and wonder if i should be honest about why my grades dropped all of a sudden and got back to normal (fell into depression/anxiety cycle). Also, wondering if it is overall even advisable to talk about mental health issues to your boss AT ALL in a workplace. What was your personal experience? **TL;DR did you tell your boss about your mental health issues?
+
+
+
+PHQ-9 Evidence:
+
+crippling anxiety and depression during college years, grades dropped suddenly, fell into depression/anxiety cycle
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual describes experiencing crippling anxiety and depression, which indicates the presence of depressive symptoms. The mention of a cycle of depression and anxiety, along with the impact on academic performance, suggests that the symptoms are significant but not at the highest severity level.

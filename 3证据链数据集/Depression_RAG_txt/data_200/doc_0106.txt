@@ -1,0 +1,27 @@
+====================
+Post ID: 164
+Label: minimum
+====================
+
+
+Original Text:
+
+It’s Open Enrollment, most government systems in the US are poorly managed so most go without full knowledge what they’re signing up for, and the pressure of management can be intense to reach certain “metrics.” I enjoy the money but the politics of it all be disconcerting. It’s not at all what I want to do with my life. I’ve been in and out of doctors appointments for my thyroid goiter. My mom said my great grandfather had the same thing and it causes anxiety. But most of it stems from my verbally abusive, alcoholic dad and being raped twice in my life.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of pressure and anxiety related to work and personal history, but does not explicitly state symptoms such as little interest or pleasure in doing things, feeling down, or other specific depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Pressure and anxiety may suggest fatigue but are not explicitly stated as symptoms.', '5': 'Not mentioned', '6': 'Verbal abuse and trauma are mentioned but do not directly correlate with feeling bad about oneself in the context of the PHQ-9.', '7': 'Anxiety is mentioned, but trouble concentrating is not explicitly stated.', '8': 'Not mentioned', '9': 'Mention of being raped indicates trauma but does not directly correlate with thoughts of self-harm.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of depressive symptoms that would warrant a classification beyond minimum. While there are mentions of anxiety and pressure, these do not meet the criteria for mild depressive symptoms.

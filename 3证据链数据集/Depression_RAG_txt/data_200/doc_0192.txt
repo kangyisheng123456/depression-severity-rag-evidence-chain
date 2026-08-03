@@ -1,0 +1,27 @@
+====================
+Post ID: 309
+Label: minimum
+====================
+
+
+Original Text:
+
+Our family cat Bootsy became very ill and we took her to the vet. We spent what little money we had on diagnostics there and after an ultrasound it was determined she would need surgery immediately or she would likely die. We didn't have the money for surgery but found an organization which would perform the procedure and provide necessary care to help her if we transferred ownership. We gave Bootsy up to have a chance of saving her life. After some weeks of care and a surgery, we recently found out Bootsy fully recovered, but the organization will not return her to us unless we pay for a portion of the cost of her care, approximately $650.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a stressful situation involving the family cat's illness and the emotional distress related to giving up the cat for her care. However, it does not explicitly mention symptoms such as persistent sadness, loss of interest, or other depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms that would meet the criteria for mild, moderate, or severe depression. The situation described is distressing but does not indicate ongoing depressive symptoms.

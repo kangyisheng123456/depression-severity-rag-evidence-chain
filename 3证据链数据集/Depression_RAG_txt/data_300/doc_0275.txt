@@ -1,0 +1,27 @@
+====================
+Post ID: 427
+Label: minimum
+====================
+
+
+Original Text:
+
+He was my best buddy in high school and we’re still really close. And my girlfriend, who goes to school in DC, is home too so I can see her. I’m grateful for them but wish I had a bigger friend group from home that I was still close to. I’ve loved college, but haven’t really found a new best friend yet. I’ve still kinda struggled with feeling like an outsider and not really fitting in.
+
+
+
+PHQ-9 Evidence:
+
+Struggled with feeling like an outsider and not really fitting in.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Struggled with feeling like an outsider.', '3': 'Not explicitly mentioned.', '4': 'Not explicitly mentioned.', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned.', '7': 'Struggled with feeling like an outsider.', '8': 'Not explicitly mentioned.', '9': 'Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being an outsider and not fitting in, which may indicate some level of emotional distress, but does not report significant depressive symptoms or functional impairment.

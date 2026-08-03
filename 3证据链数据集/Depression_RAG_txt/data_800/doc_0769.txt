@@ -1,0 +1,27 @@
+====================
+Post ID: 1137
+Label: mild
+====================
+
+
+Original Text:
+
+12. End of January I just didn't have any way to get enough money and we collapse with an eviction process started. 13. Working with friends and others we managed to get the money right after the judgement was issues for eviction. This stopped the eviction but we still had a judgement.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates financial stress and the threat of eviction, which can contribute to feelings of hopelessness and low energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness related to financial difficulties and the stress of eviction, which aligns with mild depressive symptoms.

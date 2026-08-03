@@ -1,0 +1,27 @@
+====================
+Post ID: 327
+Label: minimum
+====================
+
+
+Original Text:
+
+His response was to constantly remind me that "not everything is about you" and then taught me a technique which was to ask more questions in conversations because people always love talking about themselves. Anyway. I quit my antidepressants several months ago because I am in a good place now, and I can survive without them. I just find that thoughts like this are still very present, and can be very difficult to deal with. I never do apologize on Facebook.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions having thoughts that are difficult to deal with, which may relate to feeling down or hopeless, but does not indicate frequency or severity that meets the criteria for higher severity levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Thoughts that are difficult to deal with (could relate to feeling down, but not quantified)', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Thoughts that are difficult to deal with (not quantified)'}
+
+
+
+Severity Reasoning:
+
+The individual reports being in a good place and has quit antidepressants, indicating minimal depressive symptoms. The mention of difficult thoughts does not provide enough evidence for moderate or severe symptoms.

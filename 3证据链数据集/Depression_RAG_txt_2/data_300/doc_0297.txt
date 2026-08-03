@@ -1,0 +1,27 @@
+Post ID: 1572
+
+Label: moderate
+
+Original Text:
+
+for years i've had this overwhelming sense of doom, this feeling of having been fucked up. i hate to even say this considering he has his own history of csa and physical abuse, but i genuinely wonder about my dad sometimes. there's just this awful feeling that hits me out of nowhere sometimes. i cant breathe and everything is just awful and i feel so sure that something happened. but other times i feel so stupid and evil for even thinking that.
+
+PHQ-9 Evidence:
+
+overwhelming sense of doom, feeling of having been fucked up, awful feeling that hits me out of nowhere, cant breathe, everything is just awful, feel so stupid and evil for even thinking that
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'overwhelming sense of doom', '2': 'feeling of having been fucked up', '3': 'awful feeling that hits me out of nowhere', '4': 'cant breathe, everything is just awful', '6': 'feel so stupid and evil for even thinking that'}
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and distress, indicating a moderate level of depressive symptoms. The overwhelming sense of doom and the inability to breathe suggest significant emotional turmoil.
+
+Classification Rationale:
+
+The presence of multiple symptoms related to feeling down, hopeless, and experiencing distress aligns with a moderate classification based on the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage the individual to seek professional support for further evaluation and coping strategies.

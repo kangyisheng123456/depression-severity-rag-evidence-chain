@@ -1,0 +1,27 @@
+====================
+Post ID: 705
+Label: minimum
+====================
+
+
+Original Text:
+
+I made some dumb decisions 1-2 years back. I took out some loans i shouldn't have, and i'm paying for it dearly now. I know it was dumb, but i don't feel like i deserve to starve for it, but thats just my opinion. On the other hand, i also know that i am not owed anything, and i am deeply ashamed of myself almost every day. Honestly, i am on a verge of a mental breakdown.
+
+
+
+PHQ-9 Evidence:
+
+I feel deeply ashamed of myself almost every day.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of shame and self-blame, which are indicative of mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness, significant energy loss, or thoughts of self-harm.

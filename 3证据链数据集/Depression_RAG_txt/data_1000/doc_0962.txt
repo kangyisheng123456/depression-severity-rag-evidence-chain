@@ -1,0 +1,27 @@
+====================
+Post ID: 1382
+Label: moderate
+====================
+
+
+Original Text:
+
+* Trigger warning. The past two weeks I have been recovering from life saving surgery and because of the physical consequences I have had four panic attacks in two weeks. Today I had my fourth one. My original trauma is not related to the hospital, but to rape. But now any time a nurse needs to do something I associate with pain or something else because of the past trauma my brain gets triggered into a panic attack.
+
+
+
+PHQ-9 Evidence:
+
+The individual has experienced four panic attacks in two weeks, which indicates significant distress and difficulty managing emotional responses related to past trauma.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied through distress from panic attacks and trauma).', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy (implied due to recovery from surgery and panic attacks).', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied through trauma and panic).', '7': 'Trouble concentrating on things (implied due to panic attacks).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied through panic attacks).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not explicitly mentioned, but panic attacks can indicate distress).'}
+
+
+
+Severity Reasoning:
+
+The individual is experiencing significant emotional distress and panic attacks, which suggests moderate depressive symptoms. The trauma and recovery from surgery contribute to this emotional state.

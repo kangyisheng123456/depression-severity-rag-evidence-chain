@@ -1,0 +1,27 @@
+====================
+Post ID: 657
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm a 24 yr old female and I've never had a person I could call a friend in my life. There was a 2 and a half year period where I barely left the apartment. My first job was when I was 23. Its a warehouse job and it will have been a year since I started working there in a couple of weeks. Even though I've been there for that long I havent formed any relationship with anyone there because i always avoid getting too familiar with anyone, that's my default way of being and I hate it.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of isolation and avoidance of forming relationships, indicating a lack of interest in social interactions.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of isolation and avoidance but does not indicate significant depressive symptoms or functional impairment.

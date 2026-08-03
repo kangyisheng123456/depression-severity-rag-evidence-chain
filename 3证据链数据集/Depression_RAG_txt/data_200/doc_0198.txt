@@ -1,0 +1,27 @@
+====================
+Post ID: 324
+Label: severe
+====================
+
+
+Original Text:
+
+I can't take much more. I hate being unworthy of the truth and feeling like I'm crazy for thinking this. This feels like my entire life, with everyone I've ever expected to love and care for me. I'm fucking over it. TL;DR I know my boyfriend is probably on drugs, or at least was actively using for some period of time recently, and you will probably agree with me if you read the evidence.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of worthlessness, frustration, and emotional distress related to personal relationships, indicating significant psychological pain.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Feeling unworthy of the truth', '2': "Feeling like I'm crazy for thinking this", '4': 'Feeling overwhelmed and frustrated', '6': 'Feeling unworthy', '9': 'Implied thoughts of hopelessness'}
+
+
+
+Severity Reasoning:
+
+The language used indicates a high level of emotional distress and feelings of worthlessness, which align with severe depressive symptoms.

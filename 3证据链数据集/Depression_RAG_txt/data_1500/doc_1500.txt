@@ -1,0 +1,27 @@
+====================
+Post ID: 2136
+Label: minimum
+====================
+
+
+Original Text:
+
+He didn't remember, and didn't care that they weren't in the file any longer. He said he had 400 cases on his docket and couldn't remember something so trivial. He didn't care to look at my phone or email, because bond didn't matter when the case wasn't going to win. I started to feel like I was detaching and becoming defensive. The Prosecutor was aggressive, dismissive, and belittling.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of detachment and defensiveness in response to an aggressive and dismissive prosecutor, indicating some emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+
+
+Severity Reasoning:
+
+The text suggests some emotional distress but does not provide evidence of significant or persistent depressive symptoms over the past two weeks.

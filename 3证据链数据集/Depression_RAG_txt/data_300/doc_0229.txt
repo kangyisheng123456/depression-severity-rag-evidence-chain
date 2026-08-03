@@ -1,0 +1,27 @@
+====================
+Post ID: 357
+Label: mild
+====================
+
+
+Original Text:
+
+I can't stop feeling miserable. It's not even because my ex is going crazy, because he's once again proven I don't get to control my own life. I can't let go of the prosecutor telling me I only hear what I want. I don't even know what he was referring to, but it has to be true because I honestly don't remember agreeing to dismiss he case. I'm guess I'm not doing as well as I thought, and I must be as crazy as I now feel.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of misery, confusion about control over life, and self-doubt, which may indicate low mood and feelings of worthlessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of misery and self-doubt, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as significant functional impairment or persistent thoughts of self-harm.

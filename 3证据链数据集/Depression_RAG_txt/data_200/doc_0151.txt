@@ -1,0 +1,27 @@
+====================
+Post ID: 252
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello all, I am 23 and I'm studying in the US for getting my PhD. I applied to that country 2 years ago. I found this girl online (she's a student in the same university I got my bachelor). She's studying the same major as I do.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms or feelings of sadness, hopelessness, or other related issues. It primarily discusses the author's academic journey and a connection with another student.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms or feelings suggests that the individual is not experiencing any significant depressive issues.

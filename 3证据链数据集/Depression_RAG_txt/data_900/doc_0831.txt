@@ -1,0 +1,27 @@
+====================
+Post ID: 1210
+Label: moderate
+====================
+
+
+Original Text:
+
+It's not really safe for me to be driving. I can't even function enough to do the grocery shopping. Sometimes it goes into an actual panic attack, but not too often. My husband has recently banned me from going anywhere alone unless absolutely necessary (like to work). Is this something a service dog would be helpful for?
+
+
+
+PHQ-9 Evidence:
+
+Can't function enough to do grocery shopping, sometimes experiences panic attacks, husband has banned going anywhere alone unless absolutely necessary.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by inability to function)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by inability to function)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Trouble concentrating on things (implied by inability to function)', '8': 'Moving or speaking so slowly or being unusually fidgety (implied by panic attacks)', '9': 'Thoughts of self-harm or death (not explicitly mentioned but panic attacks may indicate distress)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant difficulty in functioning, particularly with daily tasks like grocery shopping, and experiences panic attacks, which suggests moderate depressive symptoms.

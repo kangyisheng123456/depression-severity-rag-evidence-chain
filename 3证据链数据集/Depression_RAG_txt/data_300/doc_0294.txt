@@ -1,0 +1,27 @@
+====================
+Post ID: 450
+Label: minimum
+====================
+
+
+Original Text:
+
+She wouldn't bring it - trying to pawn it off on others. She WOULD eventually bring home food - at like 3 A.M. (when bars close, :x) when the food would be cold and soggy from the grease soaking into it. This happened pretty often and I never really paid no mind to it, once again, I was a kid and didn't really think anything of it. I remember her taking me to my grandparents (her side) for the weekend quite a few times - and being horribly saddened by just being dumped off by her so she could go see different men. Once I was fifteen (february of '06) I got into an argument with my father and I wasn't taking his BS anymore.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of being dumped off and sadness related to parental behavior.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of sadness and being let down, but does not provide evidence of more severe symptoms such as persistent low mood, significant energy loss, or self-harm thoughts.

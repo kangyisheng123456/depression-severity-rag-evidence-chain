@@ -1,0 +1,27 @@
+====================
+Post ID: 2084
+Label: severe
+====================
+
+
+Original Text:
+
+It was no longer just about the life and love we were building together. It was no longer about us, it was about me and trying to fill this hole within myself. If she would just want me, make me feel wanted, I could baptize myself in it and finally let go of all this guilt and self-hatred. This male shame. It’s complicated.
+
+
+
+PHQ-9 Evidence:
+
+guilt and self-hatred, feeling unwanted, male shame
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+
+
+Severity Reasoning:
+
+The presence of guilt, self-hatred, and feelings of being unwanted indicates significant emotional distress, aligning with severe depressive symptoms.

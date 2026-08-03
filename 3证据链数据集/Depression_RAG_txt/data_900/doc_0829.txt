@@ -1,0 +1,27 @@
+====================
+Post ID: 1208
+Label: minimum
+====================
+
+
+Original Text:
+
+It’s gotten to the point where I feel like Tom is completely controlling me in the effort to “protect” me. He won’t let me go anywhere without him and when he is forced to leave me he calls me every half hour and panics and comes home if I don’t answer (I don’t purposefully not answer- occasionally I am napping or studying). I understand that the events were traumatic for Tom. I recognize that every time I go to a follow up medical appointment he is frightened. I understand that the fact that I still take medication scares him.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of being controlled and monitored by Tom, indicating a level of distress related to his behavior, but does not explicitly mention depressive symptoms such as sadness, loss of interest, or energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. The feelings described are more related to anxiety and control rather than depression.

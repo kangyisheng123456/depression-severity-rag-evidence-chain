@@ -1,0 +1,27 @@
+====================
+Post ID: 605
+Label: minimum
+====================
+
+
+Original Text:
+
+I don't feel like he's in love with me and I question my feelings for him. I don't know if I'm being clingy or he was being cruel and I'm overreacting. I don't know if my numbness is caused by other stress in my life. What do I do. **
+
+
+
+PHQ-9 Evidence:
+
+I don't feel like he's in love with me and I question my feelings for him. I don't know if I'm being clingy or he was being cruel and I'm overreacting. I don't know if my numbness is caused by other stress in my life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'question my feelings for him', '2': "I don't feel like he's in love with me", '4': 'numbness', '8': 'overreacting'}
+
+
+
+Severity Reasoning:
+
+The text indicates some emotional distress and questioning of feelings, but does not provide evidence of significant depressive symptoms such as persistent sadness, loss of interest, or functional impairment.

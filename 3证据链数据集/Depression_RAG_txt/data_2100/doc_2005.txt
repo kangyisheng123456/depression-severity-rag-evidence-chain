@@ -1,0 +1,27 @@
+====================
+Post ID: 2837
+Label: severe
+====================
+
+
+Original Text:
+
+How do I know if I need help? Please I need help understanding. I can't even explain my problem in this state. I don't know how to do anything in this state. I need to make sure I won't die.
+
+
+
+PHQ-9 Evidence:
+
+I need to make sure I won't die.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The expression of needing to ensure safety from self-harm indicates a significant level of distress and a potential risk to self, which aligns with severe depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 954
+Label: mild
+====================
+
+
+Original Text:
+
+Disability allowance doesn't seem like it would be enough to cover even just my rent, never mind food (for me and my pets) and lighting and heating. I can't take my cat and my dog into a shelter. I don't know what to do. I feel like I just have to come to terms with how he is and learn to live with it but I'm miserable all the time. I don't have any friends anymore.
+
+
+
+PHQ-9 Evidence:
+
+I feel miserable all the time. I don't have any friends anymore.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of misery and a lack of social support, which aligns with mild depressive symptoms. The absence of more severe indicators suggests a lower severity classification.

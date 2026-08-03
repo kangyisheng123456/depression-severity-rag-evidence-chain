@@ -1,0 +1,27 @@
+====================
+Post ID: 495
+Label: minimum
+====================
+
+
+Original Text:
+
+Hey, So I come from a middle class family and study far away from my parents for university (already scary for me as you can imagine). After going home this winter my parents dropped the bombshell on me that they are struggling to pay my tuition. The thing is, although we are not super rich or anything, my fathers work covers 80% of my tuition and housing, the reason that my parents are unable to pay is that my dad is fairly disorganized and let his expenses build up. My tuition is due this friday and I just called my parents and woke them up to inform them that its getting really serious now (my dad promised to make an arrangement with his friend to pay my tuition).
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of anxiety and stress related to financial issues and academic pressure, but does not indicate persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied anxiety about financial situation', '3': 'Not mentioned', '4': 'Implied feeling overwhelmed', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses concern and stress about their financial situation and academic responsibilities, but there are no indications of persistent depressive symptoms such as low mood, loss of interest, or self-harm thoughts.

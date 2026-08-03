@@ -1,0 +1,27 @@
+====================
+Post ID: 1709
+Label: minimum
+====================
+
+
+Original Text:
+
+Snot. Slobber. Just uncontrollable sadness. I was about to explain to her that we would be back later that night and if she was good, we'd bring her a treat. But Mom just scooped her up and coddled her like you would a 9 month old who was crying because they were a bit cranky.
+
+
+
+PHQ-9 Evidence:
+
+uncontrollable sadness
+
+
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The text indicates a feeling of uncontrollable sadness, which aligns with the symptom of feeling down or depressed. However, there is no indication of the frequency or duration of this symptom, and no other symptoms are mentioned.

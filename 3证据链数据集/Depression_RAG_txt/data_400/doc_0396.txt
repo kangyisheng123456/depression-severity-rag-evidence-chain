@@ -1,0 +1,27 @@
+====================
+Post ID: 622
+Label: mild
+====================
+
+
+Original Text:
+
+Once I committed mentally to therapy and knew I could pay for it, and that if me and the therapist didn't click that I would keep trying until someone did, the anxiety just got better, in the weeks leading up to therapy. Once I started and she was so unusually good, I have mentioned it on here before but she really is unusually good, it cemented it. The depression has only been more or less gone six weeks or two months. And I am four days sober. But I am pretty confident the depression is really going, I am working hard and making real practical progress.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions that the depression has only been more or less gone for six weeks or two months, indicating a previous presence of depressive symptoms. They also reference anxiety improving, which may suggest a connection to mood symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual acknowledges a past experience of depression that has improved significantly, suggesting mild depressive symptoms rather than severe or moderate.

@@ -1,0 +1,27 @@
+====================
+Post ID: 31
+Label: moderate
+====================
+
+
+Original Text:
+
+The online therapist who was helping me through by depressive anxiety disorder ghosted on me without furnishing a reason. What's worse is I spent a majority of my waking time in the office and I feel so alone and out of place there. I would love to have somebody I can trust but theres always something. Ugh can't keep doing this. I've not been getting sleep over this feeling.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of loneliness and being out of place, indicating low interest in social interactions. They mention not getting sleep, which aligns with sleep disturbances. The overall tone suggests feelings of distress and anxiety related to their situation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of loneliness and distress, along with sleep difficulties, which are indicative of moderate depressive symptoms. The combination of these factors suggests a significant impact on their daily functioning.

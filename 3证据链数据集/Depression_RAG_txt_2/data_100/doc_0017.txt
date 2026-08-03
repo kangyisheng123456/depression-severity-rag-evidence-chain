@@ -1,0 +1,27 @@
+Post ID: 2779
+
+Label: severe
+
+Original Text:
+
+Hi everyone, This is my first post in this thread, so bear with me. My mother (54F) has always been controlling and anxious, and now that I (19F) have gone to college, it feels like things have gotten worse. I am home right now for winter break and things have been so tense and awful and I don't know what to do. She is really judgmental and anxious about my sex life.
+
+PHQ-9 Evidence:
+
+The user describes their mother as controlling and anxious, leading to a tense and awful atmosphere during their winter break. The mention of judgmental behavior regarding the user's sex life suggests feelings of being judged and possibly feeling bad about oneself.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+Severity Reasoning:
+
+The description of a tense and awful home environment, combined with feelings of being judged and anxious, indicates significant emotional distress. The controlling nature of the mother may contribute to feelings of hopelessness and self-doubt.
+
+Classification Rationale:
+
+The combination of anxiety, judgmental behavior, and the resulting emotional distress suggests a high level of severity, aligning with the severe label.
+
+Intervention Strategy:
+
+Encourage the user to seek support from a mental health professional to address the emotional distress and explore coping strategies for managing the relationship with their mother.

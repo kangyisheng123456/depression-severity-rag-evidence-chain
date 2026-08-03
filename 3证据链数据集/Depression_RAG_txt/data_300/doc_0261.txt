@@ -1,0 +1,27 @@
+====================
+Post ID: 403
+Label: minimum
+====================
+
+
+Original Text:
+
+Lately I've just been having that terrible feeling in the pit of my stomach and also a feeling of nausea \- like I constantly need to throw up. I'm sleeping normal but still feeling so tired and drained and can't really focus at work \- and because of that I feel like my work performance is slipping up. I am constantly afraid that I'm going to lose my job and that my manager hates me. This has been happening so much more frequently. About a week ago my doc gave me prozac (once a day) and xanax (only as needed) prescriptions and I feel like it's helped with the bigger attacks and some dark thoughts but now its almost like just a little constant anxiety all the time and it sucks.
+
+
+
+PHQ-9 Evidence:
+
+Feeling tired and drained, trouble concentrating at work, constant anxiety, dark thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Dark thoughts.', '3': 'Sleeping normal but feeling tired.', '4': 'Feeling tired or having little energy.', '5': 'Not explicitly mentioned.', '6': 'Feeling like work performance is slipping.', '7': "Can't really focus at work.", '8': 'Constant anxiety.', '9': 'Dark thoughts.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feeling tired and drained, trouble concentrating, and experiencing dark thoughts, but does not indicate the frequency of these symptoms as being severe or pervasive enough to classify as moderate or severe depression.

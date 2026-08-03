@@ -1,0 +1,27 @@
+====================
+Post ID: 2835
+Label: minimum
+====================
+
+
+Original Text:
+
+I don't know how to maintain my relationship with my brother while he still lives under my parents' control \(which covers everything from finances, to communication with other people, to leaving their house \-\- or rather not being outside the house without them other than for school and work\). I'm lucky enough to have a few wonderful friends who supported me in various ways while I've been getting situated, but I don't know how to grow my friendships with them now that I have the freedom to. I got so used to not talking much to them as their other friends would, and I guess they're used to that from me. With new people that I meet, I find it very difficult to relate to their lives. I feel uncomfortable answering questions about myself, my past, and my background.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses difficulty in maintaining relationships and feels uncomfortable answering questions about themselves, indicating some level of social discomfort and potential low self-esteem.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Difficulty relating to others and maintaining relationships.', '6': 'Feeling uncomfortable about their past and background.'}
+
+
+
+Severity Reasoning:
+
+The individual does not report significant depressive symptoms or a pervasive sense of hopelessness, and the discomfort seems to stem more from situational factors rather than a clinical level of depression.

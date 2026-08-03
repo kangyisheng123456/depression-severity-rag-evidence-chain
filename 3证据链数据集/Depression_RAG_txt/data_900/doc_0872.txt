@@ -1,0 +1,27 @@
+====================
+Post ID: 1275
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm 20 years old and suffer with PTSD, Depression, Anxiety, and Insomnia. But my biggest struggle is my PTSD. When I was 17 i was stabbed in my neck, while i was asleep, by my brother. I remember everything so vividly. But i don't really want to get into all that right now.
+
+
+
+PHQ-9 Evidence:
+
+suffer with PTSD, Depression, Anxiety, and Insomnia
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Depression indicated', '3': 'Insomnia mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'PTSD and trauma mentioned, but no explicit self-harm thoughts'}
+
+
+
+Severity Reasoning:
+
+The individual reports suffering from depression, which suggests the presence of depressive symptoms. The mention of PTSD and insomnia indicates additional mental health challenges that can contribute to overall symptom severity.

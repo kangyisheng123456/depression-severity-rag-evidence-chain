@@ -1,0 +1,27 @@
+====================
+Post ID: 2526
+Label: 
+====================
+
+
+Original Text:
+
+But if I want to be successful at networking and forming close friendships/relationships, I need to get rid of this phobia somehow. In some ways, my fear is interfering with not just my social life, but my academics as well. I earn high grades but if I want to snatch opportunities outside of the classroom, I need to suck it up and try to tolerate group work with my classmates more. I opened up to a therapist about this, but before we could actually discuss ways on how to combat the problem, she ended up leaving. How does one go about becoming more comfortable around men?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses a fear that is interfering with their social life and academics, indicating some level of distress, but does not report specific depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. The individual discusses a fear related to social interactions but does not indicate feelings of sadness, hopelessness, or other symptoms that would suggest depression.

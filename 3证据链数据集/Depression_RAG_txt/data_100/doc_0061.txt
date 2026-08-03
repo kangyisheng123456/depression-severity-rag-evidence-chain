@@ -1,0 +1,27 @@
+====================
+Post ID: 100
+Label: minimum
+====================
+
+
+Original Text:
+
+She has had wounds on her face once, one doctor saw them, wrote them down, and offered to call the police. They replied that she'd have to come there by herself and sue her husband. Which of course did not happen. Turns out I get really numb as the only way to not get dragged into this emotional swamp, but is a hell for its own. Hating every single contact here.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of numbness and emotional detachment, which may relate to feeling down or hopeless, but does not provide evidence of significant depressive symptoms as per the PHQ-9 criteria.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Numbness may relate to feeling down or hopeless', '3': 'Not explicitly mentioned', '4': 'Numbness could imply low energy', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of frequent depressive symptoms as defined by the PHQ-9. The mention of numbness does not equate to a diagnosis of depression.

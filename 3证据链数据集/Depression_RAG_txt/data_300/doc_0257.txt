@@ -1,0 +1,27 @@
+====================
+Post ID: 395
+Label: minimum
+====================
+
+
+Original Text:
+
+She works 6 days a week and usually ends her work day around 9-10pm. I work from 9-5pm. She lives across the city, 45 minutes away from me. When she works, we can hardly meet. So when we do make plans to meet, I extremely value those time.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms such as lack of interest, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

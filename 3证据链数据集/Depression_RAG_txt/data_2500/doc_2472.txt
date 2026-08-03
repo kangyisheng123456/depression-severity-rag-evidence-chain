@@ -1,0 +1,27 @@
+====================
+Post ID: 2467
+Label: 
+====================
+
+
+Original Text:
+
+I feel like I'm at the end of my rope here. I bawl every night because I don't want to feel this never ending pain anymore. I can't live with what happen to me. I can't live with the fact that since I didn't go to police that he is preying on another girl like me. I have so many social problems I dont have friends anymore.
+
+
+
+PHQ-9 Evidence:
+
+I bawl every night because I don't want to feel this never ending pain anymore. I have so many social problems I dont have friends anymore.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and emotional pain, which aligns with symptoms of depression. However, the evidence does not provide a clear frequency for all nine items, and the overall tone suggests distress without meeting the criteria for mild severity.

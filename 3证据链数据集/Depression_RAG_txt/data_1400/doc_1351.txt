@@ -1,0 +1,27 @@
+====================
+Post ID: 1914
+Label: mild
+====================
+
+
+Original Text:
+
+I’m currently doing EMDR for my severe anxiety issues and depression. We’re going through past instances that have plagued me and are why my mindset is a negative shithole. I had my anxiety in a certain place, where I felt comfortable. The anxiety was there but I managed it well enough. Things were not perfect and there was still a lot of things that needed to change in order for me to progress.
+
+
+
+PHQ-9 Evidence:
+
+severe anxiety issues and depression, negative mindset
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Negative mindset indicates feeling down, depressed, or hopeless.', '3': 'Not explicitly mentioned', '4': 'Implied by the mention of severe anxiety and depression.', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports severe anxiety and a negative mindset, which suggests the presence of depressive symptoms, aligning with the mild classification.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1771
+Label: minimum
+====================
+
+
+Original Text:
+
+My boyfriend M(26) and I have been dating for a year and a half. We live together. We definitely have issues were working through right now but our relationship has been pretty good. Up until a month or so ago I was making all these future plans with him and so on. I’ve been on and off taking antidepressants for the past 8 months.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions being on and off taking antidepressants for the past 8 months, indicating a history of depressive symptoms, but does not report current symptoms of depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of current depressive symptoms, and the individual describes their relationship as 'pretty good' despite some issues, suggesting a lack of significant depressive impact at this time.

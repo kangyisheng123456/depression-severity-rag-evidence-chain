@@ -1,0 +1,27 @@
+Post ID: 121
+
+Label: severe
+
+Original Text:
+
+I grew up believing that everything bad that happened was my fault. I have tried so hard to make something of my life after that hell, but now that everything feels like falling apart again I feel like I am breaking. This must mean that I am truly worthless and a waste of life. I feel like I'm not even allowed to feel like this, because I deserve this hard life. Has anyone experienced horrible burn out because of PTSD/OCD?
+
+PHQ-9 Evidence:
+
+Feelings of worthlessness, breaking down under pressure, and experiencing burnout related to PTSD/OCD.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned, but implied through feelings of worthlessness.', '2': 'Feeling worthless and like a waste of life.', '3': 'Implied through feelings of burnout and breaking down.', '4': 'Implied through feelings of being overwhelmed.', '5': 'Not explicitly mentioned.', '6': 'Feeling like a failure and worthless.', '7': 'Implied through the struggle to make something of life.', '8': 'Implied through feelings of burnout and breaking down.', '9': 'Implied through feelings of worthlessness and self-blame.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness, self-blame, and emotional distress, which are indicative of severe depressive symptoms. The mention of feeling like they are breaking down and experiencing burnout suggests a significant level of distress.
+
+Classification Rationale:
+
+The text reflects multiple symptoms associated with severe depression, including feelings of worthlessness and emotional breakdown, aligning with the criteria for a severe classification based on the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or counseling, to address underlying issues related to PTSD/OCD and to develop coping strategies. Support groups may also be beneficial.

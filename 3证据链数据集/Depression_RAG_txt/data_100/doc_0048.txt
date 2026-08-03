@@ -1,0 +1,27 @@
+====================
+Post ID: 86
+Label: moderate
+====================
+
+
+Original Text:
+
+(NOTE: my grandma was kind to me, but she doesn’t speak a word of English and had no idea about how to get me help) July 30 2011: I think it’s the 30th I’m not sure anymore. I’ve been sleeping so much I can’t tell how long I’ve been asleep. Mom is having a family party today at our house.
+
+
+
+PHQ-9 Evidence:
+
+Sleeping so much I can't tell how long I've been asleep.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.'}
+
+
+
+Severity Reasoning:
+
+The individual reports excessive sleeping, which indicates a significant disruption in sleep patterns, a common symptom of moderate depression.

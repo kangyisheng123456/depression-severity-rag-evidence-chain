@@ -1,0 +1,27 @@
+====================
+Post ID: 2197
+Label: 
+====================
+
+
+Original Text:
+
+I then confronted my parents and finally the walls came tumbling down. It wasn't the first time I asked them about it, I did so on at least 3 different occasions throughout my twenties. Well after 2 weeks I got written confirmation, when my parents handed me a note from 1986, where they wrote down, what I told them, when I talked about it afterwards again and again. I addition to this, the memories came back from when I was about 12-15, when my parents used to lock me up in my room and bathroom and made me learn my latin vocabularies on my knees, only being allowed to eat, when I was finnished. That was something I kinda always knew happened, but I thought it was just on a few occasions and well - I was such a rascal, how else could they have handled me?
+
+
+
+PHQ-9 Evidence:
+
+The individual reflects on past experiences of being locked in a room and bathroom, which may indicate feelings of distress or negative self-perception, but does not explicitly mention current depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text suggests some feelings of distress and negative self-perception related to past experiences, but there is no indication of current depressive symptoms or frequency of these feelings over the past two weeks.

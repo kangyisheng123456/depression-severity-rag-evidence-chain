@@ -1,0 +1,27 @@
+====================
+Post ID: 272
+Label: moderate
+====================
+
+
+Original Text:
+
+I’m really tired. It seems like the moment that I’m starting to recover or I’m starting to get some sort of progress. I get triggered and I have to start all over again. It’s so hard to see the point in fighting all of this all the time. I still live with my abuser and sometimes I can make it.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feeling tired and mentions the difficulty in seeing the point in fighting their situation, which suggests feelings of hopelessness and low energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied)', '3': 'Feeling tired or having little energy (mentioned)', '4': 'Feeling tired or having little energy (mentioned)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied)', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant fatigue and a sense of hopelessness about their situation, which aligns with moderate depressive symptoms. The mention of being triggered and having to start over suggests ongoing struggles with depressive feelings.

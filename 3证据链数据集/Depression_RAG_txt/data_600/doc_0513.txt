@@ -1,0 +1,27 @@
+====================
+Post ID: 772
+Label: minimum
+====================
+
+
+Original Text:
+
+It seems that as of now our best option is just to babysit her for the weekend until she can see a doctor on Monday. Which really, really fucks my weekend, but so be it. FINAL UPDATE: Thanks for all the support, friends. We did end up calling emergency responders for her about twelve hours after my last edit. She was going full-bore psychotic, and it was getting to the point where I was no longer sure she wouldn't attempt to harm herself.
+
+
+
+PHQ-9 Evidence:
+
+The individual was experiencing psychotic symptoms and there was concern about potential self-harm, indicating a significant level of distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of psychotic symptoms and the concern for self-harm suggest a serious level of distress, which aligns with a higher severity classification.

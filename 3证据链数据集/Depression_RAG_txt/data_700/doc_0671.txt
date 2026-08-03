@@ -1,0 +1,27 @@
+====================
+Post ID: 993
+Label: minimum
+====================
+
+
+Original Text:
+
+Still had moments of anxiety but I got through them. We can do it guys! It's so tough and I know I'll have bad days but hoping that the good days outweigh them. Completely shattered now though. Could sleep a million years.
+
+
+
+PHQ-9 Evidence:
+
+moments of anxiety, tough days, completely shattered, could sleep a million years
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being completely shattered and a desire to sleep excessively, which aligns with symptoms of feeling tired and trouble with sleep. However, there are no indications of persistent depressive symptoms or significant impairment.

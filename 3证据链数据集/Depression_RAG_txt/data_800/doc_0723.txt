@@ -1,0 +1,27 @@
+====================
+Post ID: 1077
+Label: minimum
+====================
+
+
+Original Text:
+
+Unfortunately, money is what me and her don't have now. My friends' help has dried up, and I don't blame them one bit for that. After five months, I've exhausted pretty much all the friends I can. Going into every little thing that has happened could fill a book. Maybe I \*WILL\* write a book about it someday, I don't know.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of financial stress and exhaustion of social support, but does not indicate any specific depressive symptoms such as sadness, loss of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of specific depressive symptoms in the text supports a classification of minimum severity.

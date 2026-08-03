@@ -1,0 +1,27 @@
+====================
+Post ID: 749
+Label: moderate
+====================
+
+
+Original Text:
+
+I have anxiety ptsd depression and a severe eating disorder, she has severely crippling anxiety she needs meds for that we have to pay out of pocket for. We have until Feb on this lease and then we are done with this hell >We dont buy anything other tthan necessities but the rents so fucking high >We dont even have car insurance anymore bc we cant afford it >Often I have to work on an empty stomach, days at a time
+
+
+
+PHQ-9 Evidence:
+
+severe eating disorder, crippling anxiety, work on an empty stomach, high rent, no car insurance
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things: Not explicitly mentioned. 2. Feeling down, depressed, or hopeless: Implied through mention of depression. 3. Trouble falling or staying asleep, sleeping too much, or waking too early: Not explicitly mentioned. 4. Feeling tired or having little energy: Implied by working on an empty stomach. 5. Poor appetite or overeating: Implied by severe eating disorder. 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down: Implied by financial stress and inability to afford necessities. 7. Trouble concentrating on things, such as reading or watching television: Not explicitly mentioned. 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless: Not explicitly mentioned. 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way: Not explicitly mentioned.
+
+
+
+Severity Reasoning:
+
+The text indicates significant distress related to anxiety, depression, and a severe eating disorder, which suggests moderate depressive symptoms. The mention of working on an empty stomach and financial stress further supports this classification.

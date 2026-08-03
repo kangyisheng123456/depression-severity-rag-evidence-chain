@@ -1,0 +1,27 @@
+Post ID: 1456
+
+Label: minimum
+
+Original Text:
+
+The backpack had my social security card, passport, birth certificate, laptop, notebooks, and other important legal documents like my last lease agreement. I am on the street because my landlord in San Diego was making violent threats towards me and I had to flee. Police were called, and nothing was done. I moved to California a few years ago. I left my things with some people I trusted and they all stole them and sold them for money.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being on the street due to violent threats from a landlord and the betrayal of trust by people they relied on, which may indicate emotional distress.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+Severity Reasoning:
+
+The text indicates distressing life circumstances but does not provide specific frequency or duration of depressive symptoms. The mention of feeling bad about oneself suggests some level of emotional struggle, but it does not meet the criteria for mild severity.
+
+Classification Rationale:
+
+Given the lack of specific frequency information and the overall context, the symptoms do not indicate more than minimal depressive symptoms.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from mental health professionals or community resources to address their emotional distress and current living situation.

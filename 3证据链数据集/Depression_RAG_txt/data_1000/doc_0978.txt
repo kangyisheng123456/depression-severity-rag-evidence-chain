@@ -1,0 +1,27 @@
+====================
+Post ID: 1418
+Label: severe
+====================
+
+
+Original Text:
+
+two months off of work in my favorite city with limitless money and i am more infuriated than ever. all its done is remove my dissociation and now i have inexplicable rage. i just fucking hate everything. i hate this site, even, and made an ultimatum never to come back. but i have no fucking idea what even to do.
+
+
+
+PHQ-9 Evidence:
+
+inexplicable rage, hate everything, made an ultimatum never to come back
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The expression of intense rage and hatred towards everything, along with the mention of an ultimatum to not return to the site, indicates significant emotional distress and potential self-harm thoughts.

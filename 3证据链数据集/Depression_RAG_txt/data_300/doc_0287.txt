@@ -1,0 +1,27 @@
+====================
+Post ID: 439
+Label: severe
+====================
+
+
+Original Text:
+
+I generally like to finish the stuff I do that I consider to be work related but some things like video games, series or anything like that I don’t want to end. I am scared of finishing them since I know going back to it won’t be the same. After I finish them everything about it just feels so empty, like it has no value anymore. Knowing I can never experience it the same way again makes me not want it to end. I go from loving it and then afterwards never wanting anything to do with it anymore.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of emptiness and a lack of value in activities that were once enjoyable, indicating a significant emotional response to the end of pleasurable experiences.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual describes a profound sense of emptiness and a fear of finishing enjoyable activities, which suggests a deep emotional struggle and a significant impact on their ability to find joy in life.

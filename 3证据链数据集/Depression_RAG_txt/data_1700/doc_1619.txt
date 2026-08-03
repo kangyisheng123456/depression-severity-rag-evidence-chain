@@ -1,0 +1,27 @@
+====================
+Post ID: 2290
+Label: mild
+====================
+
+
+Original Text:
+
+Who do I talk to at this point, the Command Equal Opportunity Officer (e-7) who basically says she will look into it but doesn't seem concerned. There is a stigma about asking for help in the Navy and it needs to change. Basically, if you take any meds you get treated like a black sheep. If you go to medical and they give you meds, you get removed from your duties and everyone else carries your load while you are forced to stand around them not allowed to do anything. If you do get out of the navy because you spoke out about being depressed, anxious, or having symptoms of PTSD then you would be seperated from the Navy and sent home.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of depression and anxiety, as well as symptoms related to PTSD, which suggest emotional distress and concern about stigma associated with seeking help.
+
+
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless. 4. Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The presence of feelings of depression and anxiety, along with the concern about stigma, aligns with mild depressive symptoms as it suggests some emotional distress but does not indicate more severe symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2096
+Label: 
+====================
+
+
+Original Text:
+
+Hey there, I'm currently an 18 year old (nearly 19) finishing up freshman year (a course in general sciences with modules in Physics, biology, math, geology) with my first university finals in about 8 days. 6 separate exams, from the 2nd of May until the 11th. Since about April 10th, I've uninstalled my Discord and logged off social media and can not express truly how happier I've felt in a while, I've been able to talk to my family more and control the amount of energy I have. (and also bring the life in the room when I'm in group study with one of my friends that we booked together studying for finals)
+
+
+
+PHQ-9 Evidence:
+
+The individual has expressed feeling happier since uninstalling Discord and logging off social media, has been able to talk to family more, and feels in control of their energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Feeling happier', '3': 'Not mentioned', '4': 'Control of energy levels', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports feeling happier and has improved social interactions, indicating minimal depressive symptoms.

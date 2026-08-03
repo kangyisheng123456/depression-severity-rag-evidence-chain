@@ -1,0 +1,27 @@
+====================
+Post ID: 1434
+Label: minimum
+====================
+
+
+Original Text:
+
+My own sleep issues were that of a cat: I could sleep anywhere, anytime for brief at most 40 minute slots of time. I was known to lean against a wall and be fast asleep. On a 20 minute taxi ride. Boom. Out.
+
+
+
+PHQ-9 Evidence:
+
+Sleep issues described as being able to sleep anywhere for brief periods, such as 40 minutes or during a taxi ride.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 3: Trouble falling or staying asleep, sleeping too much, or waking too early.
+
+
+
+Severity Reasoning:
+
+The evidence indicates a sleep issue but does not suggest significant impairment or distress typically associated with higher severity levels of depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 724
+Label: severe
+====================
+
+
+Original Text:
+
+I feel like a become a mean monster. :( and I can’t stop or control myself and I feel this immense anxiety throughout my body as if I’m being pushed down by negativity and anyone will tell me anything even if it’s not even remotely threatening or meaning harm and I completely lash out and respond with mean things :/ and I feel soooo guilty afterwards and I don’t want to justify but it’s as if the worry/anxiety I feel in my head overtakes me and apperantly the only way to express it is through meanness :/ I’m seeking therapy guys very soon :/ because I’m hurting the ppl around me that I love and it’s not fair for them and I feel like a monster for it
+
+
+
+PHQ-9 Evidence:
+
+I feel this immense anxiety throughout my body as if I’m being pushed down by negativity... I completely lash out and respond with mean things... I feel soooo guilty afterwards... I’m hurting the ppl around me that I love and I feel like a monster for it.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of guilt, anxiety, and self-criticism, indicating significant emotional distress. The mention of lashing out and feeling like a monster suggests a loss of control over emotions, which aligns with severe depressive symptoms.

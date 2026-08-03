@@ -1,0 +1,27 @@
+====================
+Post ID: 1676
+Label: minimum
+====================
+
+
+Original Text:
+
+Not actually losing my home at the moment, so so far not in danger of homelessness, but I figured this was the next closest place to "Tips for Poor as Fuck People". We're losing cable tomorrow or the next day unless we come up with money we don't have. Losing the internet is brutal, but losing phone service is going to be the real problem. I'm in the middle of a series of surgeries over the course of a year with the final one being a month out. In really shitty medical condition...and now I am going to be cut off from getting messages from any of my doctors, surgeon, or infusion clinic.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses concern about losing phone service and being cut off from communication with doctors, indicating stress related to their medical condition and financial situation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual is experiencing stress and concern about their financial situation and medical condition, but there is no explicit mention of persistent depressive symptoms or significant impairment in daily functioning.

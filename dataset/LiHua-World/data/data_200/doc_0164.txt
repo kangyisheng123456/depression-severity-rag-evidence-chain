@@ -1,0 +1,27 @@
+Post ID: 299
+
+Label: mild
+
+Original Text:
+
+I don't know what to do. The police are no help as I'm usually tossed in the squad car and questioned like a fucking criminal because "why would she lie?". I can't keep the 2400 a month in child support up because I can't get a job (I usually make 3000 a month net) and I'm pretty sure I'm going to be homeless in a few days. All I want is to help my daughter and make sure she's safe and I've run out of ideas. Anything you kind folks could think of would be greatly appreciated.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of helplessness and frustration regarding their situation, indicating potential depressive symptoms such as feeling overwhelmed and hopeless about their ability to provide for their child and avoid homelessness.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The individual demonstrates feelings of hopelessness and frustration, which align with mild depressive symptoms. They express a lack of control over their situation and concern for their child's safety, indicating emotional distress but not severe impairment.
+
+Classification Rationale:
+
+The text reflects mild depressive symptoms as the individual is struggling with their circumstances but does not indicate severe symptoms such as persistent thoughts of self-harm or extreme hopelessness.
+
+Intervention Strategy:
+
+Encourage seeking support from mental health professionals, exploring community resources for financial assistance, and connecting with support groups for parents in similar situations.

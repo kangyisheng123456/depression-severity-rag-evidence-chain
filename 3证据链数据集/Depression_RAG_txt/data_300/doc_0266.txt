@@ -1,0 +1,27 @@
+====================
+Post ID: 415
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi guys, I have PTSD that came from a suicide related incident. I'm not ready to talk about what happened, but it was pretty recent so even the small things are triggering. This timing couldn't possibly be worse, 13 reasons why is gaining popularity incredibly quickly and the ads are popping up everywhere. I'm getting help, but these things take time and I can't just quit the internet. Is there any way I block that specific type of ad?
+
+
+
+PHQ-9 Evidence:
+
+The text mentions PTSD and triggers from a recent suicide-related incident, but does not provide specific symptoms or frequency of depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items can be directly mapped due to lack of frequency information.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating none or minimal depressive symptoms, as the text does not explicitly describe depressive symptoms or their frequency.

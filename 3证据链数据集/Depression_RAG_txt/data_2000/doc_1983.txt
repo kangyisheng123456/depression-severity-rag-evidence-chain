@@ -1,0 +1,27 @@
+====================
+Post ID: 2800
+Label: mild
+====================
+
+
+Original Text:
+
+He knew about this. He asks me if I want to stop. I'm violently sobbing, so yes, of course I want to stop. He holds me for a couple of minutes. And then he starts talking about T again, even though we'd broken up the sexual arrangement months ago.
+
+
+
+PHQ-9 Evidence:
+
+violently sobbing
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The evidence of violently sobbing indicates a significant emotional response, suggesting the presence of depressive symptoms.

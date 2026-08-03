@@ -1,0 +1,27 @@
+====================
+Post ID: 2658
+Label: mild
+====================
+
+
+Original Text:
+
+She desperately needs to see an oncologist or something about these tumors she's developed. It's breaking my heart seeing her like this. Other family members, all of whom are in Canada agree that going back to Canada (we moved to Texas in 95) would be good but her excuse is that there's no jobs. Also her not having a passport (it use to only be a green card required to travel across the border to Canada) is probably deterring that option. Thank you Reddit.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses emotional distress and concern for a loved one, indicating feelings of sadness and helplessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The expression of emotional distress suggests mild depressive symptoms, but there is no indication of more severe symptoms such as significant functional impairment or self-harm.

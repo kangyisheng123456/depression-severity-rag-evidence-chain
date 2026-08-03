@@ -1,0 +1,27 @@
+====================
+Post ID: 663
+Label: minimum
+====================
+
+
+Original Text:
+
+I had a pretty creepy experience almost a week ago. I've never had a hallucination like that. So disconnected and vivid and super weird. I was anxious because I was in a building filled with people. Then all of a sudden I hallucinated where I was in a dark room all by myself.
+
+
+
+PHQ-9 Evidence:
+
+anxious, disconnected, vivid hallucination
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': '0', '2': '0', '3': '0', '4': '0', '5': '0', '6': '0', '7': '0', '8': '0', '9': '1'}
+
+
+
+Severity Reasoning:
+
+The individual reported experiencing anxiety and a hallucination, but there is no indication of persistent depressive symptoms or significant impairment in functioning.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1111
+Label: severe
+====================
+
+
+Original Text:
+
+*Road to homelessness. * I develop the idea that I was going to die young, at around 21 yrs old. I dont remember how I came to this idea but this was it. I was obsessed by this idea.
+
+
+
+PHQ-9 Evidence:
+
+I develop the idea that I was going to die young, at around 21 yrs old. I dont remember how I came to this idea but this was it. I was obsessed by this idea.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of obsessive thoughts about dying young indicates a significant level of distress and a potential risk for self-harm, which aligns with severe depressive symptoms.

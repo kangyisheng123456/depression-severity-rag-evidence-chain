@@ -1,0 +1,27 @@
+====================
+Post ID: 314
+Label: minimum
+====================
+
+
+Original Text:
+
+I was completely on my own by 14. When she felt the cuts on my wrists in the dark on night she asked if I was cutting ? I said no and she never said anything again. I could go on and on. I think she truly believes that because I am an adult now that all the screw ups all the pain I have been through is my own fault.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of being alone and past experiences of pain, but does not provide specific symptoms or frequency of depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down or hopeless is implied but not explicitly stated', '3': 'Not mentioned', '4': 'Feeling tired or having little energy is not explicitly mentioned', '5': 'Not mentioned', '6': 'Feeling bad about oneself is implied but not explicitly stated', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Self-harm is mentioned but not in a way that indicates ongoing thoughts of self-harm'}
+
+
+
+Severity Reasoning:
+
+The text does not provide enough evidence of frequent depressive symptoms as per the PHQ-9 criteria. While there are indications of past pain and feelings of isolation, there is no clear frequency or severity of symptoms.

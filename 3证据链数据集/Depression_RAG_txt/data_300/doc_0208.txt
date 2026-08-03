@@ -1,0 +1,27 @@
+====================
+Post ID: 332
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm just so angry that I'm still dealing with this. The abuse happened 10 years ago. My abuser lives a normal life and doesn't have to deal with the shit I go through every day. I'm just so angry. Thanks for reading.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of anger and frustration related to past abuse, but does not indicate symptoms such as low interest, depressed mood, sleep issues, fatigue, appetite changes, feelings of worthlessness, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. The expression of anger does not equate to depressive symptoms, and there are no indications of low mood or other relevant symptoms.

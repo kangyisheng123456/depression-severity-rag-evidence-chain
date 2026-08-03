@@ -1,0 +1,27 @@
+====================
+Post ID: 1030
+Label: mild
+====================
+
+
+Original Text:
+
+My mom is living on borrowed time and she needs cardiac surgery. The whole thing costs around €8000 ($11800) and needless to say, we can't afford it. I'm on my way to becoming a doctor myself (in my final year of med school) and seeing her like this without being able to do anything to help her is breaking me. I love her so much. We have no one else and the constant pressure is killing me.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being overwhelmed by the pressure of their mother's health situation and the financial burden associated with it.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual describes emotional distress related to their mother's health and the inability to help, indicating feelings of hopelessness and fatigue.

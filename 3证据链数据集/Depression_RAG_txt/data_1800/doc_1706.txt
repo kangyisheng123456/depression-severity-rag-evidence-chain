@@ -1,0 +1,27 @@
+====================
+Post ID: 2421
+Label: minimum
+====================
+
+
+Original Text:
+
+He did not say much about it. I have Morgie's cell phone number. We aren't very close because I don't see her around much. I've only met her a couple of times before. Should I text her or call her and ask what happened that night?
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It discusses a social situation involving communication with a person named Morgie, without any mention of feelings or behaviors related to depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression in the text supports a classification of 'minimum' severity.

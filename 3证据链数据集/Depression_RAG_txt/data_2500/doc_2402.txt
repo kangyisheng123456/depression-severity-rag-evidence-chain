@@ -1,0 +1,27 @@
+====================
+Post ID: 2402
+Label: 
+====================
+
+
+Original Text:
+
+For a while now, I have been getting very little sleep. Maybe an hour or two at the most every night. I’m exhausted throughout the day despite being at work surrounded by very enthusiastic people 6 days a week. Yet when i get home and I’m alone, I can’t sleep even though i am so tired. My worries and my stress is constantly nagging me.
+
+
+
+PHQ-9 Evidence:
+
+Getting very little sleep, feeling exhausted throughout the day, worries and stress constantly nagging.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant sleep disturbances and persistent exhaustion, which are indicative of moderate depressive symptoms. The ongoing worries and stress further contribute to the severity of the situation.

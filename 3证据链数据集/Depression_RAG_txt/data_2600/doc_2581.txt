@@ -1,0 +1,27 @@
+====================
+Post ID: 2583
+Label: 
+====================
+
+
+Original Text:
+
+Those are all the ones I can coherently explain. I've also felt extremely lonely and I've been craving touch more than I did before I was with him. Watching movies, playing games, hanging out with friends etc all distract me for a while but when I stop all the bad feelings just come at once. Not only sadness/loneliness, but I also feel hate and rage. Does anyone have any way to help me move on?
+
+
+
+PHQ-9 Evidence:
+
+extremely lonely, craving touch, bad feelings, sadness/loneliness, hate, rage
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'craving touch (related to little interest or pleasure in doing things)', '2': 'extremely lonely, sadness/loneliness (feeling down, depressed, or hopeless)', '4': 'bad feelings (feeling tired or having little energy)', '8': 'hate, rage (moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of extreme loneliness and sadness, which are indicative of mild depressive symptoms. The presence of negative emotions such as hate and rage further supports this classification.

@@ -1,0 +1,27 @@
+====================
+Post ID: 354
+Label: minimum
+====================
+
+
+Original Text:
+
+But the death of a dream was inevitable. She brought a guy to our family home one night. I was out at a friends. (She and I were sleeping separately, but the kids still didnt know that she and I agreed to separate and try to work through this cooperatively). So drunk her brought a guy home to kids that were awake and were shocked to see her like this.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses the death of a dream and a situation involving a partner bringing someone home while the children were present, which may indicate emotional distress but does not explicitly mention depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of depressive symptoms as defined by the PHQ-9. There are no mentions of feelings of sadness, hopelessness, or other specific symptoms that would indicate a higher severity level.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1321
+Label: minimum
+====================
+
+
+Original Text:
+
+Kick a man while he's down you sick sick fuck. I'm just trying to get advice and you delete part of my post. FUCK YOU. BURN IN HELL. People like you are why I hate this world.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses frustration and anger towards others, indicating feelings of hate towards the world, but does not explicitly mention symptoms of depression such as sadness, loss of interest, or hopelessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9, such as persistent sadness, lack of interest, or self-harm thoughts. The expression of anger and frustration does not equate to depressive symptoms.

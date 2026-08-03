@@ -1,0 +1,27 @@
+====================
+Post ID: 632
+Label: minimum
+====================
+
+
+Original Text:
+
+Well, the warm season is here which means higher levels of anxiety for me. Thing is, I’m so used to this pattern that I don’t even care anymore. I’ve been through the worse of anxiety attacks and now it’s just another “oh here we go again” kind of mood. I like the warm weather and whatnot but there’s too much activity going on since people enjoy going out. I don’t blame them.
+
+
+
+PHQ-9 Evidence:
+
+Higher levels of anxiety, feeling used to this pattern, and a mood of indifference towards anxiety.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates a pattern of anxiety but does not provide evidence of depressive symptoms as defined by the PHQ-9 items.

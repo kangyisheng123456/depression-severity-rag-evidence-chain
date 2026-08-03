@@ -1,0 +1,27 @@
+====================
+Post ID: 54
+Label: mild
+====================
+
+
+Original Text:
+
+It's been about a year and a half since the event that set my mental health for a loop. After going to group counseling for months with no improvement, I decided to seek out an individual therapist. I didn't get one until a almost year after the event itself. Now, finally, 5 months later, I've been able to see a psychiatrist who officially diagnosed me with generalized anxiety disorder, depression, and PTSD. I decided to get a workbook and my therapist and I are going to start the long journey of getting through my PTSD!
+
+
+
+PHQ-9 Evidence:
+
+The text indicates the individual has been diagnosed with depression, which suggests the presence of depressive symptoms, although specific symptoms are not detailed in the text.
+
+
+
+PHQ-9 Symptom Mapping:
+
+The text does not provide specific symptom frequencies to map directly to PHQ-9 items.
+
+
+
+Severity Reasoning:
+
+The individual has been diagnosed with depression and has sought therapy, indicating some level of distress, but the absence of detailed symptom frequency suggests that the symptoms may not be severe.

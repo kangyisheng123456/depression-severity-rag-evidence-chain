@@ -1,0 +1,27 @@
+====================
+Post ID: 1110
+Label: moderate
+====================
+
+
+Original Text:
+
+I don't know who I'm meant to talk to but I can't breathe. I can barely get out of bed or check my phone without panicking. But I'm always checking my phone in case someone messages me. I don't have it on loud because I don't like the noise. Yet my job requires me to always be reachable and the staff under me always ask me to help them, but I can't even help myself.
+
+
+
+PHQ-9 Evidence:
+
+I can't breathe. I can barely get out of bed or check my phone without panicking. I can't even help myself.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by inability to get out of bed and panic)', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (implied by inability to get out of bed)', '4': 'Feeling tired or having little energy (implied by inability to get out of bed)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied by inability to help oneself)', '7': 'Trouble concentrating on things (implied by panic and inability to check phone)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress, including panic and an inability to perform daily activities, which aligns with moderate depressive symptoms.

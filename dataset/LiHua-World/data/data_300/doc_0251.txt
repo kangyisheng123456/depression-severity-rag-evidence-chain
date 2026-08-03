@@ -1,0 +1,27 @@
+Post ID: 1689
+
+Label: severe
+
+Original Text:
+
+I am constantly being controlled by my abuser in having to fight his continued harassment in court, or I am controlled by my emotionally abusive husband who I can't leave because I have no money and we have kids together. I am starting to become seriously suicidal. Last year, on my birthday, I made a serious and almost successful attempt on my life because of PTSD triggers that weren't even as bad as these. My birthday is coming up again in February. I don't know what to do.
+
+PHQ-9 Evidence:
+
+I am starting to become seriously suicidal. Last year, on my birthday, I made a serious and almost successful attempt on my life because of PTSD triggers.
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses serious suicidal thoughts and a past suicide attempt, indicating severe emotional distress.
+
+Classification Rationale:
+
+The presence of suicidal thoughts and a history of a serious suicide attempt aligns with the criteria for severe depression as per the PHQ-9 framework.
+
+Intervention Strategy:
+
+Immediate professional evaluation and support are necessary to address the suicidal thoughts and emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1725
+Label: moderate
+====================
+
+
+Original Text:
+
+I feel like I just keep digging a hole for myself, and its my fault I'm in there. With work I get emails about updates to projects and I usually these days don't reply, and submit what I have worked on minutes prior to my meetings. Which always results in a pissed off boss really. Then I feel even worse and my ocd comes back telling me that I'm a horrible person and everyone hates me. Its a weird tick, I don't know how to describe it.
+
+
+
+PHQ-9 Evidence:
+
+Feeling down, depressed, or hopeless; Trouble concentrating on things; Feeling bad about yourself, feeling like a failure; Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and self-blame, indicating a significant level of distress. Additionally, the mention of OCD symptoms and feeling like a horrible person suggests a deeper emotional struggle.

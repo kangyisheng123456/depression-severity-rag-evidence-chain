@@ -1,0 +1,27 @@
+====================
+Post ID: 2271
+Label: minimum
+====================
+
+
+Original Text:
+
+Apparently with this new technology, my entire phone shuts down for 5 minutes after making an emergency call. I'm waiting to tell work about what happened, that I can't come in. I'm going to the hospital with her. I don't care if they're mad or if I get fired. I just feel so shaken and scared still.
+
+
+
+PHQ-9 Evidence:
+
+Feeling shaken and scared.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being shaken and scared, which may suggest emotional distress, but does not provide evidence of persistent depressive symptoms over the past two weeks.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2403
+Label: 
+====================
+
+
+Original Text:
+
+no one can diagnose me with PTSD because it is not! i don''t know if this is a OCD thing? if i have a multitude of things on my mind or other milder worries i seem to be fine but when my brain is quiet and worry-less it seems i involuntary remind myself of the ''dissociative flashback'' which starts a cycle of psychological drowning and feelings of detachment as well as depressive feelings. this is all because of one thing in the past, my life would be 100x better if this was gone heck i would DO anything to get rid of this forever! meds have helped it occur less frequently but it is still the same severity.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of detachment, depressive feelings, and psychological drowning.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of detachment and depressive feelings, which indicate a level of distress consistent with moderate depression. The mention of psychological drowning suggests significant emotional turmoil.

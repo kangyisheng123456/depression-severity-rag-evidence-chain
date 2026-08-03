@@ -1,0 +1,27 @@
+Post ID: 1160
+
+Label: severe
+
+Original Text:
+
+he still holds me back in life. he still finds ways to get to me. YET I STILL TALK TO HIM. and i always feel worse after i do. i've tried blocking him on social media, but he still finds ways to get to me.
+
+PHQ-9 Evidence:
+
+always feel worse after I talk to him
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of worsening emotional state after interactions, indicating significant distress and potential feelings of hopelessness.
+
+Classification Rationale:
+
+The presence of feelings of hopelessness and self-deprecation suggests a higher level of depressive symptoms, aligning with the severe classification.
+
+Intervention Strategy:
+
+Consider professional support to address emotional distress and coping strategies for managing interactions.

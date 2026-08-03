@@ -1,0 +1,27 @@
+====================
+Post ID: 2494
+Label: 
+====================
+
+
+Original Text:
+
+My Daughter was recently in a domestic violence dispute. The other party was arrested and there was a gun involved. They are both under 21. The sentencing will be soon and the court said he is getting probation and at the time of sentencing the no contact order will be lifted. She has not attempted to move on and is waiting for the order to be lifted in order to reunite with him.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms of depression, but it indicates that the daughter is waiting for a no contact order to be lifted in order to reunite with someone involved in a domestic violence dispute. There is no mention of feelings of sadness, loss of interest, or any other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because there are no indications of depressive symptoms present in the text. The situation described may involve stress or emotional distress, but it does not provide evidence of depressive symptoms as defined by the PHQ-9.

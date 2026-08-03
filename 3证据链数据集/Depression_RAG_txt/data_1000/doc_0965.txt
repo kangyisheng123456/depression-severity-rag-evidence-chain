@@ -1,0 +1,27 @@
+====================
+Post ID: 1401
+Label: minimum
+====================
+
+
+Original Text:
+
+I am at a high risk for homelessness. I have now hired a lawyer. Update 4/26/2018 I just found out my Vitamin D level was super low and I am now on therapy to get that boosted to normal. I also have just been prescribed Gabapentin for nerve pain and I will see how that goes. I found out as well I have arthritis of the spine.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms related to depression as per the PHQ-9 items. It discusses a high risk for homelessness, low Vitamin D levels, nerve pain, and arthritis of the spine, but does not mention feelings of sadness, lack of interest, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression indicates that there are none or minimal depressive symptoms.

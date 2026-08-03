@@ -1,0 +1,27 @@
+Post ID: 1391
+
+Label: moderate
+
+Original Text:
+
+One thing I'm thankful for in this mess of my life is my friend that has listened to me, held me through my panic attacks and talked me down from ledges. He's still there for me even though he's seen me at some pretty dark places. Ok, rant/vent over. Thank you for being here. Thank you for listening.
+
+PHQ-9 Evidence:
+
+Mentions of panic attacks, being in dark places, and needing support from a friend who helped talk down from ledges.
+
+PHQ-9 Symptom Mapping:
+
+{'2': "Feeling down, depressed, or hopeless (implied by 'dark places')", '8': 'Being unusually restless or agitated (implied by panic attacks)', '9': "Thoughts of self-harm or death (implied by 'talked me down from ledges')"}
+
+Severity Reasoning:
+
+The presence of panic attacks, feelings of being in dark places, and explicit reference to suicidal ideation (ledges) indicate significant distress consistent with moderate severity. Although exact frequency and all nine items are not reported, the evidence supports a level beyond mild symptoms.
+
+Classification Rationale:
+
+Given the textual evidence of multiple symptoms including suicidal thoughts and significant emotional distress, the moderate label aligns with the PHQ-9 severity scale for a total score likely between 10 and 14, acknowledging that this is an estimate without full item scoring.
+
+Intervention Strategy:
+
+Recommend immediate professional mental health evaluation due to suicidal ideation, ongoing emotional support, and possible crisis intervention to ensure safety and appropriate treatment.

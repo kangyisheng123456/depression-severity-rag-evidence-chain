@@ -1,0 +1,27 @@
+====================
+Post ID: 176
+Label: minimum
+====================
+
+
+Original Text:
+
+Though I have been staying with family, their households are getting packed with other members and issues and so they have no room for me. I do not have many friends, and the ones I do cannot help whatsoever. So, I am on my own. I have a wonderful as a baker that I don't want to lose or give up. What can I do in my situation right now so that I am able to keep a roof over my head and still keep my job because I know that if I am just able to keep shelter while continuing to work this job, I will be able to provide decent housing and expenses for myself and never burden anyone with my problems ever again.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of isolation and concern about housing stability, but does not explicitly mention symptoms such as low mood, lack of interest, or energy levels that would indicate depressive symptoms according to the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9, indicating a lack of significant depressive symptoms.

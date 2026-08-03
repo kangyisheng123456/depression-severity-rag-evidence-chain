@@ -1,0 +1,27 @@
+====================
+Post ID: 161
+Label: moderate
+====================
+
+
+Original Text:
+
+Being in there was hell, I cried most of the first few days. I was very disoriented, couldn't sleep, the windows had metal grates over them. The bathrooms were locked and you had to ask for permission to use the toilets. While I was waiting to use the toilet the nurse came in my room and grabbed the door out of my hands forcefully and I didn't let go (I think its my right to use the bathroom when I need to). She then came back with a bunch of men and they held me down to the bed, pulled down my pants and gave me a shot in the butt of some sedative.
+
+
+
+PHQ-9 Evidence:
+
+Cried most of the first few days, very disoriented, couldn't sleep.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied by crying and feeling disoriented).', '3': "Trouble falling or staying asleep (couldn't sleep).", '4': 'Feeling tired or having little energy (implied by disorientation).', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned.', '7': 'Not explicitly mentioned.', '8': 'Not explicitly mentioned.', '9': 'Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual experienced significant emotional distress, as evidenced by crying and disorientation, which suggests moderate depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2466
+Label: moderate
+====================
+
+
+Original Text:
+
+I have very strong urges to hurt myself. I've been self-harming for over six years. Sometimes I think that all I need is a good deep cut. Other times, I honestly feel like ending my life. I can't handle this constant state of hypervigilance and all the intrusive memories.
+
+
+
+PHQ-9 Evidence:
+
+I have very strong urges to hurt myself. I've been self-harming for over six years. Sometimes I think that all I need is a good deep cut. Other times, I honestly feel like ending my life. I can't handle this constant state of hypervigilance and all the intrusive memories.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.', 'item_4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The presence of strong urges to self-harm and thoughts of ending life indicate significant distress and severity of symptoms, particularly related to self-harm and suicidal ideation.

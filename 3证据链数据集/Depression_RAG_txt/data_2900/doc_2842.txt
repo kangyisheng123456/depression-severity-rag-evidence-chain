@@ -1,0 +1,27 @@
+====================
+Post ID: 2839
+Label: 
+====================
+
+
+Original Text:
+
+I told him I’m not using that on my makeup and my contacts stuff! I’m crying and yelling and he is yelling at me and shoving a broom in my face and I just tell him I’m taking all my stuff out of the bathroom so now it’s on the shelves that I just cleared off. So >now the only thing of mine in the bathroom is my toothbrush and tooth paste. &nbsp; >I can’t live like this.I can’t be here anymore.
+
+
+
+PHQ-9 Evidence:
+
+Crying, feeling overwhelmed, expressing a desire to not be in the current situation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of distress and hopelessness, indicating mild depressive symptoms.

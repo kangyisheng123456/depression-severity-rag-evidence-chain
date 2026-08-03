@@ -1,0 +1,27 @@
+====================
+Post ID: 1727
+Label: minimum
+====================
+
+
+Original Text:
+
+BACKGROUND: paul and i met 1.5 years ago on okcupid and hit it off right away. at the time, we were both in long-term open relationships with other people, so we fell into a pretty quick routine that involved seeing each other once a week for a meal or drinks and sex [the best of his life, allegedly]. About 6 months into it/the December before last, he and his partner of 8 years broke up, which sent him into a bit of a depression/naturally intense period of introspection. Independently/for unrelated reasons, my own longterm relationship also came to an end. Paul and I saw each other less but kept in touch.
+
+
+
+PHQ-9 Evidence:
+
+Paul experienced a bit of a depression and an intense period of introspection after his breakup. The narrator mentions seeing each other less but kept in touch.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'bit of a depression', '6': 'intense period of introspection (may relate to feeling bad about self or failure, but not explicitly stated)'}
+
+
+
+Severity Reasoning:
+
+The text indicates some depressive feelings and introspection but does not specify frequency, duration, or severity of symptoms. There is no mention of multiple symptoms or functional impairment, and no evidence of suicidal ideation or other severe symptoms.

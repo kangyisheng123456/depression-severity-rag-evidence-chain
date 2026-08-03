@@ -1,0 +1,27 @@
+Post ID: 1313
+
+Label: severe
+
+Original Text:
+
+Hi. So, my husband is emotionally and mentally abusive. I've tried to leave several times but he threatens to kill himself if I do, by crashing his car or running into traffic. However, I have nowhere to go even if I do. My family dosent want/can't afford to have me live with them again.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being trapped in an emotionally and mentally abusive relationship, indicating feelings of hopelessness and distress. The mention of the husband's threats to harm himself if she leaves suggests significant emotional turmoil and potential suicidal ideation.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The presence of feelings of hopelessness and the husband's threats of self-harm indicate severe emotional distress and a significant risk factor for suicidal thoughts, which aligns with the severe classification.
+
+Classification Rationale:
+
+The combination of emotional abuse, feelings of hopelessness, and threats of self-harm suggests a high level of distress and potential danger, warranting a severe label.
+
+Intervention Strategy:
+
+Immediate professional intervention is recommended to ensure safety and provide support for both the individual and her husband.

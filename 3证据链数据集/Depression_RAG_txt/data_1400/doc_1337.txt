@@ -1,0 +1,27 @@
+====================
+Post ID: 1898
+Label: minimum
+====================
+
+
+Original Text:
+
+I didn’t tell her my feelings, because I value her too much, but do not want to hurt her. I just want to let go of all my feelings, but I can’t. There’s only a few days left at school, after which we might go our different ways. But I have this strange feeling inside, that I do not want to live in any sort of regret, about not telling her how I felt. It’s just really weird.
+
+
+
+PHQ-9 Evidence:
+
+I just want to let go of all my feelings, but I can’t. There’s only a few days left at school, after which we might go our different ways. But I have this strange feeling inside, that I do not want to live in any sort of regret, about not telling her how I felt.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by wanting to let go of feelings and fear of regret)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by the struggle with feelings)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself (implied by fear of regret)', '7': 'Trouble concentrating on things (implied by preoccupation with feelings)', '8': 'Not explicitly mentioned', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself (not mentioned)'}
+
+
+
+Severity Reasoning:
+
+The text expresses some emotional distress and a desire to avoid regret, but does not indicate significant depressive symptoms or functional impairment. The feelings described do not meet the criteria for moderate or severe depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 941
+Label: moderate
+====================
+
+
+Original Text:
+
+So I’ve been taking 40mg paroxetine for around 3 months (I don’t go to her straight away) and have been fine until the past two weeks. I’m beginning to notice that my anxiety is again incredibly high a lot of the time. By listening to my body I’ve come to realise that caffeine is triggering me. NOW this is new. I’ve been drinking coffee since I was around 17 (22 now) and I’ve never had an issue (infact, it used to put me to sleep) but now whenever I have a coffee (French press at home or latte from a barista) within about 30 minutes I begin to shake and uncontrollably sweat.
+
+
+
+PHQ-9 Evidence:
+
+High anxiety levels, shaking, and uncontrollable sweating after consuming coffee.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless (implied by high anxiety)', '4': 'Feeling tired or having little energy (implied by anxiety symptoms)', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by shaking and sweating)'}
+
+
+
+Severity Reasoning:
+
+The individual reports high anxiety levels and physical symptoms (shaking and sweating) that suggest significant distress, which aligns with moderate depressive symptoms.

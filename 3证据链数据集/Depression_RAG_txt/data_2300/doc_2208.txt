@@ -1,0 +1,27 @@
+====================
+Post ID: 2195
+Label: 
+====================
+
+
+Original Text:
+
+I just never had proper doctors who could diagnose me. There's a very long story there. I suffer from PTSD because I have been abused my entire life. I was physically abused by my teacher when I was 8 years old. My mother physically, mentally and emotionally abused me, up until I left her house at 16.
+
+
+
+PHQ-9 Evidence:
+
+I suffer from PTSD because I have been abused my entire life. I was physically abused by my teacher when I was 8 years old. My mother physically, mentally and emotionally abused me, up until I left her house at 16.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '5': 'Poor appetite or overeating.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a history of abuse and trauma, which can contribute to depressive symptoms. However, there are no specific symptoms or their frequencies provided that would indicate the presence of depressive symptoms as per the PHQ-9 criteria.

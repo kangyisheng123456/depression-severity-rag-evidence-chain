@@ -1,0 +1,27 @@
+Post ID: 819
+
+Label: minimum
+
+Original Text:
+
+Eventually my vision started to fade and I started losing feeling in my hands and feet. My mind started to wander off to things other than my struggle for air, and one thought stuck with me "the sun is really bright and warm on my face." With that thought, I closed my eyes tight and felt the strength starting to leave my arms. I felt my chest and abdomen twitching trying to expand and pull in air and I thought to myself, "I'm going to die. I don't want to die."
+
+PHQ-9 Evidence:
+
+The text indicates feelings of fear related to dying and a struggle for air, which may suggest distress but does not provide evidence of persistent depressive symptoms over the past two weeks.
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+Severity Reasoning:
+
+The presence of a thought related to dying indicates a significant concern, but without additional symptoms or a consistent pattern of depressive feelings over the past two weeks, it does not meet the criteria for a higher severity classification.
+
+Classification Rationale:
+
+The overall context suggests a moment of acute distress rather than a sustained depressive episode, aligning with the minimum severity label.
+
+Intervention Strategy:
+
+Encourage seeking immediate support from a mental health professional to address acute feelings of distress and ensure safety.

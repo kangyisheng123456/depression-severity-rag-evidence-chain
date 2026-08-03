@@ -1,0 +1,27 @@
+====================
+Post ID: 2748
+Label: moderate
+====================
+
+
+Original Text:
+
+Hi, I cannot think clearly today. I know I have to take care of myself, but its always been an issue. I do not shower, the last one was two months ago. I sleep in my clothes and wear them the next day. I do not was my hands, or face.
+
+
+
+PHQ-9 Evidence:
+
+Cannot think clearly, not showering for two months, sleeping in clothes, not washing hands or face.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Cannot think clearly (implies feeling down or hopeless)', '3': 'Not explicitly mentioned', '4': 'Implied by inability to take care of self', '5': 'Not explicitly mentioned', '6': 'Implied by neglecting personal hygiene', '7': 'Cannot think clearly (implies trouble concentrating)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits signs of neglecting personal care and difficulty in thinking clearly, which are indicative of moderate depressive symptoms.

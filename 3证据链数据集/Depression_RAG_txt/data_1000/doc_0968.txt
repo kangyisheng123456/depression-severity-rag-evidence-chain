@@ -1,0 +1,27 @@
+====================
+Post ID: 1402
+Label: minimum
+====================
+
+
+Original Text:
+
+I did. I moved 1300 miles away. I’m in therapy (just started again). Financially I don’t have any worries at the moment. I’m moving to a bigger place ..
+
+
+
+PHQ-9 Evidence:
+
+I’m in therapy (just started again). Financially I don’t have any worries at the moment.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports being in therapy and having no financial worries, indicating a lack of significant depressive symptoms.

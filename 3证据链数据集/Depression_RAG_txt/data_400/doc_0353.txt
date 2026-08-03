@@ -1,0 +1,27 @@
+====================
+Post ID: 556
+Label: minimum
+====================
+
+
+Original Text:
+
+He is our little angel and we are both gaga for him, but money has been extraordinary tight, adjusting to parent life and sleep deprivation has been tough for both of us. We were fighting and bickering a bit for the first time in his first months of life, but I figured that was normal for new parents. I work in the financial industry for a modest income (working hard currently to get to the next level where I'll make substantially more) and she works for an arts-based nonprofit. I have no particular attachment to the financial industry, it's just been a way to pay the bills and I find it interesting enough. She's a passionate artist though, always knew she wanted to be one, and it's really important to her.
+
+
+
+PHQ-9 Evidence:
+
+Money has been extraordinarily tight, adjusting to parent life and sleep deprivation has been tough for both of us. We were fighting and bickering a bit for the first time in his first months of life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Sleep deprivation', '4': 'Feeling tired or having little energy (implied by sleep deprivation)', '5': 'Financial stress (implied poor appetite or overeating)', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Fighting and bickering (implied restlessness or agitation)', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates some stressors related to financial issues and adjustments to parenthood, but does not provide evidence of significant depressive symptoms. The mention of fighting and bickering is common among new parents and does not indicate a clinical level of depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 318
+Label: mild
+====================
+
+
+Original Text:
+
+For context, I'm working through my last year of grad school, living alone currently with not many strong friendships in the area, and my Dad has been dying of cancer since September, so it's a stressful and lonely time. At first, I was quite excited about getting married. But for the last 3 months or so, all it does is fill me with dread and worry. When I've visited her, I've found myself falling into a deep funk. I often find myself wishing she would break up with me.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of dread and worry about marriage, mentions falling into a deep funk, and indicates a sense of loneliness and stress due to their father's illness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by feeling dread about marriage).', '2': 'Feeling down, depressed, or hopeless (expressed as falling into a deep funk).', '4': 'Feeling tired or having little energy (implied by the overall sense of being in a funk).', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by the stress of the situation and feelings about the relationship).'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits symptoms that suggest mild depressive feelings, such as dread and a deep funk, but does not report more severe symptoms like significant self-harm thoughts or pervasive hopelessness.

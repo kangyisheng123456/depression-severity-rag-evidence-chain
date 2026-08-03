@@ -1,0 +1,27 @@
+====================
+Post ID: 2652
+Label: moderate
+====================
+
+
+Original Text:
+
+Then i start getting jaw aches and collarbone pain or back pain and I have been to A+E several times and every time I am healthy bar one time i had a chest wall muscle inflammation. Then of course these pains panic me and the cycle goes on for hours. I just want to know why this happens and if I can help it but doctors dont listen to me just say "well we can up your doseage or put you back on those pills that knocked you out but ruined your functioning life" Does anyone else get similar things? And how do you deal with doctors that just dont care.
+
+
+
+PHQ-9 Evidence:
+
+Jaw aches, collarbone pain, back pain, panic due to these pains.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy (implied by the cycle of pain and panic); Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by the distress and frustration with doctors).
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress related to physical symptoms and feelings of being unheard by medical professionals, indicating a moderate level of depressive symptoms.

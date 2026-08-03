@@ -1,0 +1,27 @@
+====================
+Post ID: 1993
+Label: minimum
+====================
+
+
+Original Text:
+
+One second I’m thinking, things are just fine. The next I’m thinking, I’m awful for prolonging this, just do it. It’s exhausting. I know I need a bit of a break for some me time at the very least, but beyond that I can’t tell what’s real and what anxiety. What do I do?
+
+
+
+PHQ-9 Evidence:
+
+I’m awful for prolonging this, just do it. It’s exhausting.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being awful and exhaustion, which align with mild depressive symptoms. However, there is no indication of more severe symptoms or frequency that would elevate the severity label.

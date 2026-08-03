@@ -1,0 +1,27 @@
+Post ID: 196
+
+Label: mild
+
+Original Text:
+
+I constantly face so much anxiety in school. It makes me extremely depressed, and it’s just hard to cope with. I don’t know if anxiety/depression have anything to do with memory performance, but I’ve noticed that I remember a lot less compared to when I wasn’t in a depressed and anxious state. For hours on end I contemplate and procrastinate everyday about my depressing life. It’s just sad.
+
+PHQ-9 Evidence:
+
+The text mentions feeling extremely depressed, contemplating and procrastinating about a depressing life, and experiencing anxiety, which can contribute to feelings of low energy and trouble concentrating.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by procrastination and feeling depressed).', '2': 'Feeling down, depressed, or hopeless (explicitly stated).', '4': 'Feeling tired or having little energy (implied by the mention of procrastination and difficulty coping).', '7': 'Trouble concentrating on things (implied by the mention of memory performance issues).'}
+
+Severity Reasoning:
+
+The individual expresses feelings of depression and anxiety, along with difficulties in concentration and energy levels, which align with mild depressive symptoms.
+
+Classification Rationale:
+
+The overall tone of the text suggests mild depressive symptoms rather than moderate or severe, as there are no indications of persistent self-harm thoughts or severe functional impairment.
+
+Intervention Strategy:
+
+Consider seeking support from a mental health professional, engaging in stress-reduction techniques such as mindfulness or relaxation exercises, and exploring coping strategies for anxiety and depression.

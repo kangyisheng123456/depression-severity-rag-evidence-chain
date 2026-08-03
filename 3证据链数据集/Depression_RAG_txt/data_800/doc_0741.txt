@@ -1,0 +1,27 @@
+====================
+Post ID: 1081
+Label: minimum
+====================
+
+
+Original Text:
+
+EDIT: I should also mention that when I do fall asleep, I snore REALLY loudly and I can hear myself in my sleep. My boyfriend says that it sounds like I'm not breathing or trying to breathe.   ---   **tl;dr**: I can't stay awake during tv/movies! Don't want it to drive a wedge between my boyfriend and I.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions difficulty staying awake during TV/movies, which may indicate fatigue or low energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests a single symptom related to low energy, which does not indicate the presence of multiple depressive symptoms necessary for a higher severity classification.

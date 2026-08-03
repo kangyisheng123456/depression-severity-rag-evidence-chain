@@ -1,0 +1,27 @@
+====================
+Post ID: 80
+Label: minimum
+====================
+
+
+Original Text:
+
+Looking back on it, I was pretty fucking clear. After all this, I started reflecting back. First red flag I didn't realize was a red flag was it said it loved me A WEEK WITHIN KNOWING ME. I knew it was weird, but I didn't know it was lovebombing (manipulating) me. Fortunately I never said it back because why the fuck would I love anyone after a week.
+
+
+
+PHQ-9 Evidence:
+
+The text reflects on a past relationship and mentions feelings of confusion and manipulation, but does not explicitly state symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. It discusses a past relationship and feelings of manipulation without indicating persistent depressive symptoms.

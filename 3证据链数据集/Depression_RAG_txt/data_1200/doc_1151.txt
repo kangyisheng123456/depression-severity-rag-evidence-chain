@@ -1,0 +1,27 @@
+====================
+Post ID: 1661
+Label: minimum
+====================
+
+
+Original Text:
+
+My youngest who was 6 at the time had what seemed to be a bladder infection or UTI (urinary tract infection). She was literally peeing every five minutes. Since the doctors office was closed, I took her to the emergency room. Little did I know, my entire world was about to come crashing down. The nurses got us back to a room and once they were done checking her out and had her urine to test, we had to wait for the doctor.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It describes a situation involving a child's medical issue without mentioning feelings of sadness, hopelessness, or any other symptoms related to depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are applicable based on the provided text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'. There are no indications of feelings of sadness, hopelessness, or any other relevant symptoms.

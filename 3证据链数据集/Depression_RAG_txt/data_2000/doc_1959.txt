@@ -1,0 +1,27 @@
+====================
+Post ID: 2770
+Label: moderate
+====================
+
+
+Original Text:
+
+I developed and was diagnosed with PTSD 5 months later. I was having trouble sleeping (still kind of do), hypervigilant, moody and suicidal at times. I never thought I would make it through...but looking back,I used every single coping skill possible to survive, even if that meant calling crisis every day. I'm not perfect today but I really see the light at the end of the tunnel. I look forward to my future.
+
+
+
+PHQ-9 Evidence:
+
+trouble sleeping, moody, suicidal at times
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'trouble sleeping', '2': 'moody', '9': 'suicidal at times'}
+
+
+
+Severity Reasoning:
+
+The presence of trouble sleeping and moodiness indicates moderate depressive symptoms, while the mention of suicidal thoughts is a significant concern that aligns with a higher severity classification.

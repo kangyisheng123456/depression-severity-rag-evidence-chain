@@ -1,0 +1,27 @@
+====================
+Post ID: 1770
+Label: minimum
+====================
+
+
+Original Text:
+
+Why fix the leak when the rubber mallet driving the cork into the hole disturbs the family when the damp doesn’t bother them quite so much at the moment. Never mind the water is rotting the floorboards. Never mind the mold growing in corners. Never mind how sick I get from exposure. Now here comes the real question: Do I abandon the ship or go down with it?
+
+
+
+PHQ-9 Evidence:
+
+The text suggests feelings of being overwhelmed by the situation (e.g., water damage, mold, and personal health effects) but does not explicitly mention symptoms such as little interest in activities, feeling down, or other specific depressive symptoms. The focus is more on a metaphorical expression of distress rather than clear depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items can be directly mapped to the text as it lacks explicit references to the nine symptoms outlined in the PHQ-9.
+
+
+
+Severity Reasoning:
+
+The absence of clear depressive symptoms in the text supports a classification of minimum severity. The text reflects a sense of frustration and concern but does not indicate the presence of depressive symptoms as defined by the PHQ-9.

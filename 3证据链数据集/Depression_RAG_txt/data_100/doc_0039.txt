@@ -1,0 +1,27 @@
+====================
+Post ID: 64
+Label: mild
+====================
+
+
+Original Text:
+
+I got a very bad feeling but I at first ignored it. The babysitter was a man and someone I had never met! I was scared because I didn't know this man and I didn't understand why her Mother thought it was alright for a man to babysit 2 girls, one of them being a child he never had contact with. Her Mom proceeds to leave the house and we're there with this strange and creepy man. I was completely uncomfortable the entire time.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of discomfort and fear regarding the babysitter, indicating emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '5': 'Poor appetite or overeating.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a level of discomfort and fear, which suggests mild emotional distress but does not provide evidence of more severe depressive symptoms.

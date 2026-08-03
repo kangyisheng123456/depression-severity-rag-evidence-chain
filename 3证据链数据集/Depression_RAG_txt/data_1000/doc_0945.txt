@@ -1,0 +1,27 @@
+====================
+Post ID: 1381
+Label: moderate
+====================
+
+
+Original Text:
+
+Anyway, I just sort of got the news and don't even know if I'm posting this right. I don't even know what I'm ask for or how to do this. I feel embarrassed and vulnerable to everything right now. I'm sorry if any of this violates posting rules. I can give more information if needed in PM.
+
+
+
+PHQ-9 Evidence:
+
+I feel embarrassed and vulnerable to everything right now.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of embarrassment and vulnerability, which can indicate feelings of worthlessness and emotional distress, aligning with moderate depressive symptoms.

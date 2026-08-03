@@ -1,0 +1,27 @@
+====================
+Post ID: 2024
+Label: minimum
+====================
+
+
+Original Text:
+
+I went on a holiday with my best friend [26M] and husband [26M]. My husband and I have been together for ten years (married for six). My best friend and I have known each other for three years, and spend a huge amount of time chatting with each other on the internet. I love him to death, and he makes me insanely happy. My friend lives decently far away, so we don't see each other often.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates positive feelings about relationships and experiences, specifically mentioning happiness with a best friend and a long-term marriage. There are no indications of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or negative feelings in the text supports a classification of minimum severity.

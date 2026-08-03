@@ -1,0 +1,27 @@
+====================
+Post ID: 20
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm afraid about what they may do next, what they might say to me next, what they might ask me next. I just want to be by myself, in my own place, with my computer, my keyboard, my guitar, and my bed. I'm a teen, so I don't really have that choice, but to be honest, nobody really does, no matter  how old they are. You always have to be around people for one reason or another. I'm just never comfortable around people anymore.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire to be alone and discomfort around people, which may relate to feelings of low interest in social interactions and potential feelings of sadness or hopelessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (desire to be alone, discomfort around people)', '2': 'Feeling down, depressed, or hopeless (implied through discomfort and fear about social interactions)'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of significant depressive symptoms or a total score that would indicate mild or higher severity. The expressions of discomfort and desire for solitude do not meet the criteria for a higher classification.

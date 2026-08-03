@@ -1,0 +1,27 @@
+====================
+Post ID: 1543
+Label: minimum
+====================
+
+
+Original Text:
+
+Are you fucking kidding me? YOU are not comfortable writing something to help me? YOU'RE uncomfortable writing a note and helping someone with a mental illness? Someone who has been trying everything fucking possible to live a normal life, someone who is seeking as much support as possible and only went to the idea of financial support as an absolute last resort? WHAT.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses frustration and a sense of desperation for support, indicating a struggle with mental health, but does not provide specific symptoms or frequency of occurrence.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied frustration and distress', '3': 'Not explicitly mentioned', '4': 'Implied tiredness or exhaustion from seeking help', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of depressive symptoms as defined by the PHQ-9, and while there is an expression of distress, it does not indicate the frequency or severity of symptoms.

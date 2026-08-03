@@ -1,0 +1,27 @@
+Post ID: 315
+
+Label: severe
+
+Original Text:
+
+Today was a really bad day. I had no energy and I cried and I thought about suicide all day. I'm afraid things will never change for me. I'm not strong enough to change things for myself and I have no help. What can I do?
+
+PHQ-9 Evidence:
+
+no energy, cried, thought about suicide, afraid things will never change, feeling not strong enough, no help
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': "Feeling down, depressed, or hopeless (implied by 'really bad day' and 'afraid things will never change')", '3': "Feeling tired or having little energy (implied by 'no energy')", '4': 'Crying (implied emotional distress)', '5': 'Not explicitly mentioned', '6': "Feeling bad about yourself, feeling like a failure (implied by 'not strong enough to change things for myself')", '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': "Thoughts that you would be better off dead or thoughts of hurting yourself (implied by 'thought about suicide all day')"}
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress, including a lack of energy, persistent thoughts of suicide, and feelings of hopelessness and inadequacy. These symptoms align with severe depression as per the PHQ-9 criteria.
+
+Classification Rationale:
+
+The presence of suicidal thoughts and pervasive feelings of hopelessness, combined with a lack of energy and support, indicates a high level of distress consistent with a severe classification.
+
+Intervention Strategy:
+
+Encourage seeking immediate professional help, such as contacting a mental health professional or a crisis hotline. Suggest exploring support groups or community resources for additional support.

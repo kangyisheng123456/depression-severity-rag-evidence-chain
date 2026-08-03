@@ -1,0 +1,27 @@
+====================
+Post ID: 1253
+Label: severe
+====================
+
+
+Original Text:
+
+&#x200B; I'm in our room watching some relaxing Youtube videos trying to cheer myself up. My boyfriend wants me to come out and do weekend stuff but the energy is so high out there I think it'll set off an attack. He wants to bad to help but he doesn't know how and I don't know how either. &#x200B;
+
+
+
+PHQ-9 Evidence:
+
+Feeling tired or having little energy. Trouble concentrating on things, such as reading or watching television.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a lack of energy and difficulty in engaging with activities, which aligns with symptoms of severe depression.

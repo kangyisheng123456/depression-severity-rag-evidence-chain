@@ -1,0 +1,27 @@
+====================
+Post ID: 706
+Label: moderate
+====================
+
+
+Original Text:
+
+My boyfriend didn't care. I started to get psychotic at 17. I  was so scared, paranoid, had delusions and hallucinations. And no-one to help me. All this hell lasted until I was 22.
+
+
+
+PHQ-9 Evidence:
+
+I started to get psychotic at 17. I was so scared, paranoid, had delusions and hallucinations. And no-one to help me. All this hell lasted until I was 22.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual describes experiencing significant fear, paranoia, and psychotic symptoms, which indicate a level of distress consistent with moderate depressive symptoms.

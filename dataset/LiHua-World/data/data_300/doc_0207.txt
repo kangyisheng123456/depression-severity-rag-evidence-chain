@@ -1,0 +1,27 @@
+Post ID: 1804
+
+Label: minimum
+
+Original Text:
+
+I recently got out of a 2+ year abusive relationship and am now going to court against him with domestic violence charges. Originally, I was told that I wouldn’t have to testify as there was ample evidence, but now I am being told I must testify about a week from now. I am terrified to see my abuser in court and I was wondering what I should expect. Does anyone have any advice for me or can tell me what I should expect at the trial? Thank you so much.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of fear and anxiety about testifying in court against an abuser, which may indicate emotional distress related to the situation, but does not provide evidence of persistent depressive symptoms over the past two weeks.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied fear and anxiety), Item 4: Feeling tired or having little energy (implied emotional distress).
+
+Severity Reasoning:
+
+The text indicates emotional distress related to a specific situation (court case) rather than ongoing depressive symptoms. There is no indication of the frequency or duration of these feelings, and no other symptoms are present to suggest a higher severity.
+
+Classification Rationale:
+
+Given the lack of persistent depressive symptoms and the context of situational stress, the classification of 'minimum' is appropriate as it reflects none or minimal depressive symptoms.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from friends, family, or a mental health professional to cope with the stress of the court case.

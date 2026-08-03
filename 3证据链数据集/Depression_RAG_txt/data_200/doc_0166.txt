@@ -1,0 +1,27 @@
+====================
+Post ID: 232
+Label: minimum
+====================
+
+
+Original Text:
+
+But what should I say? Part of me wants to tell her I'm sorry for being a shit boyfriend at the start and that as I've gotten older I've gotten wiser and more experience. But would she even care about that shit? Or should I just start off with "Hey, haven't seen you in awhile, hows everything" and start from there? Ugh, maybe I'm overthinking this... Anyways would really appreciate you guys or gals out there with more experience than me guiding me through this minor plight I put myself in.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of overthinking and self-doubt about a relationship, but does not indicate persistent depressive symptoms such as sadness, hopelessness, or significant functional impairment.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': "Implied through feelings of being a 'shit boyfriend' and overthinking", '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Implied through overthinking', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms or functional impairment. The individual expresses some self-doubt and overthinking, but these do not meet the criteria for mild depression.

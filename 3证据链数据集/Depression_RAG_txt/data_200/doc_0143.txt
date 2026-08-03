@@ -1,0 +1,27 @@
+====================
+Post ID: 240
+Label: minimum
+====================
+
+
+Original Text:
+
+He also tortured me in several other ways, like subduing me and pressing his knee into my temple or heatbutting me in the nose as a way to start a fight. I started taking martial arts and self defense classes and I started retaliating against him, when I was around 15. He'd also hit my mom sometimes and I'd protect her. One time while trying to avoid his chokes I cut my head so bad that blood was gushing all over the room - and when I got him off me, he came back and headbutted me in the nose and tried to choke me again, after which I threw him over the table. The whole room was covered in my blood and he was still relentless.
+
+
+
+PHQ-9 Evidence:
+
+The text describes experiences of physical abuse and trauma but does not explicitly mention symptoms of depression such as low mood, lack of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. While it describes traumatic experiences, it does not indicate feelings of sadness, hopelessness, or other depressive symptoms.

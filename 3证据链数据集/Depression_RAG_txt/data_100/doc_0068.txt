@@ -1,0 +1,27 @@
+====================
+Post ID: 113
+Label: minimum
+====================
+
+
+Original Text:
+
+It’s resulted in me coming up with excuses to not hang out with him, which, yes, I feel bad about. Through my interactions with him, I have gotten the hint that Jack is interested in me, in a more-than-friends kind of way. I don't want to assume this as a fact—it's certainly possible that he is just trying to make a new friend. Along with many small hints that he *is* interested in me, however, the biggest hint is probably whenever I mention my boyfriend. I have a boyfriend of about a year, and whenever I do mention him, Jack seems very visibly uncomfortable.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of guilt about avoiding social interactions, which may suggest some level of emotional distress, but does not provide evidence of significant depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of multiple depressive symptoms or significant impairment in functioning. The feelings expressed are more related to social anxiety or discomfort rather than clinical depression.

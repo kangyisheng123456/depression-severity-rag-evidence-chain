@@ -1,0 +1,27 @@
+====================
+Post ID: 2841
+Label: minimum
+====================
+
+
+Original Text:
+
+You can still trigger them even though you are a good guy. You can still get offended when they tell you they can't trust you even though it is the PTSD talking and not them. You feel like a failure when they tell you they feel hopeless and that nobody can help them. It really sucks when all you want to do is love them and they can't accept it or feel it. Especially when they are the most amazing person you have ever met when they are not triggered and in their right mind.
+
+
+
+PHQ-9 Evidence:
+
+feeling like a failure; feeling hopeless
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'6': 'feeling like a failure', '2': 'feeling hopeless'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of failure and hopelessness but does not specify symptom frequency or other PHQ-9 symptoms. There is no indication of multiple symptoms or their frequency over the past two weeks.

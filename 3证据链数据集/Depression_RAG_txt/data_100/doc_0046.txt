@@ -1,0 +1,27 @@
+====================
+Post ID: 76
+Label: minimum
+====================
+
+
+Original Text:
+
+My girlfriend and I have been dating now for 3 months. We have a very happy relationship most of the time. I love her and she loves me and we spend almost all our time together. She can be insecure at times and has a couple mood swings where she can be very happy to very upset. I do my best to bring her out of those slumps and usually I do.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a generally happy relationship with some mention of mood swings and insecurity, but does not indicate persistent depressive symptoms or significant distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Insecurity and mood swings may suggest feelings of inadequacy but are not indicative of a depressive symptom as per PHQ-9.', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text indicates a generally positive relationship and does not provide evidence of significant depressive symptoms over the past two weeks.

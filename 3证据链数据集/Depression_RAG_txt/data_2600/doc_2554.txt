@@ -1,0 +1,27 @@
+====================
+Post ID: 2542
+Label: 
+====================
+
+
+Original Text:
+
+I have been always told that I was a burden, a waste of space and that I was a fuck up even tho I'm the only one in my family 2 get any qualifications nevermind getting into uni. I'll most likely end up homeless as I can't even work as I have little work experience and I try part time jobs just 2 end up having a panic attack early on which got me fired each time. My friends are all at uni doing well 2 which makes me feel worse while I'm at home being a sack of shit who stays indoors all day with no social interaction other than my parents berating me about life. I don't even know what 2 do and it's killing me. My friends constantly remark about me being a mess.
+
+
+
+PHQ-9 Evidence:
+
+Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down. Trouble concentrating on things, such as reading or watching television. Feeling down, depressed, or hopeless. Trouble falling or staying asleep, sleeping too much, or waking too early. Feeling tired or having little energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless.', '3': 'Not explicitly mentioned, but implied through feelings of being a burden and panic attacks.', '4': 'Feeling tired or having little energy.', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure.', '7': 'Trouble concentrating on things, implied by feelings of being a mess.', '8': 'Not explicitly mentioned', '9': 'Implied thoughts of self-worthlessness and hopelessness.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness, hopelessness, and a lack of energy, alongside panic attacks and social withdrawal, which align with severe depressive symptoms.

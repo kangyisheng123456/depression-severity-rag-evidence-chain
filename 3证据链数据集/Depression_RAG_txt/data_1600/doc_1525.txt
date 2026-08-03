@@ -1,0 +1,27 @@
+====================
+Post ID: 2161
+Label: moderate
+====================
+
+
+Original Text:
+
+* Almost impossible to remember something happened in past on conversation. * Hard to remember names of people or what happened in film and names from there. * Can’t recall nothing from my childhood… there is only some common memories. * I literally have worse memory than my grandmother - she can remember thing when she was small I can’t. **Closing both eyes tightly [like <url> causing feeling like: shaking, vibration, electricity behind eyes.
+
+
+
+PHQ-9 Evidence:
+
+Almost impossible to remember something happened in past on conversation. Hard to remember names of people or what happened in film and names from there. Can’t recall nothing from my childhood… there is only some common memories.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by memory issues)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Trouble concentrating on things, such as reading or watching television (implied by memory issues)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant memory issues, which can be associated with cognitive symptoms of depression. The inability to recall past events and names suggests a level of cognitive impairment that aligns with moderate depressive symptoms.

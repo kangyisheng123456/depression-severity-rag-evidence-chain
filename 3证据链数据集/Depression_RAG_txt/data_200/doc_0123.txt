@@ -1,0 +1,27 @@
+====================
+Post ID: 203
+Label: minimum
+====================
+
+
+Original Text:
+
+I still have issues with writing, driving, standing up to people/for myself, and with the aforementioned complex PTSD. It's generally triggered by loud confrontation. I do have a great fiancee these days. She has helped me a ton. It's the first genuinely healthy romantic relationship I've ever had.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions issues with writing, driving, and standing up for oneself, which may indicate difficulties with concentration and self-esteem. However, there are no explicit mentions of depressive symptoms such as low mood, lack of interest, or energy loss. The mention of having a supportive fiancée suggests a positive aspect in the individual's life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Implied difficulty with energy and motivation', '5': 'Not mentioned', '6': 'Implied issues with self-esteem', '7': 'Implied trouble concentrating (writing)', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual does not report experiencing significant depressive symptoms such as persistent sadness, lack of interest, or thoughts of self-harm. The presence of a supportive relationship indicates a protective factor against severe depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1357
+Label: minimum
+====================
+
+
+Original Text:
+
+2. Socialize! we sure did not evolve as lone creatures, we always evolved as packs, it was always crucial to our survival, and thats why we get anxious without it, even if we dont know it, but that doesn't mean you need to 24/7 socialize, Remember - lonliness is a nice place to visit, but a horrible place to live in, so go out there and simply talk to other people, it  can be your school mates, colleagues, or even something a lot more simple such as your local shop clerk, in the last few years we can see a sharp decline in socializing because mainly everything became online, and our survival instincts kick in, letting us know something is way off, and needs to be fixed, it does not like being alone, and do not try to replace real human socializing with social networks, which brings me to the next point - &#x200B; 3.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses the importance of socializing and the negative effects of loneliness, indicating a potential concern about feeling anxious or lonely without social interaction.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The text suggests feelings of anxiety and loneliness, which may indicate mild depressive symptoms, but does not provide enough evidence to classify as moderate or severe.

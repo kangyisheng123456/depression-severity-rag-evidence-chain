@@ -1,0 +1,27 @@
+====================
+Post ID: 430
+Label: minimum
+====================
+
+
+Original Text:
+
+I just need to get this off my chest with people who will get it. I can't stand being in this situation where I feel like my reaction to something could be coming from the PTSD in which case it was an overreaction, or if the thing done to me was actually shitty and the reaction was warranted. Or some sort of combination of both. I can't see other options. I just have ended up feeling guilty for self-advocacy because I have this internalized feeling (only just now realizing I have this) from my past that he was right, I am just crazy and needy and the abuse was justified.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of guilt and confusion regarding self-advocacy and past trauma, but does not indicate persistent depressive symptoms such as low mood, lack of interest, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feelings of guilt and confusion may relate to feeling down or hopeless, but are not clearly defined as such.', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Feelings of guilt about self-advocacy may relate to feeling bad about oneself.', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'No thoughts of self-harm or death are mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses emotional distress and confusion but does not report the frequency or severity of symptoms that would classify as mild or higher. The feelings described do not meet the criteria for moderate or severe depression.

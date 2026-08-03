@@ -1,0 +1,27 @@
+====================
+Post ID: 1288
+Label: moderate
+====================
+
+
+Original Text:
+
+I was not allowed to talk to anyone. I was not even allowed to be on Facebook. Erik made me feel like a prisoner. When i had the Facebook app my phone would always get this random pop up notification saying my login has expired but I was never even logging in because I was too scared of what Erik would do to me. I was only allowed to safely be on my phone while I was next to him and only if I was doing something like reading or watching videos.
+
+
+
+PHQ-9 Evidence:
+
+I was not allowed to talk to anyone. I was not even allowed to be on Facebook. Erik made me feel like a prisoner. I was too scared of what Erik would do to me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being trapped and scared, which can indicate feelings of hopelessness and low self-worth. The restriction of social interaction and fear of consequences suggests a significant impact on their emotional state.

@@ -1,0 +1,27 @@
+====================
+Post ID: 48
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm pretty healthy and have a silcock key for water but surviving the heat goes beyond just staying hydrated. Not enough food or the salt that comes with it led to bad cramps most mornings. Sleep was but a wishful dream. When the night time lows are still in the mid 90s, you just sortta sweat and doze. Flip your pillow when its soaking wet and repeat.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions bad cramps, difficulty sleeping, and sweating, but does not indicate feelings of sadness, hopelessness, or lack of interest in activities.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual describes physical discomfort and sleep issues but does not express significant depressive symptoms such as persistent sadness or hopelessness.

@@ -1,0 +1,27 @@
+====================
+Post ID: 506
+Label: minimum
+====================
+
+
+Original Text:
+
+That anxiety alone can't do this. There has been times that I have been freaking out a little bit but my heart rate and blood pressure are perfect. The panic goes away quickly when I realize this. I've damn near convinced myself that I have POTS. But I've tested it out.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms from the PHQ-9 items. It primarily discusses anxiety and panic without indicating feelings of sadness, loss of interest, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of depressive symptoms in the text supports a classification of 'minimum' severity. The individual expresses anxiety but does not report feelings of depression.

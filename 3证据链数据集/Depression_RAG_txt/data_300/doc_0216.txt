@@ -1,0 +1,27 @@
+====================
+Post ID: 345
+Label: minimum
+====================
+
+
+Original Text:
+
+I was struggling to read the situation between us. My head was telling me she liked me but my anxiety was telling me I was wrong about this and not to pursue any sort of romantic relationship with her. I ended up getting a little drunk one night just before the new year and was texting her, I realised how much more at ease I was talking to her when I was drunk and that I quite liked her. I felt like I was being weird when I was sober too and i didn't like that. So I decided that instead of hiding my anxiety I would open up to her about it.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of anxiety and discomfort in social situations, particularly regarding romantic interest, but does not explicitly mention depressive symptoms such as low mood, lack of interest, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Anxiety about reading social cues and feeling weird when sober could relate to trouble concentrating.', '8': 'Anxiety and restlessness are implied but not explicitly stated.', '9': 'No indication of self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms that would warrant a higher classification. The individual expresses anxiety rather than depressive feelings.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2675
+Label: 
+====================
+
+
+Original Text:
+
+Sure enough she always sends us home. Every Wednesday I feel intense dread. I'm afraid to go into work the next day. A few of u may remember but just about a week ago I contemplated suicide. I always have anxiety and sadness.
+
+
+
+PHQ-9 Evidence:
+
+intense dread, afraid to go into work, contemplated suicide, anxiety, sadness
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'not mentioned', '2': 'sadness', '3': 'not mentioned', '4': 'intense dread, anxiety', '5': 'not mentioned', '6': 'not mentioned', '7': 'not mentioned', '8': 'not mentioned', '9': 'contemplated suicide'}
+
+
+
+Severity Reasoning:
+
+The presence of intense dread, anxiety, and thoughts of suicide indicates significant distress and impairment, aligning with severe depressive symptoms.

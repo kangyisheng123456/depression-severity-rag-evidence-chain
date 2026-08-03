@@ -1,0 +1,27 @@
+====================
+Post ID: 862
+Label: minimum
+====================
+
+
+Original Text:
+
+I am worried that I may have Post Traumatic Stress Disorder due to a few notable symptoms/issues that I experience. (I also have one notable traumatic experience involving an accident my father was in, he got hit by a bus when I was seventeen and almost died, which I do have nightmares and flashbacks of, but that is a different story.) Does anyone have any idea if this is possible to have the disorder due to a multitude of experiences? Thank you for any advice, help, or information in advance. It is greatly appreciated.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses worry about having Post Traumatic Stress Disorder and mentions experiencing nightmares and flashbacks related to a traumatic event.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'nightmares': 'Item 3: Trouble falling or staying asleep, sleeping too much, or waking too early.', 'flashbacks': 'Item 2: Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses concern about their mental health and describes specific symptoms (nightmares and flashbacks) related to trauma, but does not provide a comprehensive assessment of the frequency or severity of these symptoms as per the PHQ-9 criteria.

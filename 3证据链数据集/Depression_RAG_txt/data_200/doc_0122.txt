@@ -1,0 +1,27 @@
+====================
+Post ID: 201
+Label: minimum
+====================
+
+
+Original Text:
+
+I get a text from my brother that was essentially, "fuck off and die, nobody wants you here anymore." Clearly I need to move out, but the only person I have in my life is my boyfriend, and although we see each other often, we've been long-distance for awhile and it would be a huge adjustment to move almost 100 miles away (although it would be far enough away from them.) Although I love him a lot, I don't exactly want the reason that I move in because he's trying to save me. I want to move in because I want to start a new life with him, not to run away from the old if that makes sense. So, I guess my question is, what do I do?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of distress and a sense of being unwanted, particularly from the brother's message. However, there are no explicit mentions of persistent depressive symptoms such as loss of interest, sleep issues, fatigue, or self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': "Feeling down, depressed, or hopeless (implied by the brother's message)", '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': "Thoughts of self-harm or death (implied by the brother's message but not explicitly stated)"}
+
+
+
+Severity Reasoning:
+
+The text indicates some distress due to the brother's message, but it does not provide evidence of sustained depressive symptoms over the past two weeks. The individual is contemplating a significant life change, which suggests some level of agency and hope.

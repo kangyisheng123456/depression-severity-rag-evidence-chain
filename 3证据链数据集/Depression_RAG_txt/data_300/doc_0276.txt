@@ -1,0 +1,27 @@
+====================
+Post ID: 424
+Label: severe
+====================
+
+
+Original Text:
+
+I won't go into too much detail but what stems off of that is thoughts of being and feeling worthless like I'm not good enough for anyone and that I'm undeserving of the good things given to me but then another thought stems off of that one which would be something along the lines of me thinking how stupid I was acting and then another thought after that and so on. Another little thing I'd like to add is that that I seriously struggle seeing my own self worth and how much I mean to my friends and family (who are all amazing by the way I love them all so much). Eventually on fairly rare occasions those thoughts tend to lead to depression, paranoia that people around me hate me and don't want anything to do with me, dissociation with reality and then finally the rock bottom of that would be thoughts of suicide (though I've never acted out on these thoughts or would ever want to) and the occasional anxiety attack where I feel nauseous, my heart beats really fast, my limbs feel like jelly, heavy breathing, I feel panicked and I just want to get out of the situation as quickly as possible. Other than that though I'm quite optimistic and I tend to be a genuinely upbeat and happy person! I'm seeing someone about these problems but I just thought I'd ask if anyone has any extra advice they could give if things start to get a bit out of control.
+
+
+
+PHQ-9 Evidence:
+
+Thoughts of being worthless, feeling undeserving, struggles with self-worth, paranoia about others hating them, dissociation, thoughts of suicide, anxiety attacks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The presence of persistent feelings of worthlessness, paranoia, dissociation, and thoughts of suicide indicate significant distress and impairment, aligning with severe depressive symptoms.

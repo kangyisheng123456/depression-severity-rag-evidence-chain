@@ -1,0 +1,27 @@
+====================
+Post ID: 1721
+Label: minimum
+====================
+
+
+Original Text:
+
+I want him to die because then we'll be truly safe. But I don't want him to suffer. There have been times when I did. And I denied that there was ever any love because that was easier than accepting that a man who once loved his family decided he hated them so much he wanted to kill them. I've still got half my life to lead.
+
+
+
+PHQ-9 Evidence:
+
+I want him to die because then we'll be truly safe. But I don't want him to suffer. There have been times when I did.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The text indicates a thought related to wanting someone to die, which aligns with Item 9 of the PHQ-9. However, there is no indication of persistent depressive symptoms or other items being affected.

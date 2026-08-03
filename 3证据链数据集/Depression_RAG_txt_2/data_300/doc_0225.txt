@@ -1,0 +1,27 @@
+Post ID: 2819
+
+Label: minimum
+
+Original Text:
+
+He argues and makes excuses for not needing sleep, but he's always out of it and then always uses his lack of sleep as an excuse. We work together and our hours are usually 6:00am to 5:00pm. His schedule usually looks like this: Sunday - Sleep till the afternoon waking up at 3:00pm(goes to bed at 5:00am). Monday - Does not get any sleep the follow Sunday night/Monday morning, showing up to work at 6am.
+
+PHQ-9 Evidence:
+
+The individual is consistently not getting enough sleep, which affects their alertness and performance at work. They argue about their need for sleep and use their lack of sleep as an excuse for being out of it.
+
+PHQ-9 Symptom Mapping:
+
+3. Trouble falling or staying asleep, sleeping too much, or waking too early.
+
+Severity Reasoning:
+
+The evidence suggests a pattern of sleep disturbance, but there are no indications of other depressive symptoms such as persistent sadness, lack of interest, or feelings of worthlessness. The focus is primarily on sleep issues without broader depressive symptoms.
+
+Classification Rationale:
+
+Given the limited evidence of only one symptom related to sleep disturbance and the absence of other significant depressive symptoms, a classification of 'minimum' is appropriate.
+
+Intervention Strategy:
+
+Encourage the individual to establish a regular sleep schedule and consider discussing their sleep patterns with a healthcare professional if issues persist.

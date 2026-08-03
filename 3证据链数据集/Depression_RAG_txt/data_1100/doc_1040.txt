@@ -1,0 +1,27 @@
+====================
+Post ID: 1503
+Label: minimum
+====================
+
+
+Original Text:
+
+Typing is keeping me from facing my terror. The nightmares have mostly subsided, but without my wife keeping the ghost away, I'm scared the dreams will come back. I keep recalling the most vivid one of them, it replays itself over and over in my head. I've seen many therapists over the years, and sadly none of them have any understanding of what I'm going through, or how to treat it. Their answer is drug me up until I'm numbed to the point where I no longer feel human.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of terror and fear of nightmares returning, but does not indicate persistent depressive symptoms or frequency of symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things (implied by avoidance of facing terror). 2. Feeling down, depressed, or hopeless (implied by fear and recalling nightmares).
+
+
+
+Severity Reasoning:
+
+The individual expresses fear and anxiety related to nightmares but does not provide evidence of persistent depressive symptoms or significant impairment in daily functioning.

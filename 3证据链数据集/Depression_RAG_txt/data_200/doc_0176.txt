@@ -1,0 +1,27 @@
+====================
+Post ID: 287
+Label: moderate
+====================
+
+
+Original Text:
+
+It's sick and twisted. I've been getting nauseas and I've been having more dissociative flashbacks. My nightmares are coming back, but they're mostly of his parents. I'm afraid to see them, although my dreams are usually them telling me they understand. That they're not mad at me for going to the police.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions experiencing nausea, dissociative flashbacks, and nightmares, which can be associated with feelings of anxiety and distress. The fear of seeing the parents and the content of the nightmares suggest emotional turmoil and possible feelings of guilt or shame.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied through feelings of fear and distress', '3': 'Nausea may indicate trouble with physical well-being, but not directly related to sleep issues', '4': 'Implied through feelings of being overwhelmed', '5': 'Not explicitly mentioned', '6': 'Implied feelings of guilt or shame regarding the situation', '7': 'Dissociative flashbacks suggest trouble concentrating or being present', '8': 'Not explicitly mentioned', '9': 'Fear of seeing the parents and nightmares may indicate thoughts of self-harm or distress'}
+
+
+
+Severity Reasoning:
+
+The presence of dissociative flashbacks and recurring nightmares indicates significant emotional distress, which aligns with moderate depressive symptoms. The fear of confrontation and the nature of the nightmares suggest a level of psychological impact that goes beyond mild symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 115
+Label: minimum
+====================
+
+
+Original Text:
+
+Almost decided to live in my car, live with a crack head, travel the country (aka: begin my homeless life, cause I really had no money and if I did it would've gone to beer). I was losing my mind. After being heavily suicidal for a week I decided I can't live like this anymore - but I don't want to die right now. I planted a thought in my head. 'if you ever want to overcome this, you need to begin to change'.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being heavily suicidal, losing one's mind, and contemplating a drastic lifestyle change due to financial struggles. However, there is also a recognition of the need for change and a desire to overcome the situation, which suggests some level of hope.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': "Feeling down, depressed, or hopeless (implied by suicidal thoughts and feeling like losing one's mind).", '3': 'Not explicitly mentioned.', '4': "Feeling tired or having little energy (implied by the mention of losing one's mind).", '5': 'Poor appetite or overeating (implied by financial struggles and mention of beer).', '6': 'Feeling bad about yourself (implied by suicidal thoughts and lifestyle choices).', '7': "Trouble concentrating on things (implied by losing one's mind).", '8': 'Not explicitly mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (explicitly mentioned as being heavily suicidal).'}
+
+
+
+Severity Reasoning:
+
+The presence of suicidal thoughts indicates significant distress, but the individual expresses a desire to change and does not currently want to die, suggesting that while there are severe symptoms, there is also some level of hope and intention to improve.

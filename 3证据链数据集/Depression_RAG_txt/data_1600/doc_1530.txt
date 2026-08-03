@@ -1,0 +1,27 @@
+====================
+Post ID: 2171
+Label: mild
+====================
+
+
+Original Text:
+
+Now like I said, I am working hard to try and get a better job while balancing school (the good grades I've gotten in the past year and a half seem to be only things I have going for me right now. That and martial arts) and at the same time, I'm considering asking for another shift at my current job as an absolute last resort. But this anger and feeling like a loser is really something I need help dealing with. Tl;dr: My car died once and for all a few months back and my job sucks. And even though I'm working hard to improve the situation, I feel angry and I feel a like a loser.
+
+
+
+PHQ-9 Evidence:
+
+Feeling angry and feeling like a loser.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anger and self-deprecation, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness, sleep disturbances, or self-harm thoughts.

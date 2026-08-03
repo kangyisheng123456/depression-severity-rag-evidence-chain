@@ -1,0 +1,27 @@
+Post ID: 268
+
+Label: mild
+
+Original Text:
+
+I had no insurance but got expensive tests run to confirm that I was not having seizures. When that therapist suggested crystal healing I left and went to another one. After over six different therapists/psychiatrists I have received yet another diagnosis of PTSD, schizophrenia with mania, anxiety disorder, and depression. The meds are not working and I live in a small town where my mental health access has been exhausted. The last therapist told me after one visit that they "aren't really equipped to deal with people like you (me)."
+
+PHQ-9 Evidence:
+
+The text mentions depression, anxiety disorder, and feelings of being inadequately supported by mental health professionals, which may indicate some level of depressive symptoms.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Depression is mentioned as a diagnosis.', '3': 'Not explicitly mentioned.', '4': 'Implied through the mention of ineffective medication and mental health struggles.', '5': 'Not explicitly mentioned.', '6': 'Implied through feelings of inadequacy and being misunderstood by therapists.', '7': 'Not explicitly mentioned.', '8': 'Not explicitly mentioned.', '9': 'Not explicitly mentioned.'}
+
+Severity Reasoning:
+
+The individual expresses ongoing struggles with depression and anxiety, indicating some level of distress, but does not report severe symptoms such as persistent suicidal thoughts or significant functional impairment.
+
+Classification Rationale:
+
+Given the mention of depression and anxiety, along with the context of feeling unsupported, the symptoms align with a mild classification rather than moderate or severe.
+
+Intervention Strategy:
+
+Consider exploring alternative therapy options, support groups, or community resources for mental health. Medication review with a psychiatrist may also be beneficial.

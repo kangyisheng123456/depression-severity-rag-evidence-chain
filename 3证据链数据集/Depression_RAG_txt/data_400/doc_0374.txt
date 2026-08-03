@@ -1,0 +1,27 @@
+====================
+Post ID: 586
+Label: moderate
+====================
+
+
+Original Text:
+
+But it happened. I literally had to take breathing exercise thingys because I felt like I was gonna pass out, my heart was racing. Now not all notifications scare me, like here, I won't really be too concerned. But still. I think the root of the problem is the sheer anonymity of when it alerts you a notification.
+
+
+
+PHQ-9 Evidence:
+
+I literally had to take breathing exercise thingys because I felt like I was gonna pass out, my heart was racing.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing significant anxiety symptoms, such as a racing heart and feeling faint, which can be associated with moderate depressive symptoms.

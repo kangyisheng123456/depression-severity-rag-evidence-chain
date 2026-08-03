@@ -1,0 +1,27 @@
+====================
+Post ID: 373
+Label: minimum
+====================
+
+
+Original Text:
+
+My tourist visa ends November. Part of me wants to wait shit out until my green card gets here and then leave him. The other part of me wants to walk to my nearest lawyer so that I can hand him divorce papers, and demand money to send me and my dog back home. He said If I am wanting to go home, I should pay him back from my credit card the $2000 for immigration paperwork and $600 lump sum CrossFit membership he paid for me. What to do...
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of conflict and distress regarding a relationship and immigration status, but does not explicitly mention symptoms such as low mood, lack of interest, or energy levels that would indicate depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not present', '2': 'Not present', '3': 'Not present', '4': 'Not present', '5': 'Not present', '6': 'Not present', '7': 'Not present', '8': 'Not present', '9': 'Not present'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9 items. The individual expresses a dilemma and feelings of frustration but does not indicate persistent sadness or other depressive symptoms.

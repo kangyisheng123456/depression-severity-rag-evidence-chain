@@ -1,0 +1,27 @@
+====================
+Post ID: 968
+Label: minimum
+====================
+
+
+Original Text:
+
+My boyfriend and I are out of options, night has fallen and we have no place to stay for the night. We're terrified beyond all reason. Neither of us has been this bad off before, and all nearby shelters have closed their doors for the night. All we have are two suitcases with our clothes and our phones. Where do we sleep in the city?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of fear and being terrified due to a lack of shelter, but does not indicate persistent depressive symptoms or other PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by fear and desperation).
+
+
+
+Severity Reasoning:
+
+The expression of fear and desperation does not indicate a sustained depressive state or the presence of multiple depressive symptoms over the past two weeks.

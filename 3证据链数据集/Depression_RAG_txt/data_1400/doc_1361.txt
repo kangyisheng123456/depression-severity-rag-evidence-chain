@@ -1,0 +1,27 @@
+====================
+Post ID: 1945
+Label: minimum
+====================
+
+
+Original Text:
+
+I applied for disability, but was rejected. They said that although I will have great difficulty finding work, with adequate job training I could provide for myself. I agree with that. (I can't be around loud noises, bright or black lights, or strong smells. There are other restrictions but those are the main entry level position killers.)
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses difficulty finding work due to restrictions related to loud noises, bright or black lights, and strong smells.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms as defined by the PHQ-9 items. The individual acknowledges their difficulties but does not express feelings of sadness, hopelessness, or other symptoms associated with depression.

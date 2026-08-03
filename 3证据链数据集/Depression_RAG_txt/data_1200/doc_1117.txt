@@ -1,0 +1,27 @@
+====================
+Post ID: 1606
+Label: minimum
+====================
+
+
+Original Text:
+
+And I hated him too. I had dreams of him stabbing me in the chest. Eventually I went to my mum, essentially I wanted out, him or me, like a stroppy teenager, and I made her tell me what was going on. He'd been making death threats, this time, and the last time too. He'd kill us all because we'd held him back.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions dreams of being stabbed and death threats, indicating thoughts of self-harm and fear for safety, but does not provide evidence of depressive symptoms such as loss of interest, sadness, or energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of thoughts related to self-harm is significant; however, the overall context does not indicate a sustained pattern of depressive symptoms as defined by the PHQ-9.

@@ -1,0 +1,27 @@
+====================
+Post ID: 405
+Label: mild
+====================
+
+
+Original Text:
+
+It's heartbreaking to watch him get up at night to cry. I suggested therapy but he's not in favour of it. I think his father passing has also altered his reactions, which are out of whack now. I was sick last week and was not in town - he let a couple of dishes fester in the sink, and I discovered when I got back that there was fungus on it. (i.e.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates emotional distress related to the individual crying at night and having altered reactions after the passing of his father. There is also mention of neglecting household tasks, which may suggest low energy or motivation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by neglecting household tasks).', '2': 'Feeling down, depressed, or hopeless (implied by crying and emotional distress).', '4': 'Feeling tired or having little energy (implied by neglecting household tasks).'}
+
+
+
+Severity Reasoning:
+
+The symptoms identified suggest mild depressive symptoms, as they indicate some emotional distress and low motivation but do not reflect a more severe level of impairment or additional symptoms.

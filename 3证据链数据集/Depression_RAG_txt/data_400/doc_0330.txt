@@ -1,0 +1,27 @@
+====================
+Post ID: 521
+Label: severe
+====================
+
+
+Original Text:
+
+Should I just go ahead and get help? Am I worried about nothing? Is there a way to lose the worst bits of anxiety while keeping the bits that are perhaps somewhat helpful? Or have I got this all wrong and it's not anxiety (but perhaps something else) that makes me productive, etc? Or should I just accept all the awesome things in my life as a totally worthwhile price for feeling worried?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses significant worry and anxiety, indicating a struggle with mental health. The individual questions their feelings and the impact of anxiety on their productivity, suggesting a level of distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses deep concern about their mental state and the impact of anxiety, which aligns with severe depressive symptoms. The questioning of their worth and the potential for self-harm indicates a high level of distress.

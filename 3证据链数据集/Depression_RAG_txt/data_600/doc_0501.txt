@@ -1,0 +1,27 @@
+====================
+Post ID: 757
+Label: moderate
+====================
+
+
+Original Text:
+
+Especially always being tired which just adds to the anxiety. I'm having some trouble falling asleep atm (and staying asleep which is even worse) and thought that maybe typing my thoughts out would help relax my mind and help me see my problems from a different perspective. I know things will get better, because they always do, but its still difficult to deal with the anxiety. I meditate regularly, but if anyone has any other suggestions in dealing with anxiety during bed time I would greatly appreciate it. Thanks (:
+
+
+
+PHQ-9 Evidence:
+
+trouble falling asleep, trouble staying asleep, feeling tired
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'trouble falling or staying asleep, sleeping too much, or waking too early', '4': 'feeling tired or having little energy'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant issues with sleep and persistent tiredness, which are indicative of moderate depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 359
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm afraid that maybe they aren't true and I'm demonizing him in my memory because having a villain that did horrible things to me is just easier to digest than the complicated truth. The worst thing is, I can't bring myself to talk to anybody. I always felt like I wasn't bad enough to need a doctor. I felt like I could get through it on my own. Even now, its hard for me to open up to my fiance about these things.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of fear and difficulty in opening up to others, indicating a struggle with emotional expression and connection, but does not report specific depressive symptoms such as persistent sadness, loss of interest, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied feelings of fear and difficulty in processing emotions, but not explicitly stated as feeling down or hopeless.', '3': 'Not mentioned', '4': 'Implied feelings of being overwhelmed but not explicitly stated as feeling tired or having little energy.', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Difficulty in opening up to others suggests trouble concentrating on emotional issues, but not explicitly stated.', '8': 'Not mentioned', '9': 'No thoughts of self-harm or death mentioned.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms that would warrant a higher classification. The individual expresses some emotional struggle but does not report the frequency or intensity of symptoms that align with mild, moderate, or severe depression.

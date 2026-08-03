@@ -1,0 +1,27 @@
+====================
+Post ID: 1369
+Label: severe
+====================
+
+
+Original Text:
+
+Someone else’s suffering ensued. I feel immense sadness and guilt now. I am confronted by the memories and the recognition that to this day the experience became part of who I am. It made me stronger, as facing fear and trauma can do. But I also internalized a sense of profoud fear and vulnerability.
+
+
+
+PHQ-9 Evidence:
+
+immense sadness and guilt, internalized a sense of profound fear and vulnerability
+
+
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless; 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down; 4. Feeling tired or having little energy (implied by the mention of fear and vulnerability)
+
+
+
+Severity Reasoning:
+
+The presence of immense sadness and guilt, along with feelings of profound fear and vulnerability, indicates significant emotional distress, aligning with severe depressive symptoms.

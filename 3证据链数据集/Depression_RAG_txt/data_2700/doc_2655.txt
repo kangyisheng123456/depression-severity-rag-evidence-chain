@@ -1,0 +1,27 @@
+====================
+Post ID: 2655
+Label: 
+====================
+
+
+Original Text:
+
+I literally have never been sick so much. Normally if I get sick at all it’s when allergy season comes, so like once a year. My hair is definitely falling out way more than it normally does. Has this happened to anyone? I know it’s almost over.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feeling sick frequently and experiencing hair loss, but does not indicate any depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the symptoms described do not align with the PHQ-9 criteria for depression.
+
+
+
+Severity Reasoning:
+
+The individual does not report any symptoms related to depression such as loss of interest, feeling down, or trouble sleeping, which are necessary for a higher severity classification.

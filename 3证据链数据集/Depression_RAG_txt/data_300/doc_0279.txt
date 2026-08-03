@@ -1,0 +1,27 @@
+====================
+Post ID: 428
+Label: minimum
+====================
+
+
+Original Text:
+
+She starts to cry and apologize as well as tell me that it was all her fault regardless how many times I try to convince her otherwise. As her boyfriend it's extremely painful to watch. On our ride home from the store today she had another breakdown that lasted until we got into the house. However that's when things took a turn for the worse. She had an extremely severe panic attack.
+
+
+
+PHQ-9 Evidence:
+
+The text describes crying, apologizing, and feelings of fault, which may indicate feelings of worthlessness or guilt. The mention of a severe panic attack suggests significant distress but does not provide a complete picture of depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': "Feeling bad about yourself, feeling like a failure (implied by apologizing and feeling it's her fault)", '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': "Feeling bad about yourself (implied by apologizing and feeling it's her fault)", '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Severe panic attack (not directly related to self-harm or death but indicates distress)'}
+
+
+
+Severity Reasoning:
+
+The known severity label is 'minimum' because while there are indications of distress and feelings of worthlessness, there is no comprehensive evidence of depressive symptoms across the full range of PHQ-9 items. The panic attack, while severe, does not equate to a depressive episode.

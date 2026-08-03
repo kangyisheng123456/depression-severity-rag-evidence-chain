@@ -1,0 +1,27 @@
+====================
+Post ID: 1926
+Label: moderate
+====================
+
+
+Original Text:
+
+Hi, I will not have a home in a few weeks . I'm living with an abusive, drug addict roommate whom has constantly stolen from me. I have asked cops etc to help and I'm told restraining order. Well, I figure I'm just going to leave when away from me. I'm mentally and physically exhausted, but I know I cannot endure this.
+
+
+
+PHQ-9 Evidence:
+
+mentally and physically exhausted
+
+
+
+PHQ-9 Symptom Mapping:
+
+4. Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of mental and physical exhaustion, which indicates a significant level of distress. This aligns with moderate depressive symptoms as they are experiencing ongoing stress from their living situation.

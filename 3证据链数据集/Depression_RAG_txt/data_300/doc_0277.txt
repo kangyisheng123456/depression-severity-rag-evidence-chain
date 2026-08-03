@@ -1,0 +1,27 @@
+====================
+Post ID: 379
+Label: minimum
+====================
+
+
+Original Text:
+
+But I just can’t do what I need to do because I am terrified that I am doing the “wrong” thing, regardless of what decision I make. But the current situation (doing nothing) is extremely detrimental as well. I feel like a total loser and I am deeply ashamed of this anxiety, though I know that it is nothing to be ashamed of. I’m confident in so many areas of my life, but anxiety targets me and I become immovable. This is one of those times.
+
+
+
+PHQ-9 Evidence:
+
+Feel like a total loser, deeply ashamed, immovable due to anxiety.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of shame and self-criticism, which align with mild depressive symptoms. However, there is no clear indication of persistent low mood or significant impairment in daily functioning.

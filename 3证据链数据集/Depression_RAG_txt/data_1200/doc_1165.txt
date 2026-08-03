@@ -1,0 +1,27 @@
+====================
+Post ID: 1668
+Label: minimum
+====================
+
+
+Original Text:
+
+I've been struggling to work/be employed ever since my first job gave me anxiety 6 years ago but I feel like only now I've finally cracked it. In December I managed to work on a contract full time in an office for 6 weeks with only 1 massive panic attack. But now, I'm about to have 3 part time jobs. They're not the sort of jobs I would love to have \(I kind of want a job where I can talk to other people in the workplace\) but I found that social media/community manager gigs are so flexible and are working at home jobs. So I stay anxiety free by setting my own hours and being in control, and I make more money than I would have if I worked at a cafe or at a restaurant.
+
+
+
+PHQ-9 Evidence:
+
+struggling to work/be employed, anxiety, 1 massive panic attack, anxiety free by setting my own hours and being in control
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by struggling with anxiety)', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (not mentioned)', '4': 'Feeling tired or having little energy (not mentioned)', '5': 'Poor appetite or overeating (not mentioned)', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (not mentioned)', '7': 'Trouble concentrating on things, such as reading or watching television (not mentioned)', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (not mentioned)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not mentioned)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses some anxiety related to work but does not report significant depressive symptoms or functional impairment. The mention of managing anxiety and finding flexible work suggests a level of coping and control.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2258
+Label: 
+====================
+
+
+Original Text:
+
+**We strongly emphasize that some of the images included are extremely graphic suicide-related images. Some people may feel that these images are very disturbing and may find them to be triggering. ** 2. All information collected will be kept anonymous.
+
+
+
+PHQ-9 Evidence:
+
+Some people may feel that these images are very disturbing and may find them to be triggering.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The mention of graphic suicide-related images and the potential for them to be triggering indicates a concern related to self-harm or suicidal thoughts, which is a significant safety signal.

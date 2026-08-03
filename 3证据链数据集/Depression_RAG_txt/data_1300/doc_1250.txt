@@ -1,0 +1,27 @@
+====================
+Post ID: 1793
+Label: minimum
+====================
+
+
+Original Text:
+
+Accounts incredibly overdue. A life entirely unattended to, without organization or care. Chaos. I knew none of this. The man he presented to me was one of principle (honesty, loyalty, your word is your bond, etc), always ready to protect and serve in whatever way necessary.
+
+
+
+PHQ-9 Evidence:
+
+A life entirely unattended to, without organization or care. Chaos.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The text indicates a lack of organization and care, which may suggest feelings of being overwhelmed or fatigued, but does not provide evidence of more severe depressive symptoms.

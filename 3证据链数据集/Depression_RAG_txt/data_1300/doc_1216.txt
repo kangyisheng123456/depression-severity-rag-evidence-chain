@@ -1,0 +1,27 @@
+====================
+Post ID: 1742
+Label: severe
+====================
+
+
+Original Text:
+
+I feel like I have the worst luck with everything, but maybe that's just bias. I feel like life has dealt me a short hand and I feel so guilty saying this because there are people out there with lives far worse than mine. Walking is painful, talking is painful, I don't know what to do. I just want everything to end. I just want to rest and not have to struggle.
+
+
+
+PHQ-9 Evidence:
+
+I just want everything to end. I just want to rest and not have to struggle.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The expression of wanting everything to end indicates a significant level of distress and potential suicidal ideation, which aligns with severe depression.

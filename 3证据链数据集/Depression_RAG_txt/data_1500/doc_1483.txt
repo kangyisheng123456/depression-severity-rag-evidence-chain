@@ -1,0 +1,27 @@
+====================
+Post ID: 2108
+Label: mild
+====================
+
+
+Original Text:
+
+Just realised in my greatest moment of need, no one could be there for me despite me seeking it out and reaching out first. These are 'friends' Ive talked to about issues before. My heart is beyond broken to find myself at once again a second round of realisation that I have no friends to be there for me. People have stuff to get on in their lives and cannot always be there for me. I get it.
+
+
+
+PHQ-9 Evidence:
+
+Feeling down, depressed, or hopeless. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of heartbreak and disappointment in their social support system, indicating a sense of hopelessness and self-worth issues, which aligns with mild depressive symptoms.

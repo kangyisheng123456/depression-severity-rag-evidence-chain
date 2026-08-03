@@ -1,0 +1,27 @@
+====================
+Post ID: 1501
+Label: severe
+====================
+
+
+Original Text:
+
+I had suicidal thoughts while working at the island. I had to cut it short and come back home. I was too sad to continue. Eddy and I reunited, and I assumed we were back together since it seemed so. When he got drunk he would literally switch back and forth to being happy and giggly to wanting to die and hating himself.
+
+
+
+PHQ-9 Evidence:
+
+I had suicidal thoughts while working at the island. I was too sad to continue. Eddy and I reunited, and I assumed we were back together since it seemed so. When he got drunk he would literally switch back and forth to being happy and giggly to wanting to die and hating himself.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of suicidal thoughts and feelings of extreme sadness indicates severe depressive symptoms.

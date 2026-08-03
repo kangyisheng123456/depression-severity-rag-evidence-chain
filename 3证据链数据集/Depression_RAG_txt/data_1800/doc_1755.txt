@@ -1,0 +1,27 @@
+====================
+Post ID: 2482
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi! I live in an apartment block. There are 6 door entrances within a 5 meter proximity, so we can hear our neighbours slightly if they're very loud. I live next to an asian women I've never seen before. I don't know if she lives alone.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It describes a living situation without any mention of feelings of sadness, hopelessness, or other symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'.

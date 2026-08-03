@@ -1,0 +1,27 @@
+====================
+Post ID: 1340
+Label: mild
+====================
+
+
+Original Text:
+
+But it's been 2 monthsalready this time. We didn't speak for Christmas or new year. I'm lonely, sad, angry at the situation (not angry at him!) and the worst part is not being able to talk or even know what's going on. We didn't fight before this so he's not angry at me.
+
+
+
+PHQ-9 Evidence:
+
+lonely, sad, angry at the situation
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (implied by feeling lonely and sad) 2. Feeling down, depressed, or hopeless. (explicitly stated as sad) 4. Feeling tired or having little energy. (implied by sadness) 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless. (implied by feeling angry at the situation)
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of loneliness and sadness, which are indicative of mild depressive symptoms. The anger directed at the situation, rather than at a person, suggests frustration rather than severe emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 197
+Label: mild
+====================
+
+
+Original Text:
+
+As a result I had a total burn out. Many months ago the situation with my abuser came up between this friend and I. I explained some stuff but she said it was too overwhelming for her to hear so I never brought it up again. My response to her saying I do nothing was just explaining that I don’t tell people why I’m in this situation because it scares people. It’s often retraumatizing when I tell people and their reaction is either to get scared and shut me down or not believe me at all. Her response was that a lot of people have f’d up things they have to deal with but they still have to do stuff.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of burnout, overwhelming situations, and the impact of trauma on social interactions, which may suggest low energy and difficulty in engaging with others.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of burnout and difficulty in social situations, which aligns with mild depressive symptoms. The mention of feeling overwhelmed and the impact of trauma suggests some level of distress, but does not indicate more severe symptoms.

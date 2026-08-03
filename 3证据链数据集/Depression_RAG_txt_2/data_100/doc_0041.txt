@@ -1,0 +1,27 @@
+Post ID: 1619
+
+Label: severe
+
+Original Text:
+
+To make a long story short I suffer from anxiety, depression and PTSD due to past abuse since I was pretty young and recently had to move back home due to a traumatic event/mental health making it hard for me to survive on my own. This has made it very hard for me to be able to work/make money and support myself so my mother (being the kind woman she is) has helped out in feeding me but we're both low on food now and I feel horribly guilty and responsible. I'm trying every option I have out of desperation (this and a few other subreddits) and in the process of applying for assistance. Until then things are gonna be rough. If anyone can help out in ANY way I will really appreciate it.
+
+PHQ-9 Evidence:
+
+suffer from anxiety, depression and PTSD due to past abuse, hard for me to survive on my own, feel horribly guilty and responsible, things are gonna be rough
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of depression, guilt, and hopelessness, which are indicative of severe depressive symptoms. The mention of PTSD and the impact on their ability to function further supports this classification.
+
+Classification Rationale:
+
+The presence of multiple symptoms related to depression and the significant impact on daily functioning suggest a severe level of distress.
+
+Intervention Strategy:
+
+Encourage seeking professional help, exploring support groups, and applying for mental health resources and assistance.

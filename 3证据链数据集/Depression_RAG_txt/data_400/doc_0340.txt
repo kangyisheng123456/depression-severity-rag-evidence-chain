@@ -1,0 +1,27 @@
+====================
+Post ID: 542
+Label: minimum
+====================
+
+
+Original Text:
+
+I honestly thought it might be similar to calling tech support, getting escalated to a manager, then actually getting results. I thought they might have resources I haven't had/didn't know about yet. They didn't, they called the police and filed a false claim (I was standing on top of a parking garage ready to jump - not true). Police came, spoke with me, decided I needed to go to the hospital against my will. I tried to reason and explain most of my depression and anxiety was financially related and this would make it worse.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of depression and anxiety related to financial issues, as well as a situation where the individual felt overwhelmed enough to consider jumping from a parking garage, indicating a significant level of distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of depression and anxiety, and there is a mention of a crisis situation that suggests significant distress. However, the overall context does not provide a clear indication of persistent depressive symptoms over the past two weeks, which is necessary for a higher classification.

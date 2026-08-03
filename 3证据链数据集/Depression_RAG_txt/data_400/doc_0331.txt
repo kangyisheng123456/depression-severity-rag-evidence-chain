@@ -1,0 +1,27 @@
+====================
+Post ID: 519
+Label: moderate
+====================
+
+
+Original Text:
+
+I drove the 10 minutes home with my fiance on the phone helping me count my breathing. I got home and collapsed. I couldn't breathe. My neck and chest hurt. I was hysterical.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes feeling hysterical, experiencing difficulty breathing, and physical discomfort in the neck and chest, which may indicate significant emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by emotional distress)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by collapsing)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself (implied by emotional distress)', '7': 'Trouble concentrating (implied by the need for assistance with breathing)', '8': 'Moving or speaking slowly (implied by collapsing)', '9': 'Thoughts of hurting yourself (not explicitly mentioned, but emotional distress could suggest risk)'}
+
+
+
+Severity Reasoning:
+
+The description of feeling hysterical and collapsing indicates a significant level of distress, which aligns with moderate depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2056
+Label: 
+====================
+
+
+Original Text:
+
+I began to see a therapist and started taking some medication for my mood. I was really trying to improve myself. The first medication I tried, I now believe, made things like social anxiety worse. I recently found a medication (Zoloft) that has changed my life. I had been exercising, going out of my way to connect with old friends who I like in an effort to curb the isolation etc.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions seeing a therapist, taking medication for mood, and making efforts to connect with friends to curb isolation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual is actively seeking help through therapy and medication, and is taking positive steps to improve their social connections, indicating a lack of significant depressive symptoms.

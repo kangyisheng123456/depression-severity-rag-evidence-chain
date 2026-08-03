@@ -1,0 +1,27 @@
+====================
+Post ID: 2793
+Label: 
+====================
+
+
+Original Text:
+
+She went through a very rough patch about a year ago and her mental health was clearly affected, she was living out of her car, she had left an abusive bf and then she had a crash in her car. For some reason she decided to go to Romania for treatment. I only heard from her sporadically. Once she called me and let slip that she had been raped as well as hit, drugged, something about a court case, and whay sounded to me like a lot of paranoia about mafia and government. I put this down to ptsd from her abuse.
+
+
+
+PHQ-9 Evidence:
+
+She went through a very rough patch about a year ago and her mental health was clearly affected, she was living out of her car, she had left an abusive bf and then she had a crash in her car. I only heard from her sporadically. Once she called me and let slip that she had been raped as well as hit, drugged, something about a court case, and whay sounded to me like a lot of paranoia about mafia and government.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things - not explicitly mentioned.', '2': "Feeling down, depressed, or hopeless - implied through 'very rough patch' and 'mental health was clearly affected'.", '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early - not explicitly mentioned.', '4': 'Feeling tired or having little energy - not explicitly mentioned.', '5': 'Poor appetite or overeating - not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down - not explicitly mentioned.', '7': 'Trouble concentrating on things, such as reading or watching television - not explicitly mentioned.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless - not explicitly mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way - not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The text indicates that the individual experienced significant distress and trauma, but does not provide evidence of persistent depressive symptoms that would meet the criteria for mild or higher severity. The mention of a 'rough patch' and sporadic communication does not equate to a consistent pattern of depressive symptoms.

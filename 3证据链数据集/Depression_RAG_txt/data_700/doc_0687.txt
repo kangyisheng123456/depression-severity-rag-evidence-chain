@@ -1,0 +1,27 @@
+====================
+Post ID: 1008
+Label: minimum
+====================
+
+
+Original Text:
+
+I have had a rough few months. A few years ago I was diagnosed with ptsd after being the victim of a violent robbery. It caused a few panic attacks followed by a day or two of ultra high anxiety, but would always subside. The last 2.5 months in this order I have dealt with the following things: 1.
+
+
+
+PHQ-9 Evidence:
+
+I have had a rough few months. A few years ago I was diagnosed with ptsd after being the victim of a violent robbery. It caused a few panic attacks followed by a day or two of ultra high anxiety, but would always subside.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Not explicitly mentioned', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Panic attacks and anxiety could imply distress but do not meet criteria for self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The text indicates experiencing panic attacks and high anxiety, but does not provide evidence of persistent depressive symptoms as outlined in the PHQ-9 items.

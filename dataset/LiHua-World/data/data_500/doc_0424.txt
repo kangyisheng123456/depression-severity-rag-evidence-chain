@@ -1,0 +1,27 @@
+Post ID: 2821
+
+Label: mild
+
+Original Text:
+
+I once went to the hospital and needed hand surgery so I messaged her when I found out and said “hey mom I’m in the hospital I’m having surgery tonight thought I would let you know.” She never came to visit and she never even asked what kind of surgery it was. What do I do? I feel like I’m nothing but I burden and I just wanna disappear. I rebelled and did my own thing as a teenager because I was so hurt from what I had been through is it normal for her to hold it against me? She just sees me as the fuck up causing her annoyance.
+
+PHQ-9 Evidence:
+
+I feel like I’m nothing but a burden and I just wanna disappear.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and a desire to disappear, indicating depressive symptoms. However, the overall tone suggests these feelings may not be pervasive or severe enough to classify as moderate or severe.
+
+Classification Rationale:
+
+The presence of feelings of being a burden and wanting to disappear aligns with mild depressive symptoms, as the individual does not report a consistent pattern of severe symptoms across all PHQ-9 items.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from friends, family, or a mental health professional to discuss their feelings and explore coping strategies.

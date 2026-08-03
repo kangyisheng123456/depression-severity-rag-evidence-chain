@@ -1,0 +1,27 @@
+====================
+Post ID: 563
+Label: minimum
+====================
+
+
+Original Text:
+
+This weekend was terrible, and I guess I wanted to talk about it. Even before this I've been a bit detached and increasingly jumpy. Any sudden sounds or movements I don't expect make me jump. Sometimes I startle so hard I actually pull a shoulder muscle. This weekend though just was worse than usual...
+
+
+
+PHQ-9 Evidence:
+
+detached, increasingly jumpy, startled by sudden sounds or movements
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 1: Little interest or pleasure in doing things (detached); Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (increasingly jumpy)
+
+
+
+Severity Reasoning:
+
+The symptoms described indicate some level of emotional distress, but they do not meet the criteria for mild depressive symptoms as there is no mention of persistent sadness, low energy, or other significant depressive symptoms.

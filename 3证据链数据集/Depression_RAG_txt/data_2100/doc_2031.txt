@@ -1,0 +1,27 @@
+====================
+Post ID: 2022
+Label: 
+====================
+
+
+Original Text:
+
+I am called back as a few secondary characters in a play with plenty leads and these character have one line each and sometimes no lines at all so I’m basically ensemble again. To top that off I got called back as the same four characters that like 13 girls are going to compete for and one of them is a new girl in school that this was her first audition. I’m a bit jealous and I know I shouldn’t be but I’m not jealous that the new girl got in, it’s a mix of jealousy and disappointment and dissatisfaction in myself. Plus these two guys that I might have a slight crush on are called back for main characters that kiss the leads in the play so I’m a bit mad about that too. Sorry for ranting so much and I might sound like a bitch but I just need some place to rant and this felt like the best place for it since I’m so stressed and mad at myself about this.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of jealousy, disappointment, and dissatisfaction in oneself; feeling stressed and mad at oneself.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant feelings of jealousy and disappointment in themselves, which indicates a negative self-perception and emotional distress. The mention of feeling stressed and mad at oneself further supports the presence of moderate to severe depressive symptoms.

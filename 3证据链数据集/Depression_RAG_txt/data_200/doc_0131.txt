@@ -1,0 +1,27 @@
+====================
+Post ID: 211
+Label: minimum
+====================
+
+
+Original Text:
+
+Realistically, because of geographic lockdown, (needed) pay grade, etc, it's going to take a good year for me to switch. I need a way to maintain until I can get out. A couple of years ago, when it started getting bad, I coped by drinking a lot more and being a couch potato. But that's bad for me and my family, not working, so I've stopped. I went on a two week business trip.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions coping by drinking more and being a couch potato, which may indicate low energy and poor coping mechanisms, but does not provide evidence of significant depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Implied by being a couch potato', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual describes coping strategies rather than persistent depressive symptoms. There is no clear indication of significant distress or impairment.

@@ -1,0 +1,27 @@
+====================
+Post ID: 187
+Label: minimum
+====================
+
+
+Original Text:
+
+He said he'd take me to my mothers house if I just smoked a cigarette with him. I did, but he refused to take me still. I continued fighting his hold and he kept saying my name in a gentle voice and telling me to calm down, saying that he loved me and didn't know why I was freaking out, and kept saying, "you know you're not going to win. Go ahead, tire yourself out. You know you're not going anywhere."
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any of the nine PHQ-9 symptoms. It describes a situation involving conflict and emotional distress but does not provide evidence of depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 can be mapped to the text as it lacks specific references to the items listed in the PHQ-9.
+
+
+
+Severity Reasoning:
+
+The known severity label is 'minimum' because the text does not indicate the presence of any depressive symptoms as per the PHQ-9 criteria. There are no mentions of feelings of sadness, hopelessness, or other depressive symptoms.

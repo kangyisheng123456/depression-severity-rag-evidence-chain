@@ -1,0 +1,27 @@
+====================
+Post ID: 363
+Label: minimum
+====================
+
+
+Original Text:
+
+I might be homeless soon, I have about 500 dollars in my bank account and I NEED to get out of Massachusetts. I am going to be a college drop-out in my 3rd year due to family reason instead of academics. After a lot of research, I am contemplating between Wichita, Kansas and Columbus, Ohio. I really just want a minimum wage job where I can have a bed and private bathroom. Afterward I can get my life together and start taking programming jobs again.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention symptoms such as little interest or pleasure in doing things, feeling down, or trouble sleeping. It primarily discusses situational stressors and future plans.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses concerns about homelessness and dropping out of college, indicating stress and potential emotional distress, but does not report specific depressive symptoms as per the PHQ-9 criteria.

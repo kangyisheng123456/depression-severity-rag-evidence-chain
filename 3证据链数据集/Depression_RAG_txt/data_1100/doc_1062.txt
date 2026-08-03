@@ -1,0 +1,27 @@
+====================
+Post ID: 1537
+Label: minimum
+====================
+
+
+Original Text:
+
+How can I keep us protected? They have already been told they are unwelcome but the person we live with tried sneaking them in while we were sleeping. I have a child at home and need to keep him protected. We cannot leave, we don't have anywhere to go, nor the money to move at the moment. What are our options here?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses concern for safety and protection of a child, indicating stress and anxiety about the living situation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Feeling tired or having little energy (implied stress)', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of depressive symptoms as defined by the PHQ-9. The concerns expressed are related to situational stress rather than persistent depressive symptoms.

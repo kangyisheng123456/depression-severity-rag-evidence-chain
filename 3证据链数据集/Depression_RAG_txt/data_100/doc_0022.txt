@@ -1,0 +1,27 @@
+====================
+Post ID: 38
+Label: minimum
+====================
+
+
+Original Text:
+
+But now i want that to change. My need for paxil is in direct relations to panic attacks or aggression attacks as i refer to them sometimes. I tend to get agitated easily or snap at people if I feel panicky or if I am embarrassed or put in situations I do not like I get agitated to the point of being a dick and yelling a lot. Which my family ends up being on the wrong side of my temper tantrums, my panick attacks turn into agitation and defensiveness. Ha anyone else switched from paxil successfully or anyone with a similar situation using something different?
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of agitation, defensiveness, and panic attacks, but does not indicate persistent depressive symptoms such as low mood, lack of interest, or energy loss over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Agitation and defensiveness may suggest low energy but are not explicitly linked to fatigue or tiredness.', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Agitation and defensiveness could relate to moving or speaking unusually, but this is not clearly stated.', '9': 'No mention of self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a desire for change and discusses panic and agitation but does not report symptoms that align with moderate or severe depression. The absence of persistent low mood or loss of interest suggests minimal depressive symptoms.

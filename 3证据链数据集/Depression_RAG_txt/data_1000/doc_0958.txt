@@ -1,0 +1,27 @@
+====================
+Post ID: 1398
+Label: minimum
+====================
+
+
+Original Text:
+
+Today I logged on to my computer to have a few games with friends that I know. Before the games started I got into a discussion with a friend and a few points to take away from the conversation were: - People don't know how to react when I'm around because I'm overly sensitive. - People don't have the persistence to continue trying to help. - They don't feel like they can help so they've been avoiding me.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being overly sensitive and suggests that people are avoiding the individual due to their emotional state, but does not provide specific evidence of depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable as there are no clear indications of depressive symptoms from the PHQ-9 criteria in the provided text.

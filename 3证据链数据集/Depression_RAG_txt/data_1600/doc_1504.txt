@@ -1,0 +1,27 @@
+====================
+Post ID: 2135
+Label: mild
+====================
+
+
+Original Text:
+
+Hi everybody, I'm a 22 year old male who has had extreme depression and anxiety issues since I was 12 years old. I was also a competitive swimmer growing up and these issues started flaring up when I was moved into an age group with a very strict and demanding groups. 1.5 hour swimming sessions (4k yards) 6 days a week with a 30 minute dryland practice everyday or every other day, I believe. I had swam maybe one meet before getting placed into this group and was completely overwhelmed.
+
+
+
+PHQ-9 Evidence:
+
+Extreme depression and anxiety issues since age 12, feeling overwhelmed in a demanding swimming group.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things (implied by extreme depression), 2. Feeling down, depressed, or hopeless (explicitly stated as extreme depression), 4. Feeling tired or having little energy (implied by overwhelming feelings), 7. Trouble concentrating on things (implied by anxiety and feeling overwhelmed).
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing extreme depression and anxiety, which suggests the presence of depressive symptoms. However, the text does not provide specific frequency information for all nine items, limiting the ability to classify the severity strictly based on the PHQ-9 scoring system.

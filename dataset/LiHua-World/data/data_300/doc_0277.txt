@@ -1,0 +1,27 @@
+Post ID: 262
+
+Label: severe
+
+Original Text:
+
+But I don’t know why I get this feeling. What can I do to stop feeling this way? I want to focus on me and my things without having to think about her and what she’s doing all the time, so I can be less distracted and focused on my other priorities. TL;DR I want to focus on my priorities in life but I find myself getting wrapped up in my thoughts about what where, and what my girlfriend is doing.
+
+PHQ-9 Evidence:
+
+The individual expresses a feeling of being wrapped up in thoughts about their girlfriend, indicating potential rumination and difficulty concentrating on other priorities.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The text suggests significant emotional distress and difficulty focusing on personal priorities, which aligns with severe depressive symptoms.
+
+Classification Rationale:
+
+The presence of persistent negative thoughts and difficulty concentrating indicates a higher level of distress, warranting a classification of severe.
+
+Intervention Strategy:
+
+Consider seeking support from a mental health professional, engaging in mindfulness practices, and exploring cognitive-behavioral strategies to manage intrusive thoughts.

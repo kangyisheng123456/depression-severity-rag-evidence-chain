@@ -1,0 +1,27 @@
+====================
+Post ID: 1831
+Label: minimum
+====================
+
+
+Original Text:
+
+I have a vague fear that I get when I'm "alone", or when such a situation is coming up. I put it in quotes as it is really when my wife is not going to be around. This weekend my wife and oldest daughter went away early saturday got back mid day sunday. I was home with my youngest. I had some mild fear about it leading up to it.
+
+
+
+PHQ-9 Evidence:
+
+vague fear when alone, mild fear leading up to being home alone with youngest daughter
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Mild fear about being alone'}
+
+
+
+Severity Reasoning:
+
+The text indicates a mild fear related to being alone, but does not provide evidence of significant depressive symptoms as outlined in the PHQ-9.

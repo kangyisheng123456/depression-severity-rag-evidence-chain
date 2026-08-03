@@ -1,0 +1,27 @@
+====================
+Post ID: 2707
+Label: mild
+====================
+
+
+Original Text:
+
+I went to hang with friends for a movie night and it was wonderful. But damn, I felt really inferior. My friends are branching off and doing amazing things, and I feel I’m in the corner just trying to make it through the day, constantly dealing with chronic pain, low immunity, and PTSD. I’ve been doing a lot of therapy work around traumas I have experienced as a child, and that’s been good but also really hard. I’m just having a rough time tonight.
+
+
+
+PHQ-9 Evidence:
+
+I felt really inferior. I'm just having a rough time tonight.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of inferiority and having a rough time, which suggests some level of depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness, significant energy loss, or self-harm thoughts.

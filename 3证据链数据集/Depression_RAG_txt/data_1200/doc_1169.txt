@@ -1,0 +1,27 @@
+====================
+Post ID: 1678
+Label: minimum
+====================
+
+
+Original Text:
+
+I have a fear of fainting so I was like “what if I fainted from so much fear during this test” and next thing you know, worst panic attack of my life during the quiz and I failed it. We have the test the next week and same thing happens, but less intense. I got a D on it. Now I have a D in the class. I am TERIFFIED.
+
+
+
+PHQ-9 Evidence:
+
+Fear of fainting, panic attack during the quiz, feeling terrified about the test results.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Fear of fainting may relate to little interest or pleasure in doing things.', '2': 'Feeling terrified about the test results relates to feeling down, depressed, or hopeless.', '4': 'Panic attack may indicate feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant fear and anxiety related to performance, but there is no clear indication of persistent depressive symptoms over the past two weeks.

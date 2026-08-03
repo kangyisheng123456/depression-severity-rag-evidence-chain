@@ -1,0 +1,27 @@
+====================
+Post ID: 1180
+Label: minimum
+====================
+
+
+Original Text:
+
+The truth that sometimes there is nothing more you can do but mitigate the symptoms of your PTSD. That psychotherapy, DBT, CBT and all manner of psychological sciences have limits. That many people do not respond to treatment. That medication is not a cure-all. That scientists neither really understand what neurological mechanisms which cause PTSD, nor how the medications they use to treat it work.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses the limitations of treatments for PTSD and acknowledges that many people do not respond to treatment, but it does not explicitly mention any depressive symptoms or their frequency.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because the text does not provide evidence of any depressive symptoms as defined by the PHQ-9.

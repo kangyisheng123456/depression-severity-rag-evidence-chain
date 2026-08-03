@@ -1,0 +1,27 @@
+====================
+Post ID: 2384
+Label: 
+====================
+
+
+Original Text:
+
+I really don't know what's wrong with me lately. It seems like every day I'm having some kind of meltdown and I don't know how to get back to normal. The other night I had a massive flashback, no idea what triggered it. It came out of nowhere. And for about two weeks now I feel constantly on the verge of an anxiety attack.
+
+
+
+PHQ-9 Evidence:
+
+I feel constantly on the verge of an anxiety attack.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Feeling on the verge of an anxiety attack'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being on the verge of an anxiety attack, which may indicate some level of distress, but does not provide evidence of more severe depressive symptoms.

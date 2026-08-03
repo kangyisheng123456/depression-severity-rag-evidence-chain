@@ -1,0 +1,27 @@
+====================
+Post ID: 1071
+Label: minimum
+====================
+
+
+Original Text:
+
+1) His career/financial stability (makes sense) 2) His family (logical) 3) Me/his friends (ok) 4) Being healthy/gym and cooking and sleep time (cool) 5) A hobby we have
+
+
+
+PHQ-9 Evidence:
+
+The text mentions various aspects of life that are important to the individual, such as career stability, family, friends, health, and hobbies, but does not indicate any depressive symptoms or feelings of sadness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression in the text supports a classification of minimum severity.

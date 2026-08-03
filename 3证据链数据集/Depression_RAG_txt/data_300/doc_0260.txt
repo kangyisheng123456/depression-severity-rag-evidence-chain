@@ -1,0 +1,27 @@
+====================
+Post ID: 397
+Label: severe
+====================
+
+
+Original Text:
+
+I go from living happily, almost as if that part of my life didn't happen, to being floored by pain. I feel guilty to myself for how strong the reactions are so many years later. I feel guilty to my partner who has to deal with it even though he's not the one who caused me this hurt. He's been nothing short of wonderful, but I'm scared my past will end up driving him away. I certainly wish I could get away from me sometimes.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of guilt, pain, and fear of driving away a partner, which suggests significant emotional distress. The mention of wishing to get away from oneself implies a deep level of discomfort and possibly self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by being floored by pain and guilt)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by emotional pain)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (guilt towards self and partner)', '7': 'Trouble concentrating on things (implied by emotional distress)', '8': 'Moving or speaking so slowly or being unusually fidgety (implied by emotional turmoil)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself (implied by wishing to get away from oneself)'}
+
+
+
+Severity Reasoning:
+
+The presence of significant emotional pain, guilt, and fear of impacting a relationship indicates severe distress. The implication of self-harm thoughts further supports this classification.

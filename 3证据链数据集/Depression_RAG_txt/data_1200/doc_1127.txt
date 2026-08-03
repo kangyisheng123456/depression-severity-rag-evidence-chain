@@ -1,0 +1,27 @@
+====================
+Post ID: 1625
+Label: minimum
+====================
+
+
+Original Text:
+
+He had issues of his own, being an alcoholic for one. These issues added to my anxiety. Him constantly at the bar sent my anxieties on overdrive. I still loved him though so I kept fighting. It wasn't enough though.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions anxiety related to the partner's alcoholism, but does not indicate any depressive symptoms such as loss of interest, feeling down, or other PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as no depressive symptoms are explicitly mentioned.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

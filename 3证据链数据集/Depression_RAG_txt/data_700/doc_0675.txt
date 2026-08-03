@@ -1,0 +1,27 @@
+====================
+Post ID: 999
+Label: minimum
+====================
+
+
+Original Text:
+
+It’s been 12 hours since it’s started and I genuinely can’t get it to stop. It’s been so bad that my tongue is actually really starting to hurt. Has this happened to anyone else before? ? I hope I explained that clearly enough but if you need more descriptions, let me know and I can try to explain it better.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms as defined by the PHQ-9. It discusses physical discomfort (tongue pain) but does not mention any of the nine specific symptoms related to depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are applicable based on the provided text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'. There are no indications of interest or pleasure loss, feelings of hopelessness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.

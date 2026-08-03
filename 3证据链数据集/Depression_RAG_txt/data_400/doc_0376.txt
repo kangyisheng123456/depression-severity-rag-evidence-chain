@@ -1,0 +1,27 @@
+====================
+Post ID: 574
+Label: minimum
+====================
+
+
+Original Text:
+
+Rarely, I forget about the symptoms. Rarely, they don't bother me, but they still are occurring always. I have seen two different doctors about this. They ruled out a few things and suggested that it was purely anxiety and that I go on an SSRI. I have not gone on an SSRI yet, however I am planning to do so ASAP.
+
+
+
+PHQ-9 Evidence:
+
+Rarely, I forget about the symptoms. Rarely, they don't bother me, but they still are occurring always.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports that symptoms occur but are not bothersome, indicating minimal impact on daily functioning.

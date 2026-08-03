@@ -1,0 +1,27 @@
+====================
+Post ID: 2512
+Label: minimum
+====================
+
+
+Original Text:
+
+They’re out of town. I live in a pretty safe neighborhood, so I left the door unlocked for 30 minutes while I went on a run earlier. I always do that. Now I’m wishing I didn’t. Called two of my friends, but it’s late and they’re asleep.
+
+
+
+PHQ-9 Evidence:
+
+Wishing I didn't leave the door unlocked, feeling anxious about safety.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied anxiety about safety).
+
+
+
+Severity Reasoning:
+
+The text indicates a moment of regret and anxiety, but does not provide evidence of persistent depressive symptoms or significant impairment.

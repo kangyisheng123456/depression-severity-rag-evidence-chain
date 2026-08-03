@@ -1,0 +1,27 @@
+====================
+Post ID: 2759
+Label: minimum
+====================
+
+
+Original Text:
+
+Sometimes it goes into an actual panic attack, but not too often. My husband has recently banned me from going anywhere alone unless absolutely necessary (like to work). Is this something a service dog would be helpful for? Or does it have to be a lot worse than that? Sorry if it's a weird question, it's just something I've been thinking about.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions experiencing panic attacks occasionally, but does not indicate persistent depressive symptoms or significant impairment in daily functioning.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by the mention of panic attacks), Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by the mention of panic attacks).
+
+
+
+Severity Reasoning:
+
+The evidence suggests occasional panic attacks but does not provide sufficient information to indicate the presence of depressive symptoms that would warrant a higher classification. The symptoms described do not reflect a consistent pattern of depression.

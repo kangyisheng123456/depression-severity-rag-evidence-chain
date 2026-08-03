@@ -1,0 +1,27 @@
+====================
+Post ID: 1832
+Label: minimum
+====================
+
+
+Original Text:
+
+We've funnelled about 4k into saving our dog's life. As you can see- we haven't gotten that in donations, but what we've gotten has really saved our asses. I found out my dog had a 'treatable' disease right after graduating from college. The college debt was already a burden, and after my partner got laid off- the panic set in that we would have to put my best friend down. He's too young for this, and has been too good to us.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of panic and stress related to financial burdens and the health of a pet, but does not provide evidence of persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied panic and stress), Item 4: Feeling tired or having little energy (implied by the burden of financial stress).
+
+
+
+Severity Reasoning:
+
+The text reflects situational stress and concern rather than persistent depressive symptoms. The individual expresses worry about their dog's health and financial situation but does not indicate ongoing feelings of depression or hopelessness.

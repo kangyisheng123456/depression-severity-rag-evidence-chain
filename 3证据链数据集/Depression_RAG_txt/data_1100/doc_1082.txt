@@ -1,0 +1,27 @@
+====================
+Post ID: 1562
+Label: minimum
+====================
+
+
+Original Text:
+
+However, I am resistant on it right now because I am thinking there is no point. I would rather stay here for the last few days then go because at least for now I have a place. Once I get out of here and the hospital, though, I am unsure of where to go. What should I do? I live in Washington D.C. so there seems to be a lot of facilities and help here.
+
+
+
+PHQ-9 Evidence:
+
+Thinking there is no point to staying, expressing uncertainty about the future after leaving the hospital.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and uncertainty about the future, which are indicative of depressive symptoms. However, there is no indication of frequency or severity that would classify these symptoms as moderate or severe.

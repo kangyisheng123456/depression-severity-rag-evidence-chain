@@ -1,0 +1,27 @@
+====================
+Post ID: 256
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello I am having a massive anxiety attack over feeling nauseated. I hate the stomach flu it's a phobia of mine. Even meds don't take my anxiety away completely and they don't even help a lot honestly celexa is just the only medication where I don't get side effects and sometimes not even my clognezapan kicks in when I'm having panic attacks. I am at work and I cannot focus at all. I'm so scared I hate nausea I hate it.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of anxiety and panic, particularly related to nausea, but does not explicitly mention depressive symptoms such as low mood, lack of interest, or energy loss. The individual is experiencing anxiety attacks and difficulty focusing, which are not directly linked to the PHQ-9 items related to depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Trouble concentrating on things, such as reading or watching television.', '5': 'Not applicable', '6': 'Not applicable', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms that align with the PHQ-9 criteria. The focus is on anxiety and panic rather than depression, which is why the severity label of 'minimum' is appropriate.

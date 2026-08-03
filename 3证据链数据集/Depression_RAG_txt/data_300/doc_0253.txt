@@ -1,0 +1,27 @@
+====================
+Post ID: 391
+Label: severe
+====================
+
+
+Original Text:
+
+Except now, the boyfriend's taken up drinking as he did before and has fallen back into his verbal and physically abusive habits. I'm not willing to take this anymore and I honestly fear for my safety when he has these psychotic mood swings. I have nowhere to go, though. No family or friends in this area and honestly, the area my family does live in was a "living with druggies" situation I do not want to be forced back into. I don't know what to do.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates fear for safety due to the boyfriend's abusive behavior and psychotic mood swings, which suggests significant emotional distress and potential self-harm risk.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Fear for safety and emotional distress due to abusive behavior.', '3': 'Not explicitly mentioned.', '4': 'Feeling overwhelmed and distressed by the situation.', '5': 'Not explicitly mentioned.', '6': 'Feeling trapped with no support system.', '7': 'Not explicitly mentioned.', '8': "Describes the boyfriend's psychotic mood swings, indicating a sense of restlessness and instability.", '9': 'Fear for safety and mention of abusive behavior suggest thoughts of self-harm or death.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress and fear for their safety due to the abusive relationship, which aligns with severe depressive symptoms.

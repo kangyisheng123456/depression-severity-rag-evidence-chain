@@ -1,0 +1,27 @@
+====================
+Post ID: 2045
+Label: mild
+====================
+
+
+Original Text:
+
+I don't have any point, I'm just overwhelmed and want to give up. No one's going to read this long of a post anyway. I don't want to tell my therapist, I don't want to go to therapy. It feels artificial and contrived and uneven. When I google all this shit the internet is like "That's the ptsd talking."
+
+
+
+PHQ-9 Evidence:
+
+overwhelmed and want to give up
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'overwhelmed', '2': 'want to give up'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being overwhelmed and a desire to give up, which suggests mild depressive symptoms. However, there is no indication of more severe symptoms such as significant self-harm thoughts or persistent low mood.

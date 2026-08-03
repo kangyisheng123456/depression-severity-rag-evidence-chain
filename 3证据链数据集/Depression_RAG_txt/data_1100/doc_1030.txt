@@ -1,0 +1,27 @@
+====================
+Post ID: 1489
+Label: minimum
+====================
+
+
+Original Text:
+
+I never personally did anything beyond a "show me yours and I'll show you mine" type of thing where another kid and I would see how we "measured up", but it felt like those experiences had heavily sexual undertones for me - I don't know if that was me figuring things out or if my mind went there from what happened to me cousin. When I was about 13 I remember thinking to myself that it was crazy that so many of my peers knew what they wanted - I was just really, really confused. I said to myself "I don't know what I like or which team I go, and I bet that's because of what happened between me and my cousin. I'll figure it out when I'm older" and that was it. I did what a lot of other kids my age were doing - I hopped online and watched lots of porn.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses confusion about their sexual identity and experiences, but does not report feelings of depression, hopelessness, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not at all', '2': 'Not at all', '3': 'Not at all', '4': 'Not at all', '5': 'Not at all', '6': 'Not at all', '7': 'Not at all', '8': 'Not at all', '9': 'Not at all'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms such as sadness, lack of interest, or energy loss. The individual is reflecting on their experiences and confusion without expressing significant distress.

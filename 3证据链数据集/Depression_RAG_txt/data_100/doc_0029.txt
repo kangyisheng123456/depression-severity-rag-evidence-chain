@@ -1,0 +1,27 @@
+====================
+Post ID: 50
+Label: minimum
+====================
+
+
+Original Text:
+
+she asks me if i want tea and to watch tv with her. this all probably sounds so confusing but it’s mentally making me lose it. i cant do this anymore, i can’t balance school and my personal issues and family issues and her altogether. what do i do?? plz?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of being overwhelmed and unable to balance various aspects of life, indicating potential emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses confusion and a sense of being overwhelmed, but does not report specific depressive symptoms or frequency that would indicate a higher severity level.

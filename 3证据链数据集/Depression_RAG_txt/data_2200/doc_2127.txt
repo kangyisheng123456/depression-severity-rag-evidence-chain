@@ -1,0 +1,27 @@
+====================
+Post ID: 2119
+Label: 
+====================
+
+
+Original Text:
+
+But this incident has been troubling me for a couple of days now. I guess I am just sick and tired of my trauma interfering with my relationships. I feel bad for my boyfriend- he shouldn't have to put up with this stuff. I know he loves me and he is terribly worried. But I also feel bad for me.
+
+
+
+PHQ-9 Evidence:
+
+troubling me for a couple of days, sick and tired of my trauma interfering with my relationships, feel bad for my boyfriend, feel bad for me
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being troubled and tired due to trauma affecting relationships, along with feelings of guilt and self-blame, which align with mild depressive symptoms.

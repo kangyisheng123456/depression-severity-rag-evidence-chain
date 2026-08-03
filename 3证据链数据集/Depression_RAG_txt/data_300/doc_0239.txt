@@ -1,0 +1,27 @@
+====================
+Post ID: 372
+Label: minimum
+====================
+
+
+Original Text:
+
+My neighbors, a young gay couple, just had a very loud fight, with lots of objects being thrown around. I've heard shouting matches before, this was different. I wasn't quite sure how to handle it. We went and the door was open so we walked inside to make sure everyone was ok, and nobody was in the process of being killed so we left as we were asked to. There were no visible bruises.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation involving a loud fight between neighbors, but does not indicate any depressive symptoms such as sadness, loss of interest, or changes in sleep or appetite. There are no mentions of feeling down, hopeless, or having low energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports the classification of 'minimum' severity. The individual does not express feelings of depression or related symptoms.

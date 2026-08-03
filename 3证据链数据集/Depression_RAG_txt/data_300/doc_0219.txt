@@ -1,0 +1,27 @@
+====================
+Post ID: 352
+Label: minimum
+====================
+
+
+Original Text:
+
+Hardly any jobs there too. So maybe even the next town over is the only place age could find a job. I have a car, not very reliable car, at that. So she has a place to stay until she gets on her feet but no transportation. No licence to trek that 20 miles back and forth up and down the mountain even if she did get a job.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses concerns about job availability and transportation issues, indicating stress related to employment and mobility, but does not explicitly mention depressive symptoms such as sadness, hopelessness, or lack of interest.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. It discusses situational stressors rather than emotional or psychological symptoms.

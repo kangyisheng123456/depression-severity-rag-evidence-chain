@@ -1,0 +1,27 @@
+====================
+Post ID: 421
+Label: mild
+====================
+
+
+Original Text:
+
+Everytime, he gets mad he takes my phone or other items away from me and tells me he bought it so it's his. He's even broke my iPhone which I bought a long time ago. He doesn't give me money and if I want some, I need a good reason why. He works overnights which makes things very hard for me, because the Long island railroad barely runs during those times and even then I have a 2months old, where would the baby and I go overnight? I don't know what to do, but I'm tired of feeling trapped and helpless.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being trapped and helpless, which may indicate low mood and lack of control over their situation. There is also an implication of feeling tired, as they mention being 'tired of feeling trapped.'
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The text reflects feelings of helplessness and being trapped, which align with mild depressive symptoms. The individual does not report severe symptoms such as persistent sadness or thoughts of self-harm, which would indicate a higher severity.

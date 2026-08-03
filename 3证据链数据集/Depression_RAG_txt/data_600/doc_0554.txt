@@ -1,0 +1,27 @@
+====================
+Post ID: 829
+Label: minimum
+====================
+
+
+Original Text:
+
+Has anyone else tried exercising regularly to help with anxiety? It’s been quite a while since I exercised regularly, haven’t really done it since my anxiety started. I’ve been riding my bike every day for the last week or so and have noticed that it’s helped quite a bit. Haven’t had any panic attacks. Some very mild anxiety yesterday that passed within an hour or so, but that’s been about it.
+
+
+
+PHQ-9 Evidence:
+
+Some very mild anxiety yesterday that passed within an hour or so.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied mild anxiety).
+
+
+
+Severity Reasoning:
+
+The text indicates only very mild anxiety that was temporary and resolved quickly, suggesting minimal depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 838
+Label: minimum
+====================
+
+
+Original Text:
+
+My girlfriend has been under major strain since last year when took a new job, she has been depressed and has mood swings for half a year now. She has always been inverted and melancholy, but I feel that the new pressure has pushed it to the verge of disaster. I tried to talk to her, but she responded negatively and she had not done anything to help. In recent months she has said that I am depressed and need help. She told me that I had a symptom or another when she was actually symptomatic.
+
+
+
+PHQ-9 Evidence:
+
+My girlfriend has been under major strain since last year... she has been depressed and has mood swings for half a year now.
+
+
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless; 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+
+
+
+Severity Reasoning:
+
+The text indicates that the girlfriend has been experiencing depression and mood swings for an extended period, which suggests some level of depressive symptoms. However, there is no specific frequency information provided for the symptoms, making it difficult to classify the severity accurately.

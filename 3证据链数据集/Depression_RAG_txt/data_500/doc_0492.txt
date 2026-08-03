@@ -1,0 +1,27 @@
+====================
+Post ID: 747
+Label: minimum
+====================
+
+
+Original Text:
+
+And he said that he had some deep feelings for me. So I suggested meeting at another time without booze. In the morning I had a text from him apologising for being an asshole. I replied and said I didn't think that, but that I was a little overwhelmed. Since then I have not heard much from him, but I can't stop thinking about it.
+
+
+
+PHQ-9 Evidence:
+
+Feeling overwhelmed; persistent thoughts about the situation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 1: Little interest or pleasure in doing things (implied by feeling overwhelmed); Item 7: Trouble concentrating on things (implied by persistent thoughts).
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being overwhelmed and persistent thoughts, but does not provide evidence of significant depressive symptoms or functional impairment.

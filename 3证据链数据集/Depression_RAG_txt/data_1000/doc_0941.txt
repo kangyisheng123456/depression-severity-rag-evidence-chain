@@ -1,0 +1,27 @@
+====================
+Post ID: 1371
+Label: minimum
+====================
+
+
+Original Text:
+
+He constantly threaten to take our son and I’ll never see him again. Last night, I started a journal less about the abuse and more about my feelings on a day to day basis. This morning he hide my meds from me, after an hour I woke him and asked where they were. He cussed me out and told me he not to talk to him until 1pm. Last night, he forced me into our son’s room and as I was trying to escape he slapped my wrist in the door.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of distress and fear due to abusive behavior, but does not provide specific symptoms related to the PHQ-9 items such as little interest in activities, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or suicidal thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label of minimum is reasonable because the text does not indicate the presence of depressive symptoms as defined by the PHQ-9. While there are indications of distress due to an abusive situation, there are no specific symptoms that align with the PHQ-9 criteria.

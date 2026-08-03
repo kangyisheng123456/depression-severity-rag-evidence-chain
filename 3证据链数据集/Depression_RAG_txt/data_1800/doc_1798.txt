@@ -1,0 +1,27 @@
+====================
+Post ID: 2539
+Label: minimum
+====================
+
+
+Original Text:
+
+I’m an army reserve officer who has 6.5 years of service. I have a VA disability rating of 40% due to PTSD/Anxiety/depression and ringing in my ears from a tour in Afghanistan. I recently applied to go into the IRR and was turned down. I have been told that I’m not deployable due to my mental health, but I don’t think this was at all mentioned in my IRR packet. just moved for a job in DC and my old unit is now too far to travel to.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions having a VA disability rating of 40% due to PTSD/Anxiety/depression, indicating some level of depressive symptoms. However, the text does not provide specific details about the frequency or severity of these symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+The text suggests symptoms related to feeling down or depressed (Item 2) and possibly feeling tired or having little energy (Item 4) due to PTSD/Anxiety/depression, but does not provide enough detail to score these items accurately.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, which is reasonable given that the text does not provide evidence of significant depressive symptoms occurring frequently over the past two weeks. The individual is functioning and has not indicated severe distress or impairment.

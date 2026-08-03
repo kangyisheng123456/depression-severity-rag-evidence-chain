@@ -1,0 +1,27 @@
+====================
+Post ID: 897
+Label: mild
+====================
+
+
+Original Text:
+
+This week has been bad. I'm crying over everything. I'm struggling at work to get basic tasks done. I am SO HEAVILY OVERWHELMED by the smallest things. My sink was so full of dishes to the point where I had no clean ones left and because the pile was so high I couldn't go near it and just cried.
+
+
+
+PHQ-9 Evidence:
+
+Crying over everything, struggling at work to get basic tasks done, feeling overwhelmed by small things, unable to approach a pile of dishes and crying.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Crying over everything (related to little interest or pleasure in doing things)', '4': 'Struggling at work to get basic tasks done (related to feeling tired or having little energy)', '8': 'Feeling overwhelmed by small things (related to moving or speaking slowly or being unusually fidgety or restless)'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing emotional distress, difficulty with daily tasks, and feelings of being overwhelmed, which align with mild depressive symptoms.

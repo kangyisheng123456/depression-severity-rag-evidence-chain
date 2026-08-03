@@ -1,0 +1,27 @@
+====================
+Post ID: 2326
+Label: mild
+====================
+
+
+Original Text:
+
+I know this will prob get doe vote to oblivion but every time i see this phrase it just feels so negative. Anxiety can be cured, you can feel normal again and you could even say that managing it is a cure anyway. People without anxiety manage fear and anxiety on a day to day basis it's just it comes naturally to them without even noticing, that's the point we need to get ourselves back to in order to be cured. I'm guessing I'm not the only one that feels de-motivated when they see this phrase so maybe use it less on here guys?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of demotivation and negativity associated with anxiety, indicating a struggle with managing these feelings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The presence of feelings of demotivation and negativity suggests mild depressive symptoms, as these feelings can impact daily functioning but do not indicate a severe level of distress.

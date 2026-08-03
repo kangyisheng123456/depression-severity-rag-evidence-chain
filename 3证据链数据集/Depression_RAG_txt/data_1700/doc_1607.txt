@@ -1,0 +1,27 @@
+====================
+Post ID: 2270
+Label: moderate
+====================
+
+
+Original Text:
+
+The idea of what ISPs can do once the lack rules are truly active have made me feel sick to my stomach. I can't sleep and it is affecting my school life. I can't afford to pay ransom to the Corporate Fascist Thugs who wish to cableize the internet and I can't stand the idea of the internet becoming like that of China and North Korea. We are still fighting, but I'm still paranoid and every day that gets closer to April 23rd makes me feel more infuriated and panicky. I feel under attack and very life about to be destroyed.
+
+
+
+PHQ-9 Evidence:
+
+I can't sleep and it is affecting my school life. I'm still paranoid and every day that gets closer to April 23rd makes me feel more infuriated and panicky. I feel under attack and very life about to be destroyed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports trouble sleeping, feelings of paranoia, and heightened anxiety, which indicate moderate depressive symptoms.

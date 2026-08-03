@@ -1,0 +1,27 @@
+====================
+Post ID: 160
+Label: mild
+====================
+
+
+Original Text:
+
+Extra: Apparently he was jailed before marrying my mom and he never told us until she found out later into the marriage. There's more into the story but I would like to know if I can file a charge on him for past incidents as well.... and I am upset that he is going to be charged for misdeamenor instead of felony. Since the victim (my mom) has enough evidences, it will be hard for him to drop the charges right? He has been avoiding the police so it took a while for the police to catch him but he paid for the bail and bailed himself out with a help of his friend. I just wished he would recieve a felony but he pleaded not guilty on the first court appearance and apparently there are more court appearances to be made befoe verdict is finalized....
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of upset and frustration regarding a family member's legal issues, which may indicate emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of upset and frustration, which may suggest mild depressive symptoms. However, there is no clear indication of pervasive sadness or hopelessness that would elevate the severity.

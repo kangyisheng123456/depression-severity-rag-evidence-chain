@@ -1,0 +1,27 @@
+====================
+Post ID: 1573
+Label: minimum
+====================
+
+
+Original Text:
+
+To help us transition smoothly, please place all Thanksgiving-related anxieties in this thread. Any feedback is welcome - please reply directly to the sticky comment with your thoughts. If all goes well, we hope to expand this idea to the December holiday season and beyond. Happy Thanksgiving in advance from the /r/Anxiety Mod Team! <3
+
+
+
+PHQ-9 Evidence:
+
+Thanksgiving-related anxieties
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'anxieties related to doing things', '2': 'feeling down or hopeless is implied but not explicitly stated', '3': 'no mention of sleep issues', '4': 'no mention of fatigue or low energy', '5': 'no mention of appetite changes', '6': 'no mention of self-esteem issues', '7': 'no mention of concentration problems', '8': 'no mention of psychomotor changes', '9': 'no mention of self-harm or suicidal thoughts'}
+
+
+
+Severity Reasoning:
+
+The text indicates anxieties related to Thanksgiving, which suggests some level of distress but does not provide evidence of significant depressive symptoms.

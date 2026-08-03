@@ -1,0 +1,27 @@
+====================
+Post ID: 178
+Label: minimum
+====================
+
+
+Original Text:
+
+Because not really. I would have survived, I always have before, I have gone three and four days without eating a single thing on dozens of occasions in the last fifteen years, and I will be fine. The guy is wonderful, and has helped me a great deal. But it felt like an intentional attempt to act like I am a burdensome charity case. I just don't know.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions going three and four days without eating, which may suggest issues with appetite, but it also indicates resilience and a supportive relationship.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Poor appetite or overeating (implied by not eating for days)', '6': 'Feeling like a burdensome charity case (implied self-worth issues)', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses some feelings of self-worth issues and mentions not eating, but overall, they convey a sense of resilience and support, which aligns with minimal depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 485
+Label: minimum
+====================
+
+
+Original Text:
+
+The thought of leaving my folks behind would definitely not be good for me mentally. I've thought about basically living out of my car, gym memberships to shower daily and laundromats to wash my clothes. Perhaps put all my stuff in storage and just keep working and save some money up. I live on long Island btw. Rent isn't cheap.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses concerns about mental well-being related to living conditions and financial stress, but does not indicate specific depressive symptoms such as persistent sadness, loss of interest, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'The text does not explicitly mention thoughts of self-harm or death.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. There are no indications of persistent low mood, loss of interest, or other symptoms that would suggest a higher severity level.

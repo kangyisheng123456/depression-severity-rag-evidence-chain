@@ -1,0 +1,27 @@
+====================
+Post ID: 2557
+Label: 
+====================
+
+
+Original Text:
+
+Since then I´ve met some "wrong ones"- I mean guys who lied to me, for example this guy who was trying to convince me that he loves me and wants only me and I found out that he´s been dating a girl since 2014 and that they´re expecting a baby. So yeah after these few "mistakes", I started having trust issues. I just couldn´t trust guys, every time I met someone I couldn´t trust him and couldn´t stop expecting something bad coming. In December last year the best thing in my life happened to me. I´ve met a guy, and he´s #EverythingGoals.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions having trust issues and expecting something bad to happen when meeting new people, but there are no indications of persistent depressive symptoms such as sadness, loss of interest, or other PHQ-9 symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. The individual expresses feelings related to trust issues but does not report feelings of sadness, hopelessness, or other symptoms that would indicate depression.

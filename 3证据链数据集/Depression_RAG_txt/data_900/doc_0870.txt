@@ -1,0 +1,27 @@
+====================
+Post ID: 1273
+Label: moderate
+====================
+
+
+Original Text:
+
+I took the time to write this, so I'm going to share it with you all anyway. Hopefully someone will read about my struggles and feel a little less alone. If it doesn't help anyone, its at least helped me to finally share a little of what I've been through. Thank you, internet strangers, for taking the time to read my ramblings. &#x200B;
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses struggles and feelings of isolation, indicating a level of emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The presence of feelings of depression and fatigue suggests moderate depressive symptoms, as these are indicative of emotional distress that aligns with the PHQ-9 criteria.

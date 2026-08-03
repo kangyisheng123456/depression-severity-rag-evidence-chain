@@ -1,0 +1,27 @@
+====================
+Post ID: 2318
+Label: minimum
+====================
+
+
+Original Text:
+
+When I grew up, my parents were always working and were never home, didn't express interest in spending time with their children. I was alone all the time and it made me depressed. I wasn't able to make many friends because my parents never drove me to see people. I did parental duties for my siblings. I made my sister meals when she was 7 years old losing weight because my parents never cooked for her.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes feelings of depression due to a lack of parental presence and support, as well as feelings of loneliness and responsibility for their siblings, but does not provide specific frequency or severity of symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things (implied by feeling alone and depressed). 2. Feeling down, depressed, or hopeless (explicitly stated). 4. Feeling tired or having little energy (implied by the burden of parental duties).
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of depression and loneliness, but does not provide specific frequency or severity of symptoms that would indicate a higher level of severity. The absence of detailed symptom frequency suggests that the symptoms may not be pervasive enough to classify as mild or higher.

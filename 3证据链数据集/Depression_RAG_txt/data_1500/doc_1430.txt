@@ -1,0 +1,27 @@
+====================
+Post ID: 2039
+Label: minimum
+====================
+
+
+Original Text:
+
+She already knows the password to my laptop, email, bank account, and phone PIN. I didn't really want to tell her any of those, but I could not think of a reason why not to. When I got a new phone, she set up my new PIN and got a bit upset when I changed it. She said if I had nothing to hide, then she should know my passwords. I don't have anything to hide, so I told her.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses no feelings of depression or hopelessness, indicating they do not have anything to hide and are compliant with sharing personal information.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not at all', '2': 'Not at all', '3': 'Not at all', '4': 'Not at all', '5': 'Not at all', '6': 'Not at all', '7': 'Not at all', '8': 'Not at all', '9': 'Not at all'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms or feelings of sadness, hopelessness, or other related issues. The individual seems to be functioning normally and does not express any distress.

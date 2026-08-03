@@ -1,0 +1,27 @@
+====================
+Post ID: 1222
+Label: minimum
+====================
+
+
+Original Text:
+
+I think that's what it's called. Where you relive your trauma and talk about it to take the emotional response and power away. I am just nervous and very scared. Has anyone did this kind of treatment? Did it help?
+
+
+
+PHQ-9 Evidence:
+
+I am just nervous and very scared.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': '0', '2': '0', '3': '0', '4': '0', '5': '0', '6': '0', '7': '0', '8': '0', '9': '0'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of nervousness and fear, but does not provide evidence of depressive symptoms as defined by the PHQ-9 items.

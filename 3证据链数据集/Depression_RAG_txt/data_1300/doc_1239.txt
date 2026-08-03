@@ -1,0 +1,27 @@
+====================
+Post ID: 1769
+Label: minimum
+====================
+
+
+Original Text:
+
+Alright so, for my entire life I've been a straight-A student. High honor roll every time. I never expected any less and neither did my parents, teachers, friends, etc. Over the past year (8th grade) I've developed anxiety, depression, and OCD. (Not self diagnosed.)
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions developing anxiety, depression, and OCD over the past year, but does not provide specific details about the frequency or severity of these symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+The text suggests symptoms related to feeling down or depressed (Item 2) and possibly trouble concentrating (Item 7) due to anxiety and OCD, but lacks specific frequency data for a complete PHQ-9 assessment.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating that while the individual acknowledges experiencing anxiety and depression, there is no evidence of significant depressive symptoms based on the PHQ-9 scoring criteria.

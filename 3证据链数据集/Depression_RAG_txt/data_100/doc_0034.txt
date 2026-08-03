@@ -1,0 +1,27 @@
+====================
+Post ID: 56
+Label: minimum
+====================
+
+
+Original Text:
+
+It sucks. I know I need help. I want to get help. I was sexually abused throughout my childhood (at least 10 years, possibly longer). I forgot the memories for a long time but now I'm finally getting them back and it's freaking me out.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire for help and indicates distress related to the recollection of past trauma, but does not provide specific symptoms or frequency of depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied feeling down or distressed due to past trauma', '3': 'Not explicitly mentioned', '4': 'Implied feeling overwhelmed or distressed', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a desire for help and acknowledges distress but does not report specific depressive symptoms or their frequency, which aligns with a minimum severity classification.

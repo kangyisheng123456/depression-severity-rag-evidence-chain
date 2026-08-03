@@ -1,0 +1,27 @@
+====================
+Post ID: 1577
+Label: moderate
+====================
+
+
+Original Text:
+
+The past few nights I have been drifting off to sleep and then I get the sensation that I'm falling and jerk awake. This happens for hours. I forget the scientific name for this, but it doesn't really matter. I've had it happen before to me, but never like 50 times in a row that prevents me from sleeping. Like fucking why?
+
+
+
+PHQ-9 Evidence:
+
+Trouble falling or staying asleep, sleeping too much, or waking too early.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant sleep disturbances, specifically the sensation of falling and waking up repeatedly, which indicates a notable level of distress and impairment in sleep quality.

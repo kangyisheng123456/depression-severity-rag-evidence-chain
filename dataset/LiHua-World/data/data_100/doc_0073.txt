@@ -1,0 +1,27 @@
+Post ID: 985
+
+Label: moderate
+
+Original Text:
+
+But I have been on about a dozen times, and have been hung up on nine. It is always the same issue, sadly. I get depressed, it is late, I cannot sleep or stop thinking about past trauma, and I would just like to talk to someone. But the bulk of them have hung up, some almost immediately, and some after longer. It is the longer ones that hurt more.
+
+PHQ-9 Evidence:
+
+depressed, cannot sleep, stop thinking about past trauma
+
+PHQ-9 Symptom Mapping:
+
+{'1': '0', '2': '3', '3': '3', '4': '2', '5': '0', '6': '0', '7': '0', '8': '0', '9': '0'}
+
+Severity Reasoning:
+
+The individual reports feeling depressed and having trouble sleeping, which are significant symptoms. The mention of past trauma suggests ongoing distress, contributing to the severity of the depressive symptoms.
+
+Classification Rationale:
+
+Given the reported symptoms and their frequency, the total score aligns with the moderate category, indicating moderate depressive symptoms.
+
+Intervention Strategy:
+
+Encourage the individual to seek professional support to address their depressive symptoms and past trauma.

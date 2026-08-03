@@ -1,0 +1,27 @@
+====================
+Post ID: 389
+Label: minimum
+====================
+
+
+Original Text:
+
+He used to (while single and during the early phase of our relationship) go out 5 nights a week with friends. Most of these nights would end up between midnight and 2 am. They are harmless. He doesn't drink or do drugs, they don't hang out with girls. It's he and a bunch of old men who like to play pool and poker.
+
+
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms. It describes social activities and interactions without mentioning feelings of sadness, hopelessness, or other symptoms associated with depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports the classification of 'minimum' severity.

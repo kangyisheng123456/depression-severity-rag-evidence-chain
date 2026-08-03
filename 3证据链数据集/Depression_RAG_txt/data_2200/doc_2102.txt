@@ -1,0 +1,27 @@
+====================
+Post ID: 2099
+Label: 
+====================
+
+
+Original Text:
+
+I developed some health problems with my stomach around September of last year and had to be hospitalized, had very high wbc, did a cat scan and so on. They let me go with some antibiotics and no answer about what was wrong with me. This, I guess, left me feeling very nervous, the next time I was researching my pains and such and blah blah everything online telling me I’m going to die. So I turn off my phone and I’m lying there trying to sleep when i get this sudden gasping feeling and like I can’t breathe. I feel completely overwhelmed by it, my face and hands feel numb, I wake up my family and we wait maybe an hour before taking me to the hospital.
+
+
+
+PHQ-9 Evidence:
+
+Feeling nervous, overwhelmed, gasping feeling, numbness in face and hands.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless (implied by feeling nervous and overwhelmed).', '4': 'Feeling tired or having little energy (implied by the overwhelming feeling).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by anxiety about health and feeling overwhelmed).'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of nervousness and being overwhelmed, which may indicate some emotional distress. However, there is no clear indication of persistent depressive symptoms or a total score that would classify as mild or higher.

@@ -1,0 +1,27 @@
+====================
+Post ID: 39
+Label: minimum
+====================
+
+
+Original Text:
+
+I really need help! My boyfriend and I started dating March of 2017, and we had been friends for a couple years before that. For the first 7 months of our relationship, we were inseparable. We sleep in the same bed almost every night, though we are not moved in together (this comes into play later). We made each other very happy, and there was very minimal tension.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a positive relationship with minimal tension and happiness, indicating no significant depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a need for help but does not report any specific depressive symptoms or negative feelings that align with the PHQ-9 criteria.

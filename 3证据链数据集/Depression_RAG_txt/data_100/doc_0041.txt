@@ -1,0 +1,27 @@
+====================
+Post ID: 67
+Label: minimum
+====================
+
+
+Original Text:
+
+We are down to less than $100 for another week and 4 days. Her weight watchers is due, and she is sad we may have to cancel. I am already doing what I can, and anything seemingly extra goes towards our 3 kids which we love dearly. I started a gofundme. I am looking for $100 so I can give her money towards weight watchers.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of sadness related to financial stress and the potential cancellation of a weight watchers program, but does not provide evidence of other depressive symptoms such as loss of interest, sleep issues, or feelings of worthlessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses sadness about financial constraints and the impact on their partner's weight watchers program, but there are no indications of more severe symptoms or a pervasive impact on daily functioning.

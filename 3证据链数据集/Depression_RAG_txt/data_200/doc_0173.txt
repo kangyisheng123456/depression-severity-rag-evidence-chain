@@ -1,0 +1,27 @@
+====================
+Post ID: 286
+Label: severe
+====================
+
+
+Original Text:
+
+I have this feeling of dread about school right before I go to bed and I wake up with an upset stomach which lasts all day and nakes me feel like I'll throw up. This causes me to lose appetite and not wanting to drink water for fear of throwing up. I'm not sure where else to go with this, but I need help. If any of you have this, can you tell me how you deal with it? I'm tired of having this every day and feeling like I'll throw up.
+
+
+
+PHQ-9 Evidence:
+
+Feeling of dread about school, upset stomach lasting all day, loss of appetite, fear of throwing up, feeling tired every day.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling of dread about school', '3': 'Upset stomach lasting all day', '4': 'Feeling tired every day', '5': 'Loss of appetite', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Fear of throwing up'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress related to school, physical symptoms such as an upset stomach, and a loss of appetite, indicating a high level of impairment and distress.

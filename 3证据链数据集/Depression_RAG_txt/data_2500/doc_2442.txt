@@ -1,0 +1,27 @@
+====================
+Post ID: 2441
+Label: 
+====================
+
+
+Original Text:
+
+I'm upset, and the fact that I don't know whether I should be upset is making me more upset. I realize there's something crazy privileged about the whole thing (parents want me to spend more money? i should xpost to r/firstworldproblems!) If this really is an absurd thing to worry about, sorry for making you read through this thesis but please do let me know because I'm just really confused and sad. TL;DR: Mom accuses me of not valuing the benefit of earning money because I don't like to spend it, though getting a good job is pretty much all i've been focusing on.
+
+
+
+PHQ-9 Evidence:
+
+I'm upset and confused and sad.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being upset, confused, and sad, which aligns with mild depressive symptoms. However, there is no indication of more severe symptoms such as significant self-harm thoughts or persistent low mood.

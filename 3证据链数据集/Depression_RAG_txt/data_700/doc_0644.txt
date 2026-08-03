@@ -1,0 +1,27 @@
+====================
+Post ID: 950
+Label: mild
+====================
+
+
+Original Text:
+
+I'm not asking for a diagnosis, but I'm just curious how it went for most people who were diagnosed with PTSD. Over the past 2 years or so - since an event happened in my life that I can't ever forget about -, my anxiety has deepened a bunch. It's gotten to the point now where I regularly have nightmares about this event despite never remembering dreams, and any loud noise makes me want to cry, despite the fact I can't cry for the life of me. I have a few other things people commonly site, but I'd rather not talk about them here on reddit. I'm trying to gather the courage to see a professional about this, but for the time being I want to know how to went for you when you first thought you might have it - or if you even knew, for that matter.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports deepening anxiety, regular nightmares, and heightened emotional responses to loud noises.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Anxiety and emotional distress suggest feeling down or hopeless.', '3': 'Nightmares may indicate trouble sleeping.', '4': 'Heightened anxiety may relate to feeling tired or having little energy.', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned, but emotional distress may imply negative self-perception.', '7': 'Not explicitly mentioned.', '8': 'Heightened emotional responses may suggest restlessness.', '9': 'No explicit mention of self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits symptoms of anxiety and emotional distress, which align with mild depressive symptoms, but does not report severe symptoms or self-harm.

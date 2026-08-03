@@ -1,0 +1,27 @@
+====================
+Post ID: 1471
+Label: minimum
+====================
+
+
+Original Text:
+
+It's really just standard-issue big corporation stuff. My direct manager slaps together the scheduling for our dept. at the last minute because she's overworked, and she's overworked because it's cheaper to make her do enough work for 2/3 people than to just open up an assistant position. I'm not getting enough sleep. I'm going off my medication because I can't make the appointments I need; my weekly schedule is a complete dice roll.
+
+
+
+PHQ-9 Evidence:
+
+I'm not getting enough sleep.
+
+
+
+PHQ-9 Symptom Mapping:
+
+3. Trouble falling or staying asleep, sleeping too much, or waking too early.
+
+
+
+Severity Reasoning:
+
+The evidence indicates a single symptom related to sleep disturbance, which does not suggest the presence of multiple depressive symptoms.

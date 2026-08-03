@@ -1,0 +1,27 @@
+====================
+Post ID: 338
+Label: mild
+====================
+
+
+Original Text:
+
+Having expected that, I told myself at the time that it doesn't bother me much and I'll go back to handling it all by myself as I've been doing for years, but it's been nagging at me for most of the day now. I keep doubting whether I really am wallowing in it. My trauma occured five years ago, and it doesn't bother me anywhere near as much as it used to (thanks to some tricks I learned on here and through my own research), and I believe I've been handling it all okay. I do my level best not to dwell on it, I've accepted it's in the past and will never happen again...except that doesn't stop the flashbacks and nightmares. I wasn't directly involved in my traumatic events, I only saw and heard them.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions nagging feelings, doubts about handling emotions, flashbacks, and nightmares, which suggest some level of distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Doubting whether I really am wallowing in it.', '3': 'Flashbacks and nightmares.', '4': 'Nagging feelings throughout the day.', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned.', '7': 'Doubting my handling of emotions.', '8': 'Not explicitly mentioned.', '9': 'Flashbacks and nightmares indicate distress.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses some distress and difficulty managing emotions, but does not report pervasive symptoms that would indicate moderate or severe depression.

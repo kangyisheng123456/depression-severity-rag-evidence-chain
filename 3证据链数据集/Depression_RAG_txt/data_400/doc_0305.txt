@@ -1,0 +1,27 @@
+====================
+Post ID: 481
+Label: moderate
+====================
+
+
+Original Text:
+
+I hate the thought that even after my mom's death she still has power over me. Anyways, I've come here for advice on meds, specifically if this sounds like a good place to start. I used to just focus on the anxiety and insomnia acutely but never really tried to treat the source. I'm starting Effexor XR, Prazosin for the horrendous nightmares and continuing on clonazepam for panic attacks. Thanks guys!
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of powerlessness related to the mother's death, anxiety, insomnia, and horrendous nightmares, which suggest depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': "Little interest or pleasure in doing things (implied by feeling overwhelmed by the mother's death).", '2': 'Feeling down, depressed, or hopeless (implied by the feeling of powerlessness).', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (insomnia mentioned).', '4': 'Feeling tired or having little energy (implied by the overall distress).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by anxiety and panic attacks).'}
+
+
+
+Severity Reasoning:
+
+The presence of multiple symptoms such as feelings of hopelessness, insomnia, and anxiety indicates a moderate level of depressive symptoms.

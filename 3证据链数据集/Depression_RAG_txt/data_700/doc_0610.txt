@@ -1,0 +1,27 @@
+====================
+Post ID: 899
+Label: minimum
+====================
+
+
+Original Text:
+
+We had 2 classes together, so we spent a few hours together most days working through problem sets. This next semester, I won't even have that. I'll probably be in more isolation this time around. Any tips are appreciated. Thanks!
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses concern about increased isolation in the upcoming semester, which may suggest feelings of loneliness or lack of social support.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a potential concern about isolation, which may relate to feelings of loneliness or sadness, but does not provide evidence of significant depressive symptoms.

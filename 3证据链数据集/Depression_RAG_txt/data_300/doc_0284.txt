@@ -1,0 +1,27 @@
+====================
+Post ID: 437
+Label: minimum
+====================
+
+
+Original Text:
+
+For instance, there was a show on netflix that I thought would be fun to watch together, but she said she couldn't because she used to watch it with her ex and it reminds her of him. Like, are you even over him? She constantly compares me to her ex's in subtle (maybe not subtle) ways, like "[ex] used to do this thing you do, and you know how I feel about that." I'm not your ex, I don't think it's fair of you to compare me to him like that all the time. She says she's "not used to being single," it kind of makes me feel like she's using me to get reassurance and validation.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of frustration and insecurity in a relationship, but does not indicate persistent depressive symptoms such as low mood, loss of interest, or other PHQ-9 symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Feelings of frustration and insecurity may suggest low energy but are not explicitly stated as persistent fatigue.', '5': 'Not applicable', '6': 'Feelings of being compared to an ex may indicate low self-esteem but do not meet the criteria for feeling bad about oneself.', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The feelings expressed are more related to relationship dynamics rather than clinical depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 567
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm worried I have a blood clot or something that gets aggravated when I wear them. I just want to be okay and to have a good time on this trip, but I've been so out of it, and I'm at my wit's end. Right now I'm lying down and I feel blood rushing all through my head, and bulging of blood vessels around my nose. I'm extremely sleep deprived and woozy but I'm scared to go to sleep and am in pain. I'm so scared.
+
+
+
+PHQ-9 Evidence:
+
+I'm extremely sleep deprived and woozy but I'm scared to go to sleep and am in pain. I'm so scared.
+
+
+
+PHQ-9 Symptom Mapping:
+
+3. Trouble falling or staying asleep, sleeping too much, or waking too early. 4. Feeling tired or having little energy. 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress, sleep deprivation, and feelings of being scared, which align with moderate depressive symptoms.

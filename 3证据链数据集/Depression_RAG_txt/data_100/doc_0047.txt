@@ -1,0 +1,27 @@
+====================
+Post ID: 85
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello So I've had chronic social anxiety since I can remember. I had a pretty traumatic childhood, which has resulted in me being socially awkward, and very nervous in social setting. Fast forward to this week- I've been invited to a party this weekend. I would love to go, but to be honest, I'm very scared to go.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates chronic social anxiety and feelings of nervousness in social settings, but does not provide evidence of depressive symptoms such as low mood, lack of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Feeling nervous in social settings could relate to feeling tired or having little energy, but this is not explicitly stated.', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses anxiety about social situations but does not report any depressive symptoms that would warrant a higher classification. The mention of being scared to attend a party does not indicate a pervasive low mood or other depressive symptoms.

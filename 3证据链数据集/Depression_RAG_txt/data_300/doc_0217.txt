@@ -1,0 +1,27 @@
+====================
+Post ID: 346
+Label: moderate
+====================
+
+
+Original Text:
+
+my abuser is in my family, and i am in the process of healing but every family reunion/holiday i must see my abuser causing me to enter panic attacks, constant crying, and flashbacks, causing an uproar to what could make me so "troubled" I am afraid of coming out to my family in case of being removed for my family forever and damaging relationships. I have younger family members i am trying to protect so i feel alot of weight on my shoulders when i am having a bad PTSD episode around my abuser and my younger family members.
+
+
+
+PHQ-9 Evidence:
+
+panic attacks, constant crying, flashbacks, feeling troubled, weight on my shoulders
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'panic attacks': 'Item 2: Feeling down, depressed, or hopeless.', 'constant crying': 'Item 2: Feeling down, depressed, or hopeless.', 'flashbacks': 'Item 2: Feeling down, depressed, or hopeless.', 'feeling troubled': 'Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', 'weight on my shoulders': 'Item 4: Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress related to their family dynamics and experiences panic attacks, constant crying, and flashbacks, which indicate a higher level of emotional turmoil. The mention of feeling troubled and the weight of responsibility suggests moderate depressive symptoms.

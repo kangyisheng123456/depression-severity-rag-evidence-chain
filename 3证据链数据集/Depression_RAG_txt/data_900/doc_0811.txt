@@ -1,0 +1,27 @@
+====================
+Post ID: 1192
+Label: minimum
+====================
+
+
+Original Text:
+
+Has anyone dealt with urinary retention as a side effect of lexapro? I've been taking lexapro for like 2 weeks or so, and in the past week it has become very difficult to pee, even at home (it sometimes takes a lot of pushing, and my bladder never feels like it's truly empty.). And the more I have to go, the harder it is, so I try to go often, like every 30 mintues or hour or so (even at night). I can barely eat or drink anything anymore. I did some research and it appears that urinary retention could be a side affect of lexapro.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports difficulty urinating and a feeling of incomplete bladder emptying, along with a reduced ability to eat or drink.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '5': 'Poor appetite or overeating.'}
+
+
+
+Severity Reasoning:
+
+The reported symptoms do not indicate the presence of significant depressive symptoms as per the PHQ-9 criteria. The individual is experiencing physical side effects from medication rather than depressive symptoms.

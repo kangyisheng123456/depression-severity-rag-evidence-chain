@@ -1,0 +1,27 @@
+====================
+Post ID: 82
+Label: minimum
+====================
+
+
+Original Text:
+
+ I know about the whole insecurity thing. Ive delt with it for over a year which is roughly how long we've been together. She is a senior in high school and I am a freshman in colllege so we spend a lot of time apart. In high school since we were together a lot I'd say it was worse.  We broke up for a short while, but realized we didn't actually want to.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses feelings of insecurity related to a relationship but does not indicate any specific depressive symptoms such as persistent sadness, loss of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Insecurity in the relationship may suggest a lack of interest or pleasure, but it is not explicitly stated.', '2': 'No clear indication of feeling down, depressed, or hopeless.', '3': 'No mention of sleep disturbances.', '4': 'No indication of fatigue or low energy.', '5': 'No reference to appetite changes.', '6': 'No feelings of worthlessness or failure mentioned.', '7': 'No trouble concentrating indicated.', '8': 'No observable changes in movement or speech.', '9': 'No thoughts of self-harm or death expressed.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9, indicating that the individual may be experiencing normal relationship-related insecurities rather than clinical depression.

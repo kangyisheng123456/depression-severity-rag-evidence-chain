@@ -1,0 +1,27 @@
+====================
+Post ID: 2685
+Label: 
+====================
+
+
+Original Text:
+
+I don't want to lose the girl of my dreams.   ---   **tl;dr**: Amazing relationship > Weed addiction ruined relationship. Can/How I make her fall in love with me again? Any other opinions?
+
+
+
+PHQ-9 Evidence:
+
+I don't want to lose the girl of my dreams. Amazing relationship > Weed addiction ruined relationship. Can/How I make her fall in love with me again?
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text expresses a concern about losing a significant relationship and indicates feelings of distress related to a past addiction affecting that relationship. However, there are no clear indications of persistent depressive symptoms or functional impairment.

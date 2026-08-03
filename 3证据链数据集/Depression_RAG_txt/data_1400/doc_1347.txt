@@ -1,0 +1,27 @@
+====================
+Post ID: 1915
+Label: minimum
+====================
+
+
+Original Text:
+
+Please don't make me feel worse. I mean, hell, I'm ashamed I even need to ask my boyfriend. But at least we have things to talk about and he's just naturally good at keeping me calm without even realizing he's doing it. He actually *helps* by being there. My mom and sister either do nothing or make it worse.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of shame and mentions that their mom and sister either do nothing or make it worse, indicating some level of emotional distress. However, they also highlight that their boyfriend helps them feel calm, suggesting some positive support.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates some feelings of shame and emotional distress, but it does not provide evidence of more severe symptoms such as persistent sadness, significant energy loss, or self-harm thoughts. The presence of support from the boyfriend suggests some coping mechanisms are in place.

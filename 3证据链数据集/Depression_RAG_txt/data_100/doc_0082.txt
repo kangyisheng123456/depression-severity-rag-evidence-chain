@@ -1,0 +1,27 @@
+====================
+Post ID: 129
+Label: mild
+====================
+
+
+Original Text:
+
+I want to move forward with my life but seem to have dug myself such a deep hole that I can't climb out. It just seems to be a vicious cycle of can't get a job because I don't have a place, get a job, can't get to job because I don't have a car or license, can't get license or car because I don't have a job. Don't even have a phone currently (this one will change soon). Can't get any assistance because I have no residency. I feel forever fucked in this spiral of shit that I myself have created but can't seem to flush.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being trapped in a cycle of problems, indicating a sense of hopelessness and lack of control over their situation, which aligns with symptoms of feeling down or depressed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual describes a persistent feeling of being stuck and overwhelmed by their circumstances, which suggests mild depressive symptoms rather than moderate or severe. There is no explicit mention of self-harm or suicidal thoughts, which would indicate a higher severity.

@@ -1,0 +1,27 @@
+====================
+Post ID: 229
+Label: severe
+====================
+
+
+Original Text:
+
+She is very sweet and I love her immensely. I can't leave her where I am currently for fear of her being neglected. She is very attached to me. I will have no choice but to live in my car for the foreseeable future, which leaves me with the issue of what to do with her. I can't keep her locked in my car all day.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a significant level of distress related to living conditions and the care of a loved one, suggesting feelings of hopelessness and concern for neglect.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied feelings of being overwhelmed and hopeless about the situation.', '3': 'Not explicitly mentioned', '4': 'Implied feelings of being overwhelmed and exhausted by the situation.', '5': 'Not explicitly mentioned', '6': 'Implied feelings of guilt or concern about neglecting the loved one.', '7': 'Not explicitly mentioned', '8': 'Implied restlessness or anxiety about living in a car.', '9': 'Not explicitly mentioned, but the situation may lead to thoughts of self-harm due to overwhelming stress.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress about their living situation and the care of a loved one, indicating a high level of emotional burden and potential hopelessness.

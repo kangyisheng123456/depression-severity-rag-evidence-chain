@@ -1,0 +1,27 @@
+====================
+Post ID: 1161
+Label: minimum
+====================
+
+
+Original Text:
+
+I have so much stress over money on a daily basis that sometimes it’s nearly unbearable. As I mentioned, I have received some emergency assistance in the form of loans through /r/borrow, for which I am beyond grateful. But though they provide temporary relief, the loans themselves just end up being part of this vicious circle and mire me even deeper in the debt I’m trying to escape. I know more loans aren’t the answer. So I’m looking for a different kind of help.
+
+
+
+PHQ-9 Evidence:
+
+stress over money on a daily basis
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant stress related to financial issues, which may indicate feelings of hopelessness, but does not provide evidence of other depressive symptoms or their frequency.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1473
+Label: minimum
+====================
+
+
+Original Text:
+
+The thought of interviewing for a job with a man in a suit makes me want to curl up and die. Despite living and going to college in the town I grew up in, I don't have any close friends. I'm different than most girls at my college, I guess. I don't wear the giant tshirts, and I'm not in a sorority. I don't go out at night and party or go to football games.
+
+
+
+PHQ-9 Evidence:
+
+The thought of interviewing for a job with a man in a suit makes me want to curl up and die.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of thoughts related to wanting to curl up and die indicates a significant level of distress, which aligns with Item 9 of the PHQ-9.

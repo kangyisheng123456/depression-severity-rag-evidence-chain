@@ -1,0 +1,27 @@
+====================
+Post ID: 728
+Label: moderate
+====================
+
+
+Original Text:
+
+All of these things were a slow burn, many of these things overlapped one another. I pushed through and finished my PhD, but now I'm worn, and after looking into it, I've realized that the psychological symptoms of stress I display are closely aligned with racism-specific PTSD. I've been through psychotherapy, but I'm not sure the therapist was adequately prepared to identify it, but I know for certain that I have PTSD. I want to begin healing now that I'm done with grad school. Where/how do I start?
+
+
+
+PHQ-9 Evidence:
+
+psychological symptoms of stress, worn out, PTSD
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. 2. Feeling down, depressed, or hopeless. 4. Feeling tired or having little energy. 7. Trouble concentrating on things, such as reading or watching television.
+
+
+
+Severity Reasoning:
+
+The individual describes feeling worn out and experiencing psychological symptoms of stress, which suggests moderate depressive symptoms.

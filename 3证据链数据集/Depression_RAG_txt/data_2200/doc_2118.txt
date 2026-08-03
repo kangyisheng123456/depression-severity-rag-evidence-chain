@@ -1,0 +1,27 @@
+====================
+Post ID: 2117
+Label: 
+====================
+
+
+Original Text:
+
+For ever since I can remember I have suffered from anxiety. But in the past 5 or so years, my anxiety has shifted to almost entirely work. I’m only 18 and am working part time, but for some god damn reason work scares the hell out of me. I have quit my past three jobs because of it and have recently got a new job. I started on Wednesday and am actually good at it.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses anxiety related to work but does not report any depressive symptoms such as loss of interest, feeling down, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms as defined by the PHQ-9. The individual primarily discusses anxiety related to work without mentioning feelings of sadness or hopelessness.

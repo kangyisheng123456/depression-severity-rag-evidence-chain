@@ -1,0 +1,27 @@
+====================
+Post ID: 1948
+Label: mild
+====================
+
+
+Original Text:
+
+Basically I’m going through quite a bit right now. I suffer from anxiety, depression probably (low mood, irritation, poor concentration) and things just haven’t been going that well. My friend who has autism makes off-the-wall jokes about death and killing in general. That bothers me as two of my friends have passed away in their 20s… And I still think about them and try to remember the good times. Suffering from The Doubting Disease has been fun.
+
+
+
+PHQ-9 Evidence:
+
+low mood, irritation, poor concentration
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'low mood', '2': 'depression probably', '7': 'poor concentration'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing low mood, irritation, and poor concentration, which are indicative of mild depressive symptoms. The absence of more severe symptoms such as significant sleep disturbances, fatigue, or self-harm thoughts supports this classification.

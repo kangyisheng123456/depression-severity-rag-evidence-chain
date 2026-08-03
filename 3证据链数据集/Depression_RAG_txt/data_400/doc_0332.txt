@@ -1,0 +1,27 @@
+====================
+Post ID: 518
+Label: severe
+====================
+
+
+Original Text:
+
+But I’m pissed, I waited to long for this like I honestly could have killed myself before they got back to me. I know there’s a lot of people in the system and their funding is low, but this is bullshit! The government doesn’t give a shit about mentally ill people. If they did then there honestly would be way less crime rates and suicide rate because people would be getting the help that they need instead of waiting for some bad shit to happen before they get help. The urgency is just NOT there at all.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of extreme frustration and anger regarding the lack of timely mental health support, along with a clear indication of suicidal thoughts, as the individual states they could have killed themselves before receiving help.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied through frustration and anger about mental health support)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied through frustration)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied through frustration with the system)', '7': 'Trouble concentrating on things (implied through frustration and anger)', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied through frustration)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (explicitly stated)'}
+
+
+
+Severity Reasoning:
+
+The presence of suicidal thoughts indicates a high level of distress and severity of symptoms. The frustration and anger expressed also suggest significant emotional turmoil, which aligns with severe depression.

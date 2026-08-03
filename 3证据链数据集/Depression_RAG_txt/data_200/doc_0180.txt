@@ -1,0 +1,27 @@
+====================
+Post ID: 292
+Label: severe
+====================
+
+
+Original Text:
+
+Idk Do I tell someone? Do I just quit? Do I talk to her about what she did? Please, any advice would be really really helpful to me!
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of uncertainty and distress, indicating a significant emotional struggle. The phrases 'Do I tell someone?' and 'Do I just quit?' suggest feelings of hopelessness and a desire for support, which can be associated with severe depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied through feelings of distress and uncertainty', '3': 'Not explicitly mentioned', '4': 'Implied through feelings of being overwhelmed', '5': 'Not explicitly mentioned', '6': 'Implied through feelings of failure or distress', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Implied through thoughts of quitting and seeking help'}
+
+
+
+Severity Reasoning:
+
+The expression of significant distress and uncertainty about seeking help indicates a high level of emotional turmoil, which aligns with severe depressive symptoms.

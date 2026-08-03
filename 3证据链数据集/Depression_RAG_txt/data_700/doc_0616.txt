@@ -1,0 +1,27 @@
+====================
+Post ID: 909
+Label: mild
+====================
+
+
+Original Text:
+
+And I’m scared all the time. I get flashbacks from ptsd at home, and now my home is full of these spider and insect memories. And I feel like so few people in my life can really handle this and that’s even more isolating. I’m sorry. I needed a place to put this down and try and stop crying.
+
+
+
+PHQ-9 Evidence:
+
+Feeling scared all the time, feeling isolated, and crying.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (implied by feeling isolated) 2. Feeling down, depressed, or hopeless. (implied by crying and feeling scared) 4. Feeling tired or having little energy. (implied by emotional distress) 7. Trouble concentrating on things, such as reading or watching television. (implied by flashbacks and PTSD) 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way. (not explicitly mentioned, but the emotional distress could suggest a need for caution)
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of fear, isolation, and emotional distress, which align with mild depressive symptoms. The absence of more severe indicators suggests a lower severity classification.

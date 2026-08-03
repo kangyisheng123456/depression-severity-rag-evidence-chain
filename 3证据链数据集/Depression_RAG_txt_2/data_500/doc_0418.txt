@@ -1,0 +1,27 @@
+Post ID: 446
+
+Label: mild
+
+Original Text:
+
+Three of them said "so sorry I actually can't" and gave some noncommittal excuse, whether that was work or school related (even though school only started up again about a week ago and midterms are far away). I was disappointed but figured that it happens and I can still have fun with the three other people that are coming. Only to wake up the next day and have the other three friends text me that they couldn't come either for varying reasons and they were "so sorry". I was so upset the entire day. I had told my mom about it and she had told me that what I didn't realize was that none of them were really my close friends, since people that are actually friends don't flake out like that, plus none of them have ever come over to my place or vice versa or done anything more than hang out every now and then.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of disappointment and upset due to friends canceling plans, indicating emotional distress.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+Severity Reasoning:
+
+The individual feels upset and disappointed due to social interactions, which suggests mild depressive symptoms but does not indicate more severe symptoms.
+
+Classification Rationale:
+
+The text reflects feelings of disappointment and emotional distress related to social relationships, aligning with a mild severity classification based on the PHQ-9 scoring guidelines.
+
+Intervention Strategy:
+
+Encourage engagement in social activities with supportive friends, explore hobbies or interests that bring joy, and consider talking to a mental health professional for additional support.

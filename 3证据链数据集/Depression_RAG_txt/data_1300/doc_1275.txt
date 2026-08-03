@@ -1,0 +1,27 @@
+====================
+Post ID: 1826
+Label: minimum
+====================
+
+
+Original Text:
+
+I've applied to many other places over the months and using services like Indeed and Monster. But no such luck as of yet. The whole issue has left me feeling angry. When I talked to my therapist about it, he did help; however, the conversation had the tone of "being a man" and doing what you need to do and after a while to simply let go of the anger. I'm not trying to disregard him, but I've been having a hard time understanding what he means.
+
+
+
+PHQ-9 Evidence:
+
+Feeling angry about job applications and the conversation with the therapist.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by feeling angry); Item 4: Feeling tired or having little energy (implied by the struggle to understand the therapist's advice).
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of anger and confusion but does not provide evidence of persistent depressive symptoms or significant impairment in functioning.

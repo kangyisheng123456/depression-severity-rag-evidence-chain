@@ -1,0 +1,27 @@
+====================
+Post ID: 279
+Label: minimum
+====================
+
+
+Original Text:
+
+I’ve been sleeping in my car for 37 months with only 4 more months until I’m back on my feet. I’ve been staying in the same parking spot in the dark edge of a public parking lot every night. Last Thursday night I’m woken up by a cop banging on my window with his flashlight at 1:45am. He said he helped someone in the same parking lot a week prior find a place to live. I call bullshit on that.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention symptoms such as little interest or pleasure in doing things, feeling down, depressed, or hopeless, trouble sleeping, feeling tired, poor appetite, feeling bad about oneself, trouble concentrating, moving or speaking slowly, or thoughts of self-harm. However, the context of living in a car and feeling distrustful of help may imply some level of distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied distress from living situation', '3': 'Implied trouble sleeping due to living in a car', '4': 'Implied fatigue from living situation', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text suggests a challenging living situation, which may lead to distress, but does not provide clear evidence of significant depressive symptoms as defined by the PHQ-9. The absence of explicit symptoms and the overall tone suggest minimal impact on mental health.

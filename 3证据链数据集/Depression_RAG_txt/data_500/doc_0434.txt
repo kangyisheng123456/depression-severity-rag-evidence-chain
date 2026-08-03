@@ -1,0 +1,27 @@
+====================
+Post ID: 661
+Label: moderate
+====================
+
+
+Original Text:
+
+i was sexually assaulted almost 6 months ago. once i was assaulted i ate nothing for three days straight. i lost about 20 lbs in 2/2.5/3 weeks. i was also withdrawing from Risperadone at the same time. i couldn’t stop losing the weight.
+
+
+
+PHQ-9 Evidence:
+
+The individual experienced significant weight loss (20 lbs in 2-3 weeks) and a lack of appetite (ate nothing for three days straight) following a traumatic event, which indicates poor appetite or overeating. Additionally, the context of the sexual assault and withdrawal from medication suggests feelings of distress and potential depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'5': 'Poor appetite or overeating', '2': 'Feeling down, depressed, or hopeless'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits symptoms consistent with moderate depression, particularly due to the significant weight loss and lack of appetite, which are indicative of depressive symptoms. The context of the trauma further supports the severity of the emotional distress.

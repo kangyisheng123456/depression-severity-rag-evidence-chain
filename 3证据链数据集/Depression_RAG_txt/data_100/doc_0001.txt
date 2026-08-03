@@ -1,0 +1,27 @@
+====================
+Post ID: 3
+Label: moderate
+====================
+
+
+Original Text:
+
+I feel like I let my colleagues down and I was scared that I would be reprimanded, thankfully the owners were understanding. I have never had an optimistic outlook on travelling. I've never travelled further than a province or two and it makes me so nervous and anxious just thinking about it. My first instinct is to say thank you for the offer, but my answer is no. One of the owners came to talk to me and explained how great of a worker I am and how appreciated I am around the office.
+
+
+
+PHQ-9 Evidence:
+
+Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': '0', '2': '0', '3': '0', '4': '0', '5': '0', '6': '2', '7': '0', '8': '0', '9': '0'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of having let colleagues down, indicating a sense of failure and self-blame, which aligns with moderate depressive symptoms.

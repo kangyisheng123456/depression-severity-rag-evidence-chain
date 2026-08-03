@@ -1,0 +1,27 @@
+====================
+Post ID: 149
+Label: minimum
+====================
+
+
+Original Text:
+
+I got as far as Illinois when he ghosted me after urging me to leave in the first place. I've been going between three different friends who know I'm homeless but think I'm 19. I want to go to school, get a job to buy my own stuff, and get on with my life. I don't think my mom is looking for me, but I still need her signature to go to school. I don't want my new friends to get arrested for harboring a runaway youth as well.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being homeless and concerns about friends and family, but does not explicitly mention symptoms such as low mood, lack of interest, or energy levels. There are no clear indicators of depressive symptoms as per the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The individual expresses concerns about their situation but does not report feelings of sadness, hopelessness, or other symptoms that would indicate mild or greater severity.

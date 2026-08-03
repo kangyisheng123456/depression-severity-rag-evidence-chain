@@ -1,0 +1,27 @@
+====================
+Post ID: 722
+Label: minimum
+====================
+
+
+Original Text:
+
+So, long story short my parents are terribly abusive, I'm almost 30 and it took me this long, with the help of my wife to realize this. Lots of things happened, too many to list in a single post, but it got much worse last year when my daughter was molested by my younger brother. We had asked my parents to watch my two daughters due to a medical emergency, and that's when it happened, with my father in the room, his eyes glued to his cell phone. We involved CPS, the police, but my daughter didn't quite tell the police everything, and with their investigation, they could not press charges against him. After their investigation was complete, we informed my parents of what happened, and they called my then 5 year old daughter a liar to her face.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes a history of abuse from parents and a traumatic event involving their daughter, which indicates emotional distress. However, there are no specific symptoms of depression such as loss of interest, sleep issues, or feelings of worthlessness explicitly mentioned.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied distress from abusive parents and traumatic event', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant emotional distress due to abusive family dynamics and a traumatic incident, but it does not provide specific symptoms or frequency of depressive symptoms as outlined in the PHQ-9.

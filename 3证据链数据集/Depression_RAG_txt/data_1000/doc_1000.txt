@@ -1,0 +1,27 @@
+====================
+Post ID: 1449
+Label: minimum
+====================
+
+
+Original Text:
+
+I’m a 24 year old male. For the past month, my stomach has had little pain after eating and I’ll have problems with indigestion/sour stomach. I’ll eat a clean meal and it’s as if my stomach won’t digest the food and I’m burping it up right after eating. There is usually no pain after eating. My stool color has been normal and I’m regular.
+
+
+
+PHQ-9 Evidence:
+
+The text describes stomach pain and indigestion but does not mention any depressive symptoms or feelings related to the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or feelings indicates that the individual does not meet the criteria for any level of depression severity according to the PHQ-9.

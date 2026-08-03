@@ -1,0 +1,27 @@
+====================
+Post ID: 435
+Label: severe
+====================
+
+
+Original Text:
+
+I literally felt her lose interest in talking to me as I said that. She asked me some basic questions and then suggested that I go into walk-in counseling that my school offers because she doesn't want to waste MY time being there. I told her that it wasnt a waste of my time and that I'm here because I want to get better. This was only my second time meeting her and we never delved into any of the main issues that I was facing but she brushed me off so quickly all because I wasn't sobbing my eyes out or felf like committing suicide. She acknowledged the fact that I wanted to stay and talk about other things in therapy but she proceeding to rush me out.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being brushed off and not being taken seriously in therapy, which may suggest feelings of worthlessness or inadequacy. The mention of not feeling suicidal does not negate the presence of significant distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being dismissed and inadequate, which aligns with severe depressive symptoms. The context suggests a significant level of distress despite not expressing suicidal thoughts.

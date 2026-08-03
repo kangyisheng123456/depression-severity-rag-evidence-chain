@@ -1,0 +1,27 @@
+====================
+Post ID: 2098
+Label: 
+====================
+
+
+Original Text:
+
+So I have ptsd from an abusive relationship I ended about 3 years ago. When I felt healthy enough I went to therapy and did emdr and it helped and I thought i was doing well. I even moved to a different state so I could quit triggering my flashbacks a year and a half ago and haven't had a single flashback until last night. I have started dating a guy I'm pretty smitten about and last night we went out with friends and had a really good time but we also had been drinking. Something triggered me and i had a flashback and was not able to control my emotions because I had been drinking it was like I went from laughing having a good time to having a panic attack and asked him if we could leave and we did.
+
+
+
+PHQ-9 Evidence:
+
+The individual experienced a panic attack triggered by a flashback after drinking, indicating emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless (implied by the mention of PTSD and emotional distress).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by the panic attack).'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing a panic attack and emotional distress, but there is no indication of persistent depressive symptoms over the past two weeks.

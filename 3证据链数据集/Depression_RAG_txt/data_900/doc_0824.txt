@@ -1,0 +1,27 @@
+====================
+Post ID: 1212
+Label: minimum
+====================
+
+
+Original Text:
+
+Even as I’m cooking, he’s still screaming in my face, telling me that I’m done at my job and I need to quit now. I yell back, something about him not having a job and he grips me up from behind with an arm around my throat, and I grab the knife I was using to cut chicken and tell him to get off of me. He lets go, and we scream a bit more. I made a smart remark, and he jabbed me in my face. It busted the inside of my lip and I was bleeding.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation of conflict and violence, including being screamed at, physical aggression, and injury (busted lip).
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless (implied by the conflict and aggression).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by the tension and conflict).'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests a situation of distress and conflict, but does not provide clear indicators of persistent depressive symptoms over the past two weeks.

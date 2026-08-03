@@ -1,0 +1,27 @@
+====================
+Post ID: 480
+Label: mild
+====================
+
+
+Original Text:
+
+I feel like platitudes are useless, but I really don't know what else to say. "It's gonna be fine, don't worry" is basically all I say when I'm not frustrated. So I need help understanding a better way to be a better person to him. &#x200B; Thanks.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of frustration and a sense of inadequacy in providing support, which may indicate mild depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Frustration may relate to feeling down or hopeless.', '3': 'Not explicitly mentioned', '4': 'Feeling frustrated may indicate low energy.', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Frustration could suggest restlessness.', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The expression of frustration and the search for better ways to support someone indicates mild depressive symptoms rather than moderate or severe.

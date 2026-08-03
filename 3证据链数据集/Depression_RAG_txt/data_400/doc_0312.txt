@@ -1,0 +1,27 @@
+====================
+Post ID: 447
+Label: moderate
+====================
+
+
+Original Text:
+
+So I have a csf leak. It isn't diagnosed, but being that its pretty much the only thing(I don't have any heart issues) that causes orthostatic headaches and and the other problems im having, its probably a csf leak. If I stand for more than 10 minutes or so after I wake up I develope a horrible headache that feels like its pressing downwards, and I basically become retarded. Like I cant even walk straight. I think my vision is starting to be affected too.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being unable to function normally, experiencing severe headaches, and cognitive difficulties, which may relate to feeling down or hopeless, and trouble concentrating.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied through feelings of being unable to function and cognitive difficulties.', '3': 'Implied through the description of headaches and inability to walk straight.', '4': "Implied through the mention of feeling 'retarded' and cognitive issues.", '5': 'Not explicitly mentioned', '6': 'Implied through feelings of frustration and inability to perform daily tasks.', '7': 'Implied through cognitive difficulties.', '8': 'Implied through the description of being unable to walk straight.', '9': 'Not explicitly mentioned, but the severity of symptoms may suggest distress.'}
+
+
+
+Severity Reasoning:
+
+The individual describes significant cognitive impairment and functional difficulties, which align with moderate depressive symptoms.

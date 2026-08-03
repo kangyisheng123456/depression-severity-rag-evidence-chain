@@ -1,0 +1,27 @@
+====================
+Post ID: 1443
+Label: minimum
+====================
+
+
+Original Text:
+
+I would like to surprise my friend with the kindness of strangers by crowd funding her vet bill. Please take a look at the [gofundme <url> I have set up. Any and all donations are greatly appreciated. Even if you are unable to donate, shares on facebook and twitter will be very helpful. Thank you for taking the time to read my request.
+
+
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or emotional distress. It focuses on a positive action of crowdfunding for a friend's vet bill.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or indications of emotional distress supports a classification of minimum severity.

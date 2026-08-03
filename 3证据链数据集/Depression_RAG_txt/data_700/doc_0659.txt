@@ -1,0 +1,27 @@
+====================
+Post ID: 977
+Label: severe
+====================
+
+
+Original Text:
+
+I can’t stop sweating, the second I cough up phlegm there is immediately more and I’m like gagging on it, my nose is stuffed and I have to actively try to breathe, I feel so uncomfortable, I’m losing my mind. I’ve hit my breaking point and I’m just sobbing uncontrollably. I’m stressing because I’ve already had to use sick time at work this year and it’s only the first week, the house is covered in all of my sick germs and I don’t have the strength to disinfect it, the laundry is piling up and the house is messy. I probably sound like an absolute baby right now but I can’t do multiple days of being incapacitated. I feel like shit and can’t do anything I need to get done.
+
+
+
+PHQ-9 Evidence:
+
+sobbing uncontrollably, feeling like shit, losing my mind, stressing about work, feeling incapacitated
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being overwhelmed, hopelessness, and incapacity to manage daily tasks, which aligns with severe depressive symptoms.

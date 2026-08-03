@@ -1,0 +1,27 @@
+====================
+Post ID: 220
+Label: minimum
+====================
+
+
+Original Text:
+
+Anxiety my \*\*\*, that \*\*\*\* gave ME anxiety, being surrounded like that. * &#x200B; Skipping to college, at this point I really didn't care about anything anymore, and it didn't help that I met a girl who completely split me and my friend apart (that's a long story in of itself), and started skipping a lot of my classes. I had good grades in my computer programming class, because I was actually curious for a while, but that was about it.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a lack of care about anything and skipping classes, which may suggest low interest or pleasure in activities and low energy, but does not provide sufficient evidence for more severe symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by not caring about anything anymore)', '4': 'Feeling tired or having little energy (implied by skipping classes and lack of care)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses some symptoms related to low interest and energy, but there is no indication of more severe symptoms such as persistent sadness, feelings of worthlessness, or thoughts of self-harm.

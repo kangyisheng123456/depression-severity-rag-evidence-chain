@@ -1,0 +1,27 @@
+====================
+Post ID: 1039
+Label: moderate
+====================
+
+
+Original Text:
+
+It is why I started studying gender studies. My dads rage from my mum earning more then him, even though she gave him at least half whilst he had affaris and caused hell in our household and physically abused her. I have been in counselling since being in year 5 in junior school (I think 9 years of age) because they were fighting all night and I hadn't slept and they sussed there was something wrong. This continud until I was 19 and my dad left (which was dramatic in itself). Anyway, so i'm reading a book called Toxic Parents and it basically advisers people to confront their parents.
+
+
+
+PHQ-9 Evidence:
+
+Counseling since age 9 due to parental fighting, experiencing dramatic family issues, and exposure to physical abuse.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by the context of family issues and counseling)', '3': 'Trouble falling or staying asleep (implied by not sleeping due to parents fighting)', '4': 'Feeling tired or having little energy (implied by lack of sleep and stress from family issues)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself (implied by the context of family dynamics and abuse)', '7': 'Trouble concentrating on things (implied by the stress and family issues)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual has been in counseling for a significant period due to ongoing family conflict and exposure to abuse, indicating a sustained impact on mental health.

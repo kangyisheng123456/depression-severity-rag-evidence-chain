@@ -1,0 +1,27 @@
+====================
+Post ID: 2167
+Label: 
+====================
+
+
+Original Text:
+
+If you would like to donate, please go to: <url> My fundraising goal is high and I am struggling to reach it, so donations would be very much appreciated. You can also see what I have done so far to collect money if you click the link. Any donations are welcome, no matter how big or small. It would also be greatly appreciated if you could share this.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It focuses on fundraising and appreciation for donations.
+
+
+
+PHQ-9 Symptom Mapping:
+
+
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression in the text supports the classification of minimum severity.

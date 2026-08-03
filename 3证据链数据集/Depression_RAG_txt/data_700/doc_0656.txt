@@ -1,0 +1,27 @@
+====================
+Post ID: 963
+Label: moderate
+====================
+
+
+Original Text:
+
+I also always bite and pick at my lips, meaning I usually have a patch of dried blood. I also chew my nails (though I've found if I clip my nails almost everyday it goes away). I know these behaviors are typical of OCD but I don't have other OCD symptoms so I think it's just my anxiety. Any tips would be appreciated. Or if you just want to share your habits go ahead.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions biting and picking at lips, resulting in dried blood, and chewing nails, which are behaviors often associated with anxiety. However, there is no direct mention of depressive symptoms such as loss of interest, feeling down, or trouble sleeping.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the text does not provide evidence of depressive symptoms. The behaviors described are more indicative of anxiety rather than depression.
+
+
+
+Severity Reasoning:
+
+The known severity label is moderate, but the provided text does not support this classification based on the absence of depressive symptoms. The behaviors described do not align with the PHQ-9 criteria for moderate depression.

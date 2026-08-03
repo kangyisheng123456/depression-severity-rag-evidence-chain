@@ -1,0 +1,27 @@
+====================
+Post ID: 1173
+Label: minimum
+====================
+
+
+Original Text:
+
+That you're super grateful that you're alive and want to share what you have with everyone, or that you don't feel like you were one of the lucky ones. It's probably something she just stuffed. Who knows. But again, is my sister a survivor of 9/11 or a victim? I think she was missed in count of the walking wounded, until today."
+
+
+
+PHQ-9 Evidence:
+
+The text expresses gratitude for being alive and reflects on feelings of being a survivor versus a victim, indicating a complex emotional state but does not explicitly mention depressive symptoms such as loss of interest, sadness, or energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of explicit depressive symptoms in the text supports a classification of minimum severity.

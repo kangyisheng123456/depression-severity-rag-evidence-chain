@@ -1,0 +1,27 @@
+====================
+Post ID: 1525
+Label: minimum
+====================
+
+
+Original Text:
+
+I can have it in front of me and still overthink and ask my self over and over. Any advice or opinions? Thanks. P.S. I don’t suffer a lot when I’m busy at work or with friends.
+
+
+
+PHQ-9 Evidence:
+
+I can have it in front of me and still overthink and ask my self over and over. I don’t suffer a lot when I’m busy at work or with friends.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Overthinking may relate to little interest or pleasure in doing things.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses some difficulty with concentration and overthinking, but also notes that they do not suffer significantly when engaged in work or social activities, indicating a lack of pervasive depressive symptoms.

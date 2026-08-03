@@ -1,0 +1,27 @@
+====================
+Post ID: 2595
+Label: minimum
+====================
+
+
+Original Text:
+
+<url> Resume: <url> Thank you! !
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms related to depression, indicating a lack of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms mapped to PHQ-9 items.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, which corresponds to a total score of 0–4, indicating none or minimal depressive symptoms.

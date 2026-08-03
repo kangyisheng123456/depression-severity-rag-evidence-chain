@@ -1,0 +1,27 @@
+====================
+Post ID: 464
+Label: severe
+====================
+
+
+Original Text:
+
+But then I get angry so quickly and I feel terrible because I snapped at someone who didn’t deserve it and I just don’t understand where it comes from. Or I’ll suddenly start thinking about what happened to me and I’ll get really really depressed, again out of nowhere. One minute I’m functioning okay and the next I seem like someone else.   I don’t know if this is a symptom of my PTSD or if there’s something else mentally wrong with me that’s being piled on top of the PTSD. I was just recently diagnosed so I guess I’m still trying to figure out what’s the PTSD and what’s just me losing my mind.
+
+
+
+PHQ-9 Evidence:
+
+Anger, feeling terrible after snapping at someone, sudden onset of depression, feeling like someone else, confusion about mental state.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling really really depressed.', '3': 'Not explicitly mentioned.', '4': 'Feeling terrible after snapping at someone.', '5': 'Not explicitly mentioned.', '6': 'Feeling terrible about oneself after anger outbursts.', '7': 'Confusion about mental state indicates trouble concentrating.', '8': 'Feeling like someone else may imply changes in movement or behavior.', '9': "Thoughts about losing one's mind may indicate distress but does not explicitly mention self-harm."}
+
+
+
+Severity Reasoning:
+
+The individual experiences significant emotional fluctuations, including intense anger and sudden depression, which suggests a high level of distress and impairment in functioning.

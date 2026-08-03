@@ -1,0 +1,27 @@
+====================
+Post ID: 133
+Label: minimum
+====================
+
+
+Original Text:
+
+During the pregnancy and after the (traumatic) birth of our first child in 2013, symptoms started to intensify, including lots of depression, some manic behavior, and periodic angry outbursts. Somewhere in there we settled on a very (relatively speaking) effective combination of mental health meds that stabilized symptoms. We had our second child in 2015, after which an injury led to the discovery of a debilitating and incurable connective tissue disorder. The symptoms from this have been getting worse since then, and a good chunk of time from 2015 until now has been discovering what’s going on, coming to grips with a new reality, and managing those symptoms. Overall we’ve had a very healthy supportive relationship with strong shared values.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions 'lots of depression' and 'periodic angry outbursts', but does not provide specific frequency or duration for these symptoms. Other symptoms related to the traumatic birth and ongoing health issues are implied but not explicitly detailed in terms of frequency.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things - Not explicitly mentioned.', '2': "Feeling down, depressed, or hopeless - Mentioned as 'lots of depression'.", '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early - Not mentioned.', '4': 'Feeling tired or having little energy - Not mentioned.', '5': 'Poor appetite or overeating - Not mentioned.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down - Not mentioned.', '7': 'Trouble concentrating on things, such as reading or watching television - Not mentioned.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless - Not mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way - Not mentioned.'}
+
+
+
+Severity Reasoning:
+
+The text indicates the presence of depressive symptoms but lacks specific frequency information for a formal PHQ-9 score. The mention of 'lots of depression' suggests some level of distress, but without quantifiable data, it does not meet the criteria for mild or higher severity.

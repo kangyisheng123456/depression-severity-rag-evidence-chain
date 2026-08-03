@@ -1,0 +1,27 @@
+Post ID: 750
+
+Label: moderate
+
+Original Text:
+
+I don't get anxious over things that I know won't happen and i don't get anxious in social situations, but i feel like if i stay with my dad, who right now especially needs someone to be with him, I'll be thrown into an inescapable pit of despair because all I'll do is worry about him. But if I leave, I'll be the loneliest person on the planet, and I'll still worry about him because he's my dad and i really do love him. Not only that, but im a college student who takes 14-16 units a semester and I'll have to start working 30-40 hours to move out and i just feel like i can't do it anymore. I have friends who back me up in everything that i do but some days (like today) its not enough. I just want to be at least at peace with myself but no matter what option i choose i can't even manage that.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of despair and worry about their father's well-being, indicating a sense of hopelessness. They mention feeling overwhelmed by their responsibilities as a college student and the pressure of needing to work, which contributes to their feelings of being unable to cope. They also express a desire for peace with themselves but feel that no option provides relief, suggesting a lack of interest in activities that would typically bring joy.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual demonstrates multiple symptoms associated with moderate depression, including feelings of hopelessness, fatigue, and difficulty concentrating. The expressed emotional distress and overwhelming sense of responsibility contribute to a moderate severity classification.
+
+Classification Rationale:
+
+Given the presence of several symptoms that align with moderate depression, including feelings of despair and being overwhelmed, the classification as moderate is appropriate. The individual is experiencing significant emotional distress that affects their daily functioning.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from mental health professionals, explore coping strategies for managing stress, and consider discussing their feelings with trusted friends or family members.

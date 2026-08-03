@@ -1,0 +1,27 @@
+====================
+Post ID: 2455
+Label: 
+====================
+
+
+Original Text:
+
+I have tried every basic medicine like Prozac, Zoloft, etc. right now I take 15 of Buspar twice a day, Effexor 150 once, and 30 of Vyanse twice a day. I can’t get out of bed or do anything without Vyvanse even though it lasts maybe 5 hours. Ican sorta tell a difference from the Effexor, like I don’t feel as emotional. But I still experience severe anxiety almost every day and it does nothing to help my panic attacks.
+
+
+
+PHQ-9 Evidence:
+
+severe anxiety almost every day, can't get out of bed, experience panic attacks
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 4: Feeling tired or having little energy; Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by severe anxiety and panic attacks)
+
+
+
+Severity Reasoning:
+
+The presence of severe anxiety and the inability to get out of bed indicate significant impairment in daily functioning, which aligns with moderate to severe depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2021
+Label: 
+====================
+
+
+Original Text:
+
+I told her I wanted to stay because I was told I was one of the best in the club, and for a while I was in the England squad. She convinced me “they probably say this to everyone to make them stay” and I believed her. I wasn’t allowed to wash, style my hair, shave or choose my own clothes. If I did any of these things a landslide of arguments would arise. “Who are you trying to impress?
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being controlled and a lack of autonomy, but does not explicitly mention symptoms such as sadness, hopelessness, or other depressive symptoms outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating that there are no or minimal depressive symptoms present based on the provided text.

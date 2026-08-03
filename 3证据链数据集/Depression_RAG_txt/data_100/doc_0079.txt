@@ -1,0 +1,27 @@
+====================
+Post ID: 120
+Label: moderate
+====================
+
+
+Original Text:
+
+I have neuropathy in my feet and clinical depression and rage bouts. I have no insurance, no treatment, no medication. Just myself and my family to keep me going. My wife has fibromyalgia, which characterizes itself through chronic fatigue, chronic pain, as well as depression with severe anxiety. I am currently pending for disability, while basically killing myself doing Amazon Flex runs to make some semblance of money.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions experiencing clinical depression, rage bouts, and the stress of financial instability due to lack of insurance and treatment. They also reference their wife's chronic pain and depression, which may contribute to their own mental health struggles.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by the mention of struggling with depression and financial stress).', '2': 'Feeling down, depressed, or hopeless (explicitly stated as clinical depression).', '4': 'Feeling tired or having little energy (implied by the mention of chronic fatigue and the stress of work).', '6': 'Feeling bad about yourself, feeling like a failure (implied by the financial struggles and lack of treatment).', '9': "Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by the phrase 'killing myself' in the context of work stress)."}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of clinical depression and hopelessness, along with significant stressors such as financial instability and the burden of caregiving for a spouse with chronic illness. These factors contribute to a moderate level of depressive symptoms.

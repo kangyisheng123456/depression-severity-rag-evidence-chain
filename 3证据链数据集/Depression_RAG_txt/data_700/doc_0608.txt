@@ -1,0 +1,27 @@
+====================
+Post ID: 905
+Label: moderate
+====================
+
+
+Original Text:
+
+In my mind I am in control of this, I don’t feel I ‘have’ to try. I can get away. It’s like I’m using drugs to escape but I’m not on drugs I’m just dissociating to a place I want to be. I feel that if I was forced to be in reality I’d be just as angry and terrified as a drug addict in rehab. I don’t know what to do.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of anger and terror related to reality, dissociation as an escape mechanism.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anger and terror, indicating significant emotional distress. The mention of dissociation suggests a coping mechanism for overwhelming feelings, which aligns with moderate depressive symptoms.

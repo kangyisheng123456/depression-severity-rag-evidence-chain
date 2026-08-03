@@ -1,0 +1,27 @@
+====================
+Post ID: 1556
+Label: mild
+====================
+
+
+Original Text:
+
+He says he doesn’t remember this happening. But he has a short fuse as it is. He’s temperamental, out of work, depressed, has a family history of substance abuse, and was recently diagnosed with bipolar 2. I truly believed this would be “rock bottom” and serve as a wake up call to turn his life around. It wasn’t.
+
+
+
+PHQ-9 Evidence:
+
+depressed, short fuse, temperamental, out of work, family history of substance abuse, recently diagnosed with bipolar 2
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits symptoms of feeling depressed and has a short fuse, which may indicate irritability. However, there is no indication of more severe symptoms such as significant self-harm thoughts or pervasive functional impairment.

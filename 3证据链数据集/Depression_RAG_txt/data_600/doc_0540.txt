@@ -1,0 +1,27 @@
+====================
+Post ID: 810
+Label: moderate
+====================
+
+
+Original Text:
+
+I was diagnosed with an anxiety disorder and another mental disorder recently. I did some googling and saw that it seems that people with mental disorders as well as other disabilities are eligible to apply for Disability Cards in my countries. They include certain perks such as being allowed to go to a theme park for free. My aunt has a husband with diabetes. I sent her a screenshot of the info and asked if he could apply as well as there are perks.
+
+
+
+PHQ-9 Evidence:
+
+I was diagnosed with an anxiety disorder and another mental disorder recently.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The mention of being diagnosed with a mental disorder suggests the presence of depressive symptoms, which aligns with moderate severity.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1781
+Label: minimum
+====================
+
+
+Original Text:
+
+It is quite annoying. I get diarrhea when I get panic attacks and then need to shower thoroughly to get myself cleaned up because it is disgusting. I also get hypochondriac thoughts and sometimes panic so badly I call 911 and have an ambulance sent. Thankfully I have not done that today. This is so annoying, this fight-or-flight response.
+
+
+
+PHQ-9 Evidence:
+
+The individual experiences panic attacks, hypochondriac thoughts, and a fight-or-flight response, but does not report feelings of depression, hopelessness, or other depressive symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the symptoms described do not align with the specific depressive symptoms outlined in the PHQ-9.
+
+
+
+Severity Reasoning:
+
+The text does not indicate any depressive symptoms such as loss of interest, feelings of sadness, or changes in appetite or sleep, which are necessary for a higher severity classification.

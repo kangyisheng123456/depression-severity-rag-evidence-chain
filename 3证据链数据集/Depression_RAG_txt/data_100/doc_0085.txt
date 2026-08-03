@@ -1,0 +1,27 @@
+====================
+Post ID: 134
+Label: minimum
+====================
+
+
+Original Text:
+
+u mind you my mom is 5’1 and he is 5’9. now her jaw hurts and pops when she opens it wide. so this is my dilemma: i am a very emotional person. my emotional skin is raw and any slight change in others affects me greatly. side note: i had developed ptsd growing up from being scared of my older brother (saw him and heard him fighting with my family many many times growing up) but since he moved out for good (i hope) its gone away.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions being a very emotional person and having a raw emotional state, which suggests sensitivity to changes in others. It also references a history of PTSD related to childhood experiences, but does not indicate current depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Emotional sensitivity could relate to feeling down or hopeless, but not directly stated.', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses emotional sensitivity and a history of PTSD, but there are no clear indications of current depressive symptoms as per the PHQ-9 criteria. The mention of emotional sensitivity does not equate to depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 773
+Label: severe
+====================
+
+
+Original Text:
+
+Everything about my existence was a burden to her. I wasn't exposed to one huge trauma. I was little traumas over a long period of time. I know feel very unsafe all the time and scare. I'm constantly afraid of I don't know what.
+
+
+
+PHQ-9 Evidence:
+
+I know feel very unsafe all the time and scare. I'm constantly afraid of I don't know what.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_4': 'Feeling tired or having little energy.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of being a burden, constant fear, and a sense of unsafety, which align with severe depressive symptoms.

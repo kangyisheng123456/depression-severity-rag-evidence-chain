@@ -1,0 +1,27 @@
+====================
+Post ID: 303
+Label: minimum
+====================
+
+
+Original Text:
+
+He was going to choke the name out of me. I am his 24/7 caregiver i do not have time to cheat even if i wanted. He said i would die if i didnt tell him. He snapped out of it. That was a couple days ago and i am finding out how close i really came to dying.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a situation of extreme stress and potential danger, but does not explicitly mention symptoms such as low mood, lack of interest, sleep issues, or energy levels that would align with the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Implied risk of self-harm or death'}
+
+
+
+Severity Reasoning:
+
+The text suggests a high-stress situation and a potential risk of harm, but does not provide evidence of depressive symptoms as defined by the PHQ-9. The absence of specific symptoms leads to a classification of minimum severity.

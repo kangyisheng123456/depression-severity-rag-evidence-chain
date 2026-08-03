@@ -1,0 +1,27 @@
+Post ID: 1882
+
+Label: severe
+
+Original Text:
+
+I don't want to feel like a burden to anyone anymore and to myself so the feeling of wanting to die didn't go away. I don't know how to deal with myself or with other people since I feel like I should just get over it and continue with my life but I can't and I'm 22. Am I exaggerating? Am I just so weak that I can't deal with what happened to me that I can't normally continue with my life? I was a good student and a good friend.
+
+PHQ-9 Evidence:
+
+The feeling of wanting to die didn't go away.
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses persistent thoughts of wanting to die, indicating significant distress and a potential risk for self-harm, which aligns with severe depression symptoms.
+
+Classification Rationale:
+
+The presence of suicidal thoughts and feelings of being a burden suggests a high level of emotional pain and impairment, justifying the severe classification.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or counseling, and consider safety planning to address suicidal thoughts.

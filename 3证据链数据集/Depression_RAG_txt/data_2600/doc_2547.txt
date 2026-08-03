@@ -1,0 +1,27 @@
+====================
+Post ID: 2552
+Label: 
+====================
+
+
+Original Text:
+
+I have reduced my drinking a ton since i started it and by the second week I could already feel a major improvement in my anxiety and mental clarity, but it may have been largely due to my reduction in alcohol. In the past three days I have felt myself beginning to spiral and today I am feeling very very dark, very disconnected. I am such a low dosage I am wondering if maybe it's just not working and what I thought was it working was actually just reducing the alcohol intake? Because now all I want to do is crawl into bed.. or drink.. fantasizing about self harm. I also feel like I'm just obsessed with feeling bad and I am doing this to myself.
+
+
+
+PHQ-9 Evidence:
+
+feeling very very dark, very disconnected; fantasizing about self harm; feeling bad
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of deep sadness and disconnection, along with thoughts of self-harm, which are significant indicators of severe depression.

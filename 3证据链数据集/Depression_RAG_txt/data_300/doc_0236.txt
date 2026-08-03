@@ -1,0 +1,27 @@
+====================
+Post ID: 368
+Label: severe
+====================
+
+
+Original Text:
+
+He purposely said the most hurtful things to me during our break up to make himself feel better. And one of the worst things of all, like I mentioned earlier, he sexually assaulted and that also happened when he knew we were breaking up. Knowing how terrible of a person he is that some people have even told me he is a narcissist or sociopath, I don't know why I still think I should have just stayed, why I should have just seen if he could change despite how he never tried to change throughout our years together. I just want to stop myself from thinking this way and fully move on and have myself realize I am so much better off, and I even try to remind myself of all the bad things he has done but it seems that lingering thought of, "Well, was it ever that bad?" keeps returning.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of worthlessness and self-blame, as the individual questions why they didn't stay in a harmful relationship despite recognizing the partner's abusive behavior. There is also a mention of intrusive thoughts about the relationship, suggesting difficulty in moving on.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress related to a past abusive relationship, including feelings of worthlessness and persistent negative thoughts about the relationship. These symptoms align with severe depression as they indicate a high level of emotional turmoil and difficulty in coping.

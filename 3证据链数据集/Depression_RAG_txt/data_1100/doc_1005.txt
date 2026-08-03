@@ -1,0 +1,27 @@
+====================
+Post ID: 1445
+Label: minimum
+====================
+
+
+Original Text:
+
+I can recall one situation where I was accused of taking her credit card (I was 6 years old and before we had computers), the one she left in store, so decided to ransack my bedroom, destroying most of the gifts I got the Christmas. This resulted in being given a crumpled, unapologetic five-pound note. No sorry, nothing said, just the silence and dark stair. From a young age I was subjected to social seclusion, I was not allowed to hang out with any of the local kids in my town. Apparently, they were all ‘bad’ children and believed I would be influenced by them resulting in becoming, well I am not to sure what she expected.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of social seclusion and a lack of support or understanding from a caregiver, but does not explicitly mention symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of depressive symptoms as defined by the PHQ-9, such as persistent sadness or loss of interest. The experiences described may indicate emotional distress but do not meet the criteria for mild depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1893
+Label: minimum
+====================
+
+
+Original Text:
+
+Hey guys, I'm 31, moved to a new city with my wife for the first time back in October, and am experiencing on and off anxiety for more or less the first time in my life. A couple quick questions: 1. How do I know whether I should see a psychologist or a psychiatrist?
+
+
+
+PHQ-9 Evidence:
+
+experiencing on and off anxiety
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as anxiety is not a symptom listed in the PHQ-9.
+
+
+
+Severity Reasoning:
+
+The text indicates the presence of anxiety but does not provide evidence of depressive symptoms as defined by the PHQ-9.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2331
+Label: 
+====================
+
+
+Original Text:
+
+I guess 15 years later and I haven't put being bullied in high school behind me. Probably doesnt help that I'm unsecured about my body and feel that everyone is judging me because I'm a personal trainer lol... *sigh* . i look fine, just not up to par with more serious gym dwellers. And work performance? Well personal training is a sales gig.
+
+
+
+PHQ-9 Evidence:
+
+I haven't put being bullied in high school behind me. I'm insecure about my body and feel that everyone is judging me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of insecurity and lingering effects from past bullying, which may indicate some level of depressive symptoms, but does not provide evidence of more severe symptoms or frequency.

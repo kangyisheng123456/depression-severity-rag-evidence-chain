@@ -1,0 +1,27 @@
+====================
+Post ID: 114
+Label: minimum
+====================
+
+
+Original Text:
+
+Oh fucking boy! My ex boyfriend made me think he was Prince Charming, but then it turned out he was just an asshole who wanted to date my ex bully/stalker. She is JUST like me because she was obsessed with me for one and a half years. She is a prettier me, so instead of leaving me like a normal person, he abused me and used his incredibly strong narcissism to make every problem I had about him. He tried to make me dump him so his plan would all correlate.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of betrayal and frustration related to a past relationship, but does not indicate persistent depressive symptoms such as low mood, loss of interest, or changes in sleep or appetite over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Feeling down, depressed, or hopeless (implied frustration and sadness about the relationship)', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. While there are expressions of emotional distress, they do not meet the criteria for mild depression.

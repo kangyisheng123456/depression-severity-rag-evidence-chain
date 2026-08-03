@@ -1,0 +1,27 @@
+====================
+Post ID: 1168
+Label: minimum
+====================
+
+
+Original Text:
+
+I've been homeless for a couple days since my roommate completely screwed me by not paying rent for 5 months and hid notices from me. I only had a week to move out, and get things into storage. I was able to find a roof to sleep under for a short time but it's severely roach infested and I have to sleep on the floor. There isn't anything availible at my price range, certainly not on that short of a notice. I had a few prospects but they went to other people.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions feeling stressed due to homelessness and the situation with their roommate, but there are no specific symptoms of depression such as persistent sadness, loss of interest, or changes in sleep or appetite indicated in the text.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are explicitly supported by the text.
+
+
+
+Severity Reasoning:
+
+The text describes a challenging situation but does not provide evidence of depressive symptoms as defined by the PHQ-9. The individual is experiencing stress related to their living situation rather than symptoms of depression.

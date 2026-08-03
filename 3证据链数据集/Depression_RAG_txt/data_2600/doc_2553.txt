@@ -1,0 +1,27 @@
+====================
+Post ID: 2546
+Label: 
+====================
+
+
+Original Text:
+
+Lately I have started having some unusual episodes. \### Introduction I  have never had flashbacks as far as I know, but I was always upset every time somebody unexpectedly grabbed me, or worse, inflicted me some pain,  even if accidentally. If I saw that coming, than OK, but if not, I was  instantly teleported to a very bad place, emotionally. I was not  experiencing something I could call flashbacks, but there sure were very dark, painful and overwhelming feelings.
+
+
+
+PHQ-9 Evidence:
+
+Lately I have started having some unusual episodes. I was always upset every time somebody unexpectedly grabbed me, or worse, inflicted me some pain, even if accidentally. I was not experiencing something I could call flashbacks, but there sure were very dark, painful and overwhelming feelings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'upset when unexpectedly grabbed or hurt', '2': 'dark, painful and overwhelming feelings'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of upset and emotional distress in response to specific triggers, but does not provide evidence of persistent depressive symptoms or significant impairment in daily functioning. The experiences described do not meet the criteria for moderate or severe depression.

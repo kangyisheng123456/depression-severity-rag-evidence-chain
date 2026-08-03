@@ -1,0 +1,27 @@
+====================
+Post ID: 1829
+Label: moderate
+====================
+
+
+Original Text:
+
+I keep on getting crap from non work people about oh just fly. I try to psyche myself up to do it but after the 5 minutes of feeling like “yeah I can do it” I feel beyond tense. Anyone been in a similar spot? What did you end up doing? Thanks!
+
+
+
+PHQ-9 Evidence:
+
+Feeling beyond tense when trying to psyche up to fly.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant tension and difficulty in managing their feelings about flying, which suggests a level of distress that aligns with moderate depressive symptoms.

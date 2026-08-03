@@ -1,0 +1,27 @@
+====================
+Post ID: 377
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi all. I recently moved to another country and it pretty much cost everything to get set up here. My roommate just moved out to start a new chapter with their significant other, taking pretty much all the furniture with them and naturally, rent has gone up. I'm wiped out until the 17th. I, my wife and daughter would appreciate any help to tide us over.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of being wiped out and mentions financial stress due to moving and increased rent, but does not indicate persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Feeling wiped out (implies low energy)', '5': 'Financial stress (implies poor appetite or overeating)', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses situational stress and fatigue but does not report symptoms that would indicate a moderate or severe level of depression. The mention of being 'wiped out' suggests temporary exhaustion rather than a persistent depressive state.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1700
+Label: mild
+====================
+
+
+Original Text:
+
+Hello my name is jake I am 17 years old and I need some help I'll give you a bit of back story Ever since I was 5 my mother was always drunk everdently she was an alcoholic and whenever she was drunk she got very agressive and to cut a long story short she abused me for over 8 years not only physically but mentally too and when I was 15 I finally spoke out and went to turn to the authorities but they didn't help they sent me back to my mum countless times and in then end I put myself into care I refused to go back I have been in care for a year and a couple months now but ever since just before chirstmas I've been having these night terrors ( which I have reason to believe that it is ptsd ) I have viscous flash backs of my mother doing all them things too me and I wake up screaming , sweating , and as a instinct ready to fight and it lasts for a good 15 mins which is horrible What I'm trying to get at is , is there any coping mechanisms that you can suggest because I feel useless and helpless at this point
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being useless and helpless, which may indicate low self-worth and emotional distress. They also describe experiencing night terrors and flashbacks, which can be associated with feelings of anxiety and distress related to past trauma.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down': 'Expresses feeling useless and helpless.', 'Trouble concentrating on things, such as reading or watching television': 'Experiencing night terrors and flashbacks may affect concentration and mental focus.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of worthlessness and helplessness, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness, significant sleep disturbances, or self-harm thoughts.

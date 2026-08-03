@@ -1,0 +1,27 @@
+====================
+Post ID: 1929
+Label: minimum
+====================
+
+
+Original Text:
+
+So I'm unemployed, broke, no car or drivers licence (its suspended due to unpaid tickets). Unemployment ran out a month ago and I have no savings. I got a 5 day sheriff lockout two days ago and have until Monday morning to clear out. I pretty much have to leave my stuff behind because I can't afford storage nor can I take it with me on the streets. I'm in the San Fernando valley, Los Angeles County California.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being unemployed, broke, and facing a sheriff lockout, indicating significant life stressors. However, there are no explicit mentions of depressive symptoms such as lack of interest, feelings of hopelessness, sleep issues, fatigue, poor appetite, self-esteem issues, concentration problems, restlessness, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because, while the individual is experiencing significant life challenges, there are no clear indications of depressive symptoms as defined by the PHQ-9.

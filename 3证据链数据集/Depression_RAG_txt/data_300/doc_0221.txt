@@ -1,0 +1,27 @@
+====================
+Post ID: 351
+Label: severe
+====================
+
+
+Original Text:
+
+my gf dumped me and was honest .. you are the sweetest guy and made me feel like angel but sorry i can’t handle you scar and it embarrasses me in public and her friends made fun of her for being in a relationship with a scarface . i always hate my life because of this scar ... im tired and always stay at home to avoide people there just no solution for it and i don’t blame my ex she was crying when she told me the truth ... the real problem is people judment im a very nice person and people just think im a bad guys who got this scar from a fight TlDR ; Got dumped because of a scar on my face and i don’t think there would be any girl who loves me and accept me .. is there any girl on earth would accept to be in a relation ship with someone who looks like a criminal? ..i don’t know why im writing this post just want to let it out .. Thank you
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of worthlessness and self-hatred due to their scar, indicating low self-esteem. They mention feeling tired and avoiding people, which suggests a lack of energy and social withdrawal. The statement about not believing anyone would love them and questioning their worth indicates hopelessness. The mention of hating life and feeling embarrassed in public also points to significant emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned, but implied through feelings of worthlessness.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Feeling tired or having little energy.', '4': 'Avoiding people and staying at home.', '5': 'Implied poor self-image due to the scar.', '6': 'Feeling bad about oneself and questioning self-worth.', '7': 'Trouble concentrating is not explicitly mentioned but could be inferred from emotional distress.', '8': 'Implied restlessness or agitation due to social avoidance.', '9': 'Thoughts of self-worthlessness and questioning if anyone would love them.'}
+
+
+
+Severity Reasoning:
+
+The text reflects significant emotional distress, including feelings of worthlessness, hopelessness, and social withdrawal. The individual expresses a strong negative self-image and a belief that they will not find love due to their appearance, which aligns with severe depressive symptoms.

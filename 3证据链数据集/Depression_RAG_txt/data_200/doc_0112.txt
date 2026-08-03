@@ -1,0 +1,27 @@
+====================
+Post ID: 181
+Label: minimum
+====================
+
+
+Original Text:
+
+I also have pretty bad dissociative episodes which I've had since I was about 5. Anyway, a month ago I was prescribed prazocin to take before bed and I'm just on 1mg since I just started it. I'm wondering if anyone has had success with this med? Because I've gotten to a point in my life where I'm so run down that I just can't anymore. I don't know if I should even bother going up in dose or if it's just another waste of energy
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feeling run down and questioning whether to increase medication dosage, which may indicate a lack of energy or motivation, but does not provide specific frequency of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Implied feeling run down (could relate to sleep issues)', '4': 'Feeling run down (implies little energy)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feeling run down but does not provide evidence of significant depressive symptoms or frequency that would indicate a higher severity level.

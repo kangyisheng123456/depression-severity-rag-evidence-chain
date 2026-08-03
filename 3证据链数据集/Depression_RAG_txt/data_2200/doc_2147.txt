@@ -1,0 +1,27 @@
+====================
+Post ID: 2150
+Label: 
+====================
+
+
+Original Text:
+
+I can't ask my family because they don't have the kind of money to help me. If anyone can help me even just a little bit, I would be ridiculously grateful. I just can't even express what this has done to us. Yes, the bills are paid, but now we're so anxious that we barely leave the house due to panic attacks. I've done things like ubereats but $15 here and there isn't even making a dent in what I need.
+
+
+
+PHQ-9 Evidence:
+
+anxious that we barely leave the house due to panic attacks
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of anxiety and panic attacks, which suggest some level of distress, but does not provide evidence of depressive symptoms such as low mood, lack of interest, or energy loss that would indicate a higher severity.

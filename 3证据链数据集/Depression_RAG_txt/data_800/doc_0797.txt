@@ -1,0 +1,27 @@
+====================
+Post ID: 1174
+Label: minimum
+====================
+
+
+Original Text:
+
+I look in the mirror and all I see is fat, even though I'm smaller than a lot of people. Secondly, my sister decided to let my ex, who I broke up with, move in with her, and his new boyfriend. She intentionally told my brother not to tell me about the situation, and then she says that I wouldn't be upset if I didn't love him still. I'm not upset because I still love him. I'm upset because she's my sister.
+
+
+
+PHQ-9 Evidence:
+
+I look in the mirror and all I see is fat, even though I'm smaller than a lot of people. I'm upset because she's my sister.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'I look in the mirror and all I see is fat', '6': "I'm upset because she's my sister"}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of dissatisfaction with their body image and emotional upset related to a family situation, but there are no indications of pervasive depressive symptoms or significant impairment.

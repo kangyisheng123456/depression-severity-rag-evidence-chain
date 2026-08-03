@@ -1,0 +1,27 @@
+====================
+Post ID: 1249
+Label: minimum
+====================
+
+
+Original Text:
+
+Note: it was a mistake to sign the lease as I should have considered what would happen if 1 person lost their job. 6. I was notified 1 month after I returned home I would be laid off as the group was being shut down. (Note I did not make very much (low middle-upper lower class)). 7.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses regret about signing a lease and mentions being notified of a layoff, indicating potential stress and concern about financial stability.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of regret and concern about job loss, which may suggest some level of distress, but does not provide evidence of significant depressive symptoms or frequency of occurrence.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1095
+Label: minimum
+====================
+
+
+Original Text:
+
+A <url> has been set up and I’m hoping to help get a bit more assistance from this community. He is one of the hardest working guys I know and I love him like a brother. You can tell by the amount already raised that he is a good man who has the support and love of his community, friends and family around him. It is quite costly to transfer the remains of a loved one across the globe though and there are medical expenses and final bills on top of this that need to be paid for. Any assistance this community is willing to offer would be very much appreciated.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses support and love for a community member in need, indicating a sense of connection and care, but does not mention any depressive symptoms or feelings of sadness, hopelessness, or other related issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or feelings in the text supports a classification of minimum severity.

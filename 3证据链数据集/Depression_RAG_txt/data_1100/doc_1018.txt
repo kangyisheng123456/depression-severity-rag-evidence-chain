@@ -1,0 +1,27 @@
+====================
+Post ID: 1465
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello everyone, A very close friend of mine was in an accident a few years ago and deals with PTSD. He has horrific nightmares that wake him up and keep him in a state of fright. We live in separate provinces, so when he does have his dreams it is difficult to comfort him. Each time he calls, and I struggle with what to say on the phone.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions that the friend deals with PTSD and has horrific nightmares that wake him up and keep him in a state of fright.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Horrific nightmares that wake him up', '4': 'State of fright may indicate feeling tired or having little energy', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The evidence provided does not indicate the presence of depressive symptoms as defined by the PHQ-9. The focus is on PTSD symptoms rather than depression.

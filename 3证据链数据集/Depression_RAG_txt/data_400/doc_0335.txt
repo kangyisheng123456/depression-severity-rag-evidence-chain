@@ -1,0 +1,27 @@
+====================
+Post ID: 528
+Label: severe
+====================
+
+
+Original Text:
+
+We had an argument, then he started trying to break my phone by bending it. I intervened and begged him not to and he stopped short of breaking it. I was a domestic violence victim before in a previous relationship and I buried those memories, but this incident made me remember some of those memories and I feel traumatized and scared to be experiencing the same things again. I feel scared and I don't know if this would escalate into something worse. We don't have kids, and we've been married for a couple months.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being traumatized and scared, which may indicate feelings of hopelessness and anxiety. The reference to past domestic violence suggests a significant emotional burden and distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual describes a traumatic experience that has resurfaced due to a recent argument, indicating significant emotional distress. The fear of escalation and recalling past trauma suggests a severe impact on mental health.

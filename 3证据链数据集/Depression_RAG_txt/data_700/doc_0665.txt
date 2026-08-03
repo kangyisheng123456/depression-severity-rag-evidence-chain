@@ -1,0 +1,27 @@
+====================
+Post ID: 992
+Label: minimum
+====================
+
+
+Original Text:
+
+The warmth of the sun encapsulates you, and you welcome it, and feel it energizing you. You’re so tired. You want to stop swimming. When you’re close enough, you can see the blue sky, its image wavering back and forth at the surface of the water. You feel it, you see it, you want it, and you think you can finally have it.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of tiredness and a desire to stop swimming, but does not indicate any other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+4. Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The presence of only one symptom, which is related to tiredness, suggests minimal depressive symptoms.

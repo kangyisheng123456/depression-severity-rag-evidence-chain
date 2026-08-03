@@ -1,0 +1,27 @@
+Post ID: 280
+
+Label: moderate
+
+Original Text:
+
+When I get stressed and angry and blow up, I find myself blaming and cursing God a lot for the situation that has made me angry. Like He has always had it out to get me. Afterwards I feel so stupid and ashamed for my outbursts, usually over very trivial thing. I was diagnosed with severe depression and anxiety disorder however I never told my psych or therapist about this part of me because I just don't like talking about it. I have a child now who is turning 18 mo old, and yesterday I had another big outburst when driving with her due to a stupid road rage issue.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anger, stress, and shame related to outbursts, indicating emotional distress. They mention being diagnosed with severe depression and anxiety disorder, which suggests ongoing mental health challenges.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied through feelings of shame and anger).', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy (implied through emotional distress).', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure (expressed through shame after outbursts).', '7': 'Trouble concentrating on things (implied through road rage and anger management issues).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied through emotional outbursts).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not explicitly mentioned, but the severity of emotions could suggest risk).'}
+
+Severity Reasoning:
+
+The individual has been diagnosed with severe depression and anxiety disorder, indicating significant emotional distress. The expression of anger and shame, along with the inability to manage outbursts, suggests a level of dysfunction consistent with moderate severity.
+
+Classification Rationale:
+
+The combination of emotional distress, shame, and difficulty managing anger points to moderate depressive symptoms. The individual has not reported a total score but has a known severity label of moderate, which aligns with the expressed symptoms.
+
+Intervention Strategy:
+
+Encourage the individual to discuss their feelings with a mental health professional, consider anger management techniques, and explore coping strategies for stress. Support groups or therapy focused on parenting and emotional regulation may also be beneficial.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1809
+Label: minimum
+====================
+
+
+Original Text:
+
+Alright, I'll try to keep this as short as possible. **Some Background:** I have a co-worker we'll call Pamela. Pamela is disabled from complications and defects from when she was born; she has a brain shunt, and some cognitive issues. However, it's not enough to impair her too greatly obviously because she has worked in the call center I work at for about 12 years or so, and in other call centers before this. She receives accommodations for a disability at work though, such as having to meet less strict stats (like time per phone call, or time spent working offline) and being allowed to take a "rest" break if her disability causes her issues.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms of depression as defined by the PHQ-9. It focuses on a co-worker's disability and accommodations at work without mentioning feelings of sadness, hopelessness, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms indicates that the individual does not exhibit signs of depression.

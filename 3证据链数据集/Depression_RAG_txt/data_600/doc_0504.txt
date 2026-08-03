@@ -1,0 +1,27 @@
+====================
+Post ID: 748
+Label: mild
+====================
+
+
+Original Text:
+
+My memory goes, I panic, breakdown, rock back and forth, sit in closets. It sucks. But it's kind of relieving at the same time because while I'm broken I'm not choosing to be dramatic. I'm not just being manipulative. It's not my fault.
+
+
+
+PHQ-9 Evidence:
+
+My memory goes, I panic, breakdown, rock back and forth, sit in closets.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by breakdown and panic)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by breakdown)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied by feeling broken)', '7': 'Trouble concentrating on things (implied by memory issues)', '8': 'Moving or speaking so slowly or being unusually fidgety (implied by rocking back and forth)', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of panic and breakdown, which suggest some level of distress. The mention of feeling broken and not choosing to be dramatic indicates a recognition of emotional struggle without severe self-harm thoughts.

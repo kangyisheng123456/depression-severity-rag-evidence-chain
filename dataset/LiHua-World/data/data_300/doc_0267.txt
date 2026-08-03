@@ -1,0 +1,27 @@
+Post ID: 946
+
+Label: severe
+
+Original Text:
+
+My nephew came over today and he has a bunch of bug bites on him. His mother is insisting they are flea bites but i posted pictures earlier and was told they look like bed bug bites. Idk what to do. I'm having a mental breakdown or something. I already have crippling depression and this is breaking me.
+
+PHQ-9 Evidence:
+
+crippling depression, having a mental breakdown
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+Severity Reasoning:
+
+The individual explicitly states they have 'crippling depression' and describes experiencing a 'mental breakdown,' indicating significant emotional distress.
+
+Classification Rationale:
+
+The presence of severe symptoms related to depression, particularly the mention of 'crippling depression,' aligns with the criteria for a severe classification based on the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or counseling, to address the severe symptoms and provide support.

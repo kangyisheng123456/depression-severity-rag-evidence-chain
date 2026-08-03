@@ -1,0 +1,27 @@
+====================
+Post ID: 2358
+Label: 
+====================
+
+
+Original Text:
+
+I blame myself. Almost all the time. Especially when I feel bad, I see the uncomfortable feelings as wrong in the first place, and that it's my fault that I feel bad. This makes me feel worse. When I feel worse because I hate myself, I hate myself for hating myself for feeling bad.
+
+
+
+PHQ-9 Evidence:
+
+I blame myself. Almost all the time. Especially when I feel bad, I see the uncomfortable feelings as wrong in the first place, and that it's my fault that I feel bad. This makes me feel worse. When I feel worse because I hate myself, I hate myself for hating myself for feeling bad.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses persistent self-blame and feelings of worthlessness, indicating significant emotional distress.

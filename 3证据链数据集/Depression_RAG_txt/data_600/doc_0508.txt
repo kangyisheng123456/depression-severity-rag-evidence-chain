@@ -1,0 +1,27 @@
+====================
+Post ID: 763
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm so scared I actually don't want to lose him. I love him. I love him so much. tl;dr: I've gotten gaslighted in my past relationships and it's caused me to have a lot of self doubt about my thoughts and feelings and question myself constantly. in this case I'm questioning if im actually losing feelings since I'm developing crushes on others.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses fear of losing their partner and mentions self-doubt about their thoughts and feelings due to past gaslighting experiences.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual shows signs of self-doubt and emotional distress related to their relationship, but there is no indication of persistent depressive symptoms or significant impairment in functioning.

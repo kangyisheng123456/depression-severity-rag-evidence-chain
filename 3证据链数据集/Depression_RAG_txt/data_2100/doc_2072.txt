@@ -1,0 +1,27 @@
+====================
+Post ID: 2067
+Label: 
+====================
+
+
+Original Text:
+
+I take solo back packing trips and my friends really see me as someone fearless and free-spirited. It makes opening up about my mental health issues kinda difficult because they can't "see" me acting this way. I have a lot of anxiety and depression issues around my romantic relationships. I also have depersonalization issues, and want to be alone more often then not. I think the fact that I can be so outgoing and positive most of the time, my friends don't realize that I struggle quite a bit some days.
+
+
+
+PHQ-9 Evidence:
+
+I have a lot of anxiety and depression issues around my romantic relationships. I also have depersonalization issues, and want to be alone more often than not. My friends don't realize that I struggle quite a bit some days.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anxiety and depression, particularly in the context of romantic relationships, which suggests the presence of depressive symptoms. The mention of wanting to be alone and struggling on some days indicates a level of distress that aligns with mild depressive symptoms.

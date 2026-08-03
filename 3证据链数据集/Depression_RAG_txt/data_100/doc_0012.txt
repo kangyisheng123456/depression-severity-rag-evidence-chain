@@ -1,0 +1,27 @@
+====================
+Post ID: 26
+Label: mild
+====================
+
+
+Original Text:
+
+For me, that doesn't HELP AT ALL. It just makes me feel like I'm just pissing him off, and my problem has suddenly become his, minimizing my emotions about it? (I hope that makes sense). He always says I need to be protected, but he doesn't understand that it's not an imminent threat in my life anymore, but a constant struggle and disability; that my brain works and processes things differently now and always will. I just feel so very alone when I talk to him.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of loneliness and a sense of being misunderstood, indicating emotional distress. They mention a constant struggle and disability related to their mental state, which suggests ongoing issues with mood and emotional regulation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual describes feelings of loneliness and emotional distress, which align with mild depressive symptoms. They do not indicate severe impairment or pervasive symptoms that would suggest a higher severity level.

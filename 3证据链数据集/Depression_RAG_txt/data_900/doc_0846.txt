@@ -1,0 +1,27 @@
+====================
+Post ID: 1242
+Label: mild
+====================
+
+
+Original Text:
+
+I haven't ever been triggered by my grandma(until now) and even though it made me upset I had a "well, it could be worse" mentality. So yesterday my grandma got mad. Really mad. She started screaming at me, calling me names, and then threw a book at me. This triggered the trauma from my mom.
+
+
+
+PHQ-9 Evidence:
+
+upset, triggered trauma
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being upset and triggered by a traumatic experience, indicating some level of emotional distress.

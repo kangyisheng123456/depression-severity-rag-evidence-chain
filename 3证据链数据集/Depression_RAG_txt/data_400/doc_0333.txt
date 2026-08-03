@@ -1,0 +1,27 @@
+====================
+Post ID: 522
+Label: severe
+====================
+
+
+Original Text:
+
+I never felt so uncomfortable and scared other than the night he did put his hands on me and it was exact same feeling today. That was the scariest part. It felt like that night never ended and I was just at the peak of emotion. I know most of you will say ‘you need to leave’ or something obvious - yes I know. But things aren’t that easy and than there’s a me that is holding on to a stupid fucking thread of hope that he, of all people, will change.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of discomfort, fear, and emotional distress related to a traumatic experience, indicating significant psychological impact. The mention of holding on to a 'thread of hope' suggests a struggle with hopelessness, which aligns with depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual describes intense emotional distress and fear, which are indicative of severe depressive symptoms. The reference to a traumatic experience and the ongoing emotional turmoil suggests a high level of psychological suffering.

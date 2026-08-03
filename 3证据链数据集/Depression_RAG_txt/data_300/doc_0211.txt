@@ -1,0 +1,27 @@
+====================
+Post ID: 336
+Label: minimum
+====================
+
+
+Original Text:
+
+We couldn’t have Thanksgiving because of money struggles in the family. I am here begging and pleading for help to get some food in our cupboards to help hold us over as long as we can. I’m counting down the days until tax season so we can fill up the pantry! We receive about $700 each year from the Wisconsin Homestead Tax Credit which is what we use to catch up on bills, prescriptions, and to stock up on food. It’s extremely heart wrenching when my own mother or grandchildren cannot have a bowl of cereal because there’s no milk and guess what, no cereal.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of distress related to financial struggles and the inability to provide basic needs for family members, but does not explicitly mention symptoms such as low mood, lack of interest, or energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied distress about financial situation', '3': 'Not mentioned', '4': 'Implied through the mention of struggles', '5': 'Implied through lack of food', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates distress due to financial issues and the impact on family well-being, but does not provide evidence of persistent depressive symptoms as defined by the PHQ-9.

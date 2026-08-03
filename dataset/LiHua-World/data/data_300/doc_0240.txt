@@ -1,0 +1,27 @@
+Post ID: 2683
+
+Label: minimum
+
+Original Text:
+
+My girlfriend - let's call her Moon, has been best mates with "Toe" for about two years now. They met at uni where they are now third years. I've always found toe to be a little abrasive and judgemental, but we got along pleasantly enough for the first few months of my relationship with moon. I've now been dating moon for ten months, and for he last seven, toe has been nasty to me face-to-face ( but only when we are alone) - if she sees me in passing for exsample. Otherwise she just completely ignores my existence.
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or feelings of sadness, hopelessness, or other related issues. It primarily discusses interpersonal dynamics and conflicts.
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable as there are no indications of depressive symptoms present in the text.
+
+Classification Rationale:
+
+The absence of any symptoms related to depression as outlined in the PHQ-9 supports the classification of 'minimum'.
+
+Intervention Strategy:
+
+No intervention is necessary as there are no depressive symptoms identified.

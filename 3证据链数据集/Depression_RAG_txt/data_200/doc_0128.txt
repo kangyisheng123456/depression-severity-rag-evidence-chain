@@ -1,0 +1,27 @@
+====================
+Post ID: 215
+Label: moderate
+====================
+
+
+Original Text:
+
+I'll start of by saying, sorry for my bad English or grammer. English is not my first language. I don't talk to anyone in class. I avoid people and girls who try and talk to me because I get soo nervous and my heart starts pounding. I don't talk to a single girl apart from my sisters and my mom.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses significant nervousness and avoidance of social interactions, particularly with girls, indicating feelings of anxiety and possibly low self-esteem.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Avoiding people and girls who try to talk to me.', '2': 'Feeling nervous and heart starts pounding.', '6': 'Not talking to anyone in class.', '7': 'Avoiding social interactions.'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits symptoms of social anxiety and avoidance, which can be indicative of moderate depressive symptoms. The avoidance of social interactions and feelings of nervousness suggest a level of distress that aligns with moderate severity.

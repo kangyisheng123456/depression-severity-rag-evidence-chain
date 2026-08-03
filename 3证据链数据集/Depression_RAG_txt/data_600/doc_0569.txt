@@ -1,0 +1,27 @@
+====================
+Post ID: 845
+Label: minimum
+====================
+
+
+Original Text:
+
+However my job is physically laborious as I start at 2 a.m. and don't wrap up until 1 p.m. I'm currently relying on co-workers get to and from since my car is out of order, so I don't have time to run to the supermarket to ask any of them to help me buy groceries to pay them back later. I've run out of the pantry food, and ended of my work day early today due to feeling sick. I'm assuming it's a stomach virus, as I was home by 10:30 a.m. today, slept for a few hours, and ended up hurling everything in my stomach by 2:30 p.m. Please, I need a hot meal, even if it's from the local Chinese place.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions feeling sick and experiencing vomiting, which may indicate physical discomfort but does not explicitly relate to depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as outlined in the PHQ-9, such as persistent sadness, lack of interest, or energy issues over the past two weeks.

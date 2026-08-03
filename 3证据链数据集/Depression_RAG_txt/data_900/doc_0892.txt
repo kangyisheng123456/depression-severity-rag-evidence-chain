@@ -1,0 +1,27 @@
+====================
+Post ID: 1306
+Label: minimum
+====================
+
+
+Original Text:
+
+I realized how small nuances subconsciously give me thoughts without me feeding into it. They feed into itself and I watch it do it all on its own, and it causes responses in my body and anxiety without trying. It's almost as is if another person is living in here but what it is, it's all instinctual. The awareness has given me a better grasp on things but it feels like an illness now with this new perspective because it comes over me like one. It's like being drugged and having no control over the effects, and you have no choice but to let it occur, and you fight any urges it gives you, although you may be aware of it happening.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of anxiety and a lack of control over thoughts and bodily responses, but does not indicate persistent depressive symptoms or significant impairment in functioning.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'anxiety and lack of control over thoughts may relate to trouble sleeping or restlessness', '4': 'describes feeling like being drugged and having no control, which may relate to feeling tired or having little energy'}
+
+
+
+Severity Reasoning:
+
+The individual expresses awareness of their symptoms and does not report significant depressive feelings or behaviors that would indicate a higher severity level. The focus is more on anxiety and a sense of losing control rather than classic depressive symptoms.

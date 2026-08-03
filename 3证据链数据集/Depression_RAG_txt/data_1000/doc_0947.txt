@@ -1,0 +1,27 @@
+====================
+Post ID: 1380
+Label: minimum
+====================
+
+
+Original Text:
+
+###Hello everyone!, We hope you've begun defrosting your turkeys in preparation for a delicious meal. As the holiday season begins to ramp up, we've decided to try a new approach to handling the influx of Thanksgiving-related posts we normally receive every year. We're excited to be launching a Thanksgiving MegaThread, a single post for users to share their turkey-day anxieties and support others. Our goal in this trial is two-fold:
+
+
+
+PHQ-9 Evidence:
+
+The text discusses the excitement of launching a Thanksgiving MegaThread and mentions the handling of Thanksgiving-related posts, indicating a positive engagement with the holiday season. There are no indications of depressive symptoms or negative feelings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or negative feelings in the text supports a classification of minimum severity.

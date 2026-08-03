@@ -1,0 +1,27 @@
+====================
+Post ID: 417
+Label: minimum
+====================
+
+
+Original Text:
+
+I have a cat and a dog. Without going too much into my personal circumstances, I am being forced to leave my residence very soon. I have no family or friends able to take me or my animals in. I think I may be able to leave my dog where he is currently for a few months. My cat is a 9 year old spayed female.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms such as lack of interest, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any specific depressive symptoms in the text supports the classification of 'minimum' severity.

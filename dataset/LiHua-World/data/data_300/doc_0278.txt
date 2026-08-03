@@ -1,0 +1,27 @@
+Post ID: 1376
+
+Label: severe
+
+Original Text:
+
+So im m15 im still in school ive been through abuse when i was a kid it scarred my head i live with my mum now but i usually roam in woods playing guitar, i got diagnosed when i was 14 shit sucks gives me flashbacks whenever i close my eyes, my mind scans every goddamn thing in the area every fucking thing!, i just dont know how to explain its so complicated my brain acts weird at times i just need to know wtf is happening with me! ive only got a gf and noone else. any help is appropriated. thanks in advance
+
+PHQ-9 Evidence:
+
+The individual mentions experiencing flashbacks, feeling that their mind scans everything in the area, and expresses confusion about their mental state. These indicate significant distress and possible intrusive thoughts.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual describes experiences consistent with severe depression, including intrusive thoughts and significant distress related to past trauma, which aligns with the severe classification.
+
+Classification Rationale:
+
+The presence of distressing symptoms, including flashbacks and confusion about their mental state, suggests a high level of impairment and emotional suffering, justifying the severe label.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or counseling, to address trauma and develop coping strategies.

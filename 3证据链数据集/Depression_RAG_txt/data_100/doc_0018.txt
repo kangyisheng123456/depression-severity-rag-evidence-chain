@@ -1,0 +1,27 @@
+====================
+Post ID: 33
+Label: minimum
+====================
+
+
+Original Text:
+
+Should I chill out and let her contact me?   ---   **tl;dr**: The level of communication outside of face-to-face interaction is making it difficult to maintain attraction and to set up plans with the woman I am dating, and it has become worse the last couple weeks despite our in-person interactions being consistently great. Am I being too anxious/not understanding enough or is she a bad communicator? How do I bring this up with her?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of anxiety and difficulty in communication, but does not indicate persistent depressive symptoms such as low mood, loss of interest, or other PHQ-9 symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Anxiety about communication may suggest feeling tired or having little energy, but this is not explicitly stated.', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The concerns expressed are more related to relationship dynamics and anxiety rather than depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 834
+Label: minimum
+====================
+
+
+Original Text:
+
+They were too caught up in their anger. My grandmother would tell me stories about having to be the one that cleaned the blood from the walls. She thought I might be mentally handicapped because I wouldn't make a sound when all of this was going on. My brother was three years older than I was. My mother left my father when I was two.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms such as loss of interest, feelings of hopelessness, sleep disturbances, fatigue, appetite changes, feelings of worthlessness, concentration issues, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms in the text supports a classification of minimum severity.

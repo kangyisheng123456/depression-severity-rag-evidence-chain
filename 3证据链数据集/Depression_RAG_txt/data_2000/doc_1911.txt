@@ -1,0 +1,27 @@
+====================
+Post ID: 2695
+Label: severe
+====================
+
+
+Original Text:
+
+I'm fat, unattractive, unmotivated, and best of all six figures in student loan debt  and not even graduated yet! I'll never be able to afford living on my own so there goes the last little bit of hope for dating, though relationships don't seem great to me anyway. I've fucked up my future lol. I have constant stomach pains and stiff pains everywhere from all the anxiety I feel on 24/7 basis. Also my health is declining as well, so that's fun.
+
+
+
+PHQ-9 Evidence:
+
+constant stomach pains and stiff pains everywhere from all the anxiety I feel on 24/7 basis
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness about their future, significant anxiety, and physical symptoms related to that anxiety, which align with severe depressive symptoms.

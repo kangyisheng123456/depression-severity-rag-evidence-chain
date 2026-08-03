@@ -1,0 +1,27 @@
+====================
+Post ID: 1289
+Label: moderate
+====================
+
+
+Original Text:
+
+It was a conversation about those things. Over and over. Her name, which normally it isn't a trigger, but since I've been in a fragile state lately, I was just getting dragged down on the inside. I'm so tired. I just wanted to ask them to stop saying it.
+
+
+
+PHQ-9 Evidence:
+
+I'm so tired.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feeling tired, which aligns with the symptom of having little energy. This suggests a moderate level of distress.

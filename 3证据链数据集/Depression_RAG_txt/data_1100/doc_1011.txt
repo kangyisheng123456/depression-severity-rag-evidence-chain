@@ -1,0 +1,27 @@
+====================
+Post ID: 1463
+Label: minimum
+====================
+
+
+Original Text:
+
+I can afford it alone. He just has nowhere else to go. His wages are low, he relies on me for transportation. I actually have to leave my job during the day to drive him to work. It is tough on me to do that.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates that the individual is feeling tough due to the responsibility of driving someone to work, but does not explicitly mention symptoms of depression such as loss of interest, sadness, or energy issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The individual expresses a challenging situation but does not report any depressive symptoms that would indicate a higher severity level.

@@ -1,0 +1,27 @@
+====================
+Post ID: 431
+Label: minimum
+====================
+
+
+Original Text:
+
+I have been trying to find an answer to this question over 6 months. My story starts when I changed while my life for the man I loved by believing him that he loves me and moving to California from Israel. Since I was the one who were going to take the big step I had many concerns yet he always literally begged me to move here... finally I did move here and we got married. After a while I found out from a Facebook message that he has been cheating on me all those time that he was begging me to move in with him. I asked him about the message and he lied about it over an hour.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of betrayal and emotional distress due to infidelity, but does not explicitly mention symptoms such as low interest in activities, persistent sadness, sleep issues, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Feelings of betrayal and emotional distress could relate to feeling down, but not explicitly stated.', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of depressive symptoms that would warrant a higher classification. The feelings expressed are related to a specific situation rather than a pervasive depressive state.

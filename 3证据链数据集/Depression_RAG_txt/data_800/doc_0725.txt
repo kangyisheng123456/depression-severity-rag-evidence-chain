@@ -1,0 +1,27 @@
+====================
+Post ID: 1074
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi Everyone, We're starting a company that will be operating in the self-help space. Put shortly, we are developing a research-based training program that educates users about the science of well-being and how to integrate the principles into their own lives. We will be providing tools that are both educational and immediately actionable, such as books, YouTube videos, and web-based learning modules. To make this effective, we need some information about your perception of the self-help field, prior knowledge of it, and current approach to your own well-being.
+
+
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or feelings of sadness, hopelessness, or any other related issues. It focuses on the development of a self-help program and the need for information about well-being.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or related feelings in the text supports a classification of minimum severity.

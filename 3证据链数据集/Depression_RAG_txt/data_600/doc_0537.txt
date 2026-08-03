@@ -1,0 +1,27 @@
+====================
+Post ID: 800
+Label: minimum
+====================
+
+
+Original Text:
+
+Dear reddit, For what I am about to tell you today is not a rant from a "man", but a voice of a concerned human being who happens to be male. Victims of domestic violence who are men are being laughed at and not taken seriously in today's society. It seems the society has made up their mind that men could not be victims of female violence because the male is "much bigger", therefore the male has some kind of "agenda" against the female. I was punched and slapped in the face two weeks ago by my wife who is 5'2 103lbs.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes being punched and slapped by their wife, indicating potential feelings of distress related to domestic violence.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied distress from being a victim of violence). Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied concern for safety).
+
+
+
+Severity Reasoning:
+
+The text indicates a situation of domestic violence, which can lead to emotional distress, but does not provide specific evidence of persistent depressive symptoms over the past two weeks.

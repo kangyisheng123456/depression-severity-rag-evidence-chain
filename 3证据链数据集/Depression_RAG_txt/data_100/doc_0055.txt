@@ -1,0 +1,27 @@
+====================
+Post ID: 89
+Label: moderate
+====================
+
+
+Original Text:
+
+Every single day I think about what happened, and it scares me to this very day. My hands go numb all the time with loss of sensation and my muscles are tense 24/7 I have a hard time believing it's anxiety but it most likely is because I've never had panic attacks before that incident. I've been on one antidepressant (Zoloft) for 3 months, and it didn't do anything. I was prescribed Venlafaxine but I'm too scared to take it due to the side effects. So yeah that's my story
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses ongoing fear and anxiety related to a past incident, experiences numbness in hands, muscle tension, and has been prescribed antidepressants without relief.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied through fear and anxiety)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied through muscle tension and anxiety)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied through fear and anxiety about the past incident)', '7': 'Trouble concentrating on things (implied through anxiety and fear)', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied through muscle tension)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not explicitly mentioned but the fear and anxiety could suggest distress)'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant anxiety and physical symptoms (numbness, muscle tension) that suggest moderate distress. The ongoing fear and lack of response to medication indicate a level of impairment consistent with moderate depression.

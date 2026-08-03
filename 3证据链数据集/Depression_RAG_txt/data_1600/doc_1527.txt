@@ -1,0 +1,27 @@
+====================
+Post ID: 2172
+Label: moderate
+====================
+
+
+Original Text:
+
+However, my mind is set on the possibility of diabetes or MS as an explanation for my symptoms. My depersonalization has come back strong and I've felt very tired recently and I don't know what is symptoms are causing/caused by other ones. I've been anxious this whole semester to a high degree but I've never felt symptoms like these before. Someone help? EDIT: For reference, I'm 5'9", 173 lbs
+
+
+
+PHQ-9 Evidence:
+
+depersonalization, feeling very tired, high degree of anxiety
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'depersonalization (not directly mapped but suggests lack of interest or pleasure)', '4': 'feeling very tired', '7': 'high degree of anxiety (trouble concentrating)'}
+
+
+
+Severity Reasoning:
+
+The presence of significant tiredness and high anxiety levels suggests moderate depressive symptoms, as these can impact daily functioning and emotional well-being.

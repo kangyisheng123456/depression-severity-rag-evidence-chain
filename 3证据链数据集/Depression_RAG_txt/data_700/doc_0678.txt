@@ -1,0 +1,27 @@
+====================
+Post ID: 1000
+Label: minimum
+====================
+
+
+Original Text:
+
+It is getting to a point where she can no longer work and is at risk of losing her home as well as her ability to get to her doctors, so it is time to reach out and ask upon the kindness of others. She started a gofundme with more information about her issues and the steps that she has taken thus far to avoid asking for monetary donations (and is even offering trade for art), please take a look and consider donating. Anything (even just $5 so she has gas to get to the doctor) will help immensely and is literally life changing for her. Thanks for your time! <url>
+
+
+
+PHQ-9 Evidence:
+
+The text indicates that she is at risk of losing her home and is unable to work, which suggests feelings of hopelessness and possibly low energy, but does not provide specific evidence of depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Feeling down, depressed, or hopeless (implied by risk of losing home and inability to work). 4. Feeling tired or having little energy (implied by inability to work).
+
+
+
+Severity Reasoning:
+
+The evidence suggests some level of distress related to her situation, but it does not provide enough information to classify her symptoms as mild, moderate, or severe according to the PHQ-9 criteria.

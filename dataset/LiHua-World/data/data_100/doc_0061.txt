@@ -1,0 +1,27 @@
+Post ID: 147
+
+Label: severe
+
+Original Text:
+
+Last week I posted about having to travel to Melbourne with my Sister who is a really nasty person, well it ended up being exactly what I feared, she was just plain nasty to me the entire 3 days. From the moment we arrived at out rented apartment, she would just do nothing but complain about me, saying that I'm so "over dramatic" and that "I'm just anxious for attention".......I mean really? I never wanted to be like this, and she has the way of making me feel like I'm a bad and worthless person. Now I will admit she has issues of her own, she has been pregnant so I can excuse her for that, but she has been like this for a few years now, I remember how I was anxious about my elbow swelling up and she said it was "nothing" and it turned out to be cellulitis. Ever since I came back from Melbourne, I've just been overthinking things, and when I do, it flares the anxiety right up.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of worthlessness and anxiety, particularly in relation to their sister's behavior. They mention overthinking and heightened anxiety after the trip, which suggests ongoing distress.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual describes significant emotional distress, feelings of worthlessness, and anxiety that have been exacerbated by their sister's behavior. These symptoms align with a severe level of depression as they indicate a profound impact on the individual's mental well-being.
+
+Classification Rationale:
+
+The presence of feelings of worthlessness, anxiety, and overthinking, combined with the negative impact of interpersonal relationships, suggests a severe level of depressive symptoms. The emotional turmoil described indicates that the individual is experiencing significant distress.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from a mental health professional, engage in self-care practices, and consider joining support groups to connect with others who may have similar experiences.

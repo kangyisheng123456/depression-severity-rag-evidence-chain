@@ -1,0 +1,27 @@
+====================
+Post ID: 295
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello all I am about to be laid off. I am currently on a prepaid cell phone plan. I use this basic smartphone for all extra side money and internet. I can barely pay the bill this month but the device is not working well at all as it is old and I spilled a good amount of water on it last night during dinner.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses concern about being laid off and financial difficulties, but does not indicate any specific depressive symptoms such as low mood, lack of interest, or energy issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses stress related to job loss and financial issues but does not report any depressive symptoms as defined by the PHQ-9 items.

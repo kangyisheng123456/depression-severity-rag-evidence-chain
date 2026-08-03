@@ -1,0 +1,27 @@
+====================
+Post ID: 1444
+Label: minimum
+====================
+
+
+Original Text:
+
+My mom noticed and she started screaming at him, and they start having a heated argument. I was not that old at the time, so I didn’t have a cell phone. My mom had one though and it was sitting on the table. E had his in his back pocket and was a little away from me, so I ran and grabbed my mom’s phone. I turned my back to him, and tried to dial 911, but before I could E grabbed the phone out of my hand, and put it in his other back pocket.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any evidence of depressive symptoms. It describes a situation involving a heated argument and an attempt to call for help, but does not indicate feelings of sadness, hopelessness, or any other symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'.

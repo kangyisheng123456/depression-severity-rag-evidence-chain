@@ -1,0 +1,27 @@
+Post ID: 2266
+
+Label: severe
+
+Original Text:
+
+I need help talking about this: you can still be a good person even if you mess up sometimes. As long as you try, it'll be ok. I'm so afraid of people leaving me because I made them sad, I was mean, or I annoy them, anything, and they'll hold it against me even if I try to improve and make concentrated efforts to change. It's crippling. It's a catastrophic thought.
+
+PHQ-9 Evidence:
+
+Fear of people leaving due to making them sad, being mean, or annoying them; feeling crippled by catastrophic thoughts.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down. Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+Severity Reasoning:
+
+The text indicates significant fear and anxiety about interpersonal relationships, along with feelings of worthlessness and catastrophic thinking, which align with severe depressive symptoms.
+
+Classification Rationale:
+
+The presence of intense fear of abandonment and feelings of failure, combined with catastrophic thoughts, suggests a high level of distress consistent with a severe classification.
+
+Intervention Strategy:
+
+Encourage professional support, such as therapy, to address feelings of worthlessness and catastrophic thinking, and to develop coping strategies for managing fears about relationships.

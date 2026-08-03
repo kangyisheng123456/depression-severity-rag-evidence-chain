@@ -1,0 +1,27 @@
+====================
+Post ID: 15
+Label: mild
+====================
+
+
+Original Text:
+
+They weep after every session with me and all I can do is give them the thousand yard stare. I don't even know how to feel yet my girlfriend says I'm selfless to a fault how I can be I don't know she always says she wishes she could have rescued kid me from my mother and has been the saint of a women that is still by my side and still wants to marry me. How and why I don't know I feel worthless ans like I have nothing to offer up other than my love and the constant promise I'll never leave her. I have lashed out so many times at her for things not even done by her and I die inside a little more everytime I do. I know she knows why it happens and understands the brain chimstry behind my psych issues as she is a sociology and psychology major/minor.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of worthlessness, lashing out at loved ones, and emotional distress after sessions.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feel worthless and like I have nothing to offer.', '3': 'Not explicitly mentioned.', '4': 'Emotional distress and dying inside after lashing out.', '5': 'Not explicitly mentioned.', '6': 'Feelings of worthlessness and self-criticism.', '7': 'Not explicitly mentioned.', '8': 'Lashing out at girlfriend.', '9': 'Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of worthlessness and emotional distress, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness or suicidal thoughts.

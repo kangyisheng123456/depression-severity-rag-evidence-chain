@@ -1,0 +1,27 @@
+Post ID: 310
+
+Label: moderate
+
+Original Text:
+
+I really need to get this off my chest because I don't feel like anyone I can talk to in "real life" right now is going to understand (I am seeing friends Wednesday though). I had a horrible weekend. Boyfriend and I want to move next year. This weekend we visited a city we were thinking about moving to and we **hated** it. I was so discouraged and feeling so vulnerable by the whole thing.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of discouragement and vulnerability after a negative experience related to a potential move, indicating emotional distress.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+Severity Reasoning:
+
+The individual describes feeling discouraged and vulnerable, which aligns with moderate depressive symptoms. The expression of these feelings suggests a significant emotional impact, but does not indicate the highest severity level.
+
+Classification Rationale:
+
+The presence of feelings of discouragement and vulnerability suggests moderate depressive symptoms, as they reflect a notable level of distress without reaching the severity of self-harm or pervasive hopelessness.
+
+Intervention Strategy:
+
+Encourage the individual to talk to friends or a mental health professional about their feelings, engage in self-care activities, and consider exploring coping strategies for managing stress and emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 487
+Label: minimum
+====================
+
+
+Original Text:
+
+Wtf is wrong with this society? ! I’m pissed. I’m angry. My abuser is a well known coach who has lost his job over our court cases.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of anger and frustration towards society and mentions an abuser, but does not indicate any depressive symptoms such as sadness, loss of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. The expression of anger and frustration does not equate to depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1069
+Label: minimum
+====================
+
+
+Original Text:
+
+My friend is coming to get me in the grocery store parking lot where I wound up after. It is, legally, without a doubt my fault, although actually not because the cops cut the guy in front of me off to let some school busses go past without traffic or whatever, the roads were slick, and I couldn’t stop in time, but I’m still freaking out in my head. Ugh. Mentally just not alright right now. I should not have gone out today.
+
+
+
+PHQ-9 Evidence:
+
+Mentally just not alright right now.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The text indicates a feeling of mental distress, but does not provide evidence of more severe symptoms or a frequency that would suggest a higher severity classification.

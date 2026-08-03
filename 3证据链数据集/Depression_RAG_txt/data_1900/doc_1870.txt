@@ -1,0 +1,27 @@
+====================
+Post ID: 2640
+Label: minimum
+====================
+
+
+Original Text:
+
+I paid off some of my credit card debt a couple days ago, but my company also charged me on their automatic pay system. I barely had enough this paycheck to cover just the single payment; when this extra payment processes it's going to cost me an overdraft fee. I am in no position to let that happen and so I need money to cover for it, as well as cover for my student loan payment which also hasn't processed yet. I need somewhere around $50 to completely clear me out of any sort of financial trouble. I can use Paypal or Google Wallet, whichever works best.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses financial stress and concern about overdraft fees, indicating a level of distress related to financial issues, but does not report any specific depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The text does not indicate the presence of depressive symptoms as defined by the PHQ-9, and the individual is primarily focused on a financial issue rather than emotional distress.

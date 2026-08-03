@@ -1,0 +1,27 @@
+====================
+Post ID: 2586
+Label: minimum
+====================
+
+
+Original Text:
+
+I’m trying to get into Freelance writing, but these libraries want physical original ID’s, so I’m doing everything by phone, which is now also hard to do… because of charger thieves. Ugh. Times like these generate negative attitudes towards the world, and myself. The fact that noone has the time and patience for me just makes me wonder if I’m a piece of shit. No.
+
+
+
+PHQ-9 Evidence:
+
+negative attitudes towards the world, negative feelings about self
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of negativity and self-doubt, but does not provide evidence of more severe symptoms such as persistent sadness, sleep issues, or significant functional impairment.

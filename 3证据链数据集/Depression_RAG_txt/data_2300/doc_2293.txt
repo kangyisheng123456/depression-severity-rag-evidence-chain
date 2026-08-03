@@ -1,0 +1,27 @@
+====================
+Post ID: 2291
+Label: 
+====================
+
+
+Original Text:
+
+I went to the ER recently because it reached 100 bpm and wouldn’t go down but in retrospect it’s because I was reinforcing my anxiety by numbers high, it won’t go down, oh shit number’s higher and it won’t go down. Repeat. I turned off heart rate tracking and fitness tracking. It’s a shame because I feel it’s turning off a valuable part of the device but quantifiable health data has become one of my triggers. If x to x+5 is a healthy range I freak at x+6 etc.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses anxiety related to heart rate monitoring, indicating feelings of distress and a sense of losing control over their health, which can be linked to feeling down or hopeless. They mention reinforcing anxiety through negative thoughts about their heart rate, suggesting trouble concentrating and possibly feeling bad about themselves due to their anxiety triggers.
+
+
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless; 4. Feeling tired or having little energy; 7. Trouble concentrating on things, such as reading or watching television; 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied through anxiety and distress).
+
+
+
+Severity Reasoning:
+
+The individual demonstrates moderate symptoms of anxiety and distress that impact their daily functioning, particularly through their obsessive thoughts about health metrics, which aligns with moderate depressive symptoms.

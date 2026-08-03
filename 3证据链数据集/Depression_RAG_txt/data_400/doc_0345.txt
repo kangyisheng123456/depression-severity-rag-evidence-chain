@@ -1,0 +1,27 @@
+====================
+Post ID: 544
+Label: moderate
+====================
+
+
+Original Text:
+
+I’m not afraid of this guy, at all, and I have no idea what brought this reaction on, but I’m humiliated and feel terrible. I kept telling him I was so sorry but I just felt like an idiot, and I didn’t want to get into my past because it gets heavy. I just feel like I will never be normal again, I don’t know if I should talk about it, I’m frustrated. Any advice? I feel damaged.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of humiliation, frustration, and a sense of being damaged, which may indicate feelings of worthlessness and hopelessness. They also mention not wanting to discuss their past, suggesting possible avoidance behavior related to emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by feeling terrible and damaged)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by feeling frustrated and overwhelmed)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure (implied by feeling like an idiot and damaged)', '7': 'Trouble concentrating on things (implied by frustration and feeling overwhelmed)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress, feelings of worthlessness, and frustration, which align with moderate depressive symptoms. The language used suggests a struggle with self-esteem and emotional regulation.

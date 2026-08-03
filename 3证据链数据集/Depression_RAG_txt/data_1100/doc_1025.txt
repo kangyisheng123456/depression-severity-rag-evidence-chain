@@ -1,0 +1,27 @@
+====================
+Post ID: 1486
+Label: severe
+====================
+
+
+Original Text:
+
+My chest has a different feeling. Before it would feel on fire and chaotic. Now it feels just wrong. Like I am in medical danger. I am a 26 year old woman.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a feeling of being in medical danger, which may suggest significant distress or anxiety, but does not provide specific evidence for the nine PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the text does not explicitly mention symptoms from the PHQ-9 list.
+
+
+
+Severity Reasoning:
+
+The known severity label is severe, which may be based on the individual's perception of their symptoms and the intensity of their distress, even though specific PHQ-9 symptoms are not detailed.

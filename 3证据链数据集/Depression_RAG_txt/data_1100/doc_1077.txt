@@ -1,0 +1,27 @@
+====================
+Post ID: 1550
+Label: minimum
+====================
+
+
+Original Text:
+
+But the life at dads was always kind of not ok? He drank and was angry a lot. His moods would change quickly and at times it was hard to figure out why he was angry. He yelled and throw things and sometimes shoved me around too, but me he never got that physical with like he did with my oldest brother. My dad also cried a lot and forced me to listen to him talk about his sad childhoos and then had me comfort him.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a challenging home environment with a father who exhibited anger, mood swings, and emotional distress, including crying and sharing his sad childhood. However, there are no explicit mentions of depressive symptoms such as loss of interest, feelings of hopelessness, sleep disturbances, fatigue, appetite changes, self-esteem issues, concentration problems, restlessness, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Feeling down, depressed, or hopeless (implied through the father's behavior); 4. Feeling tired or having little energy (implied through the emotional burden of the situation); 6. Feeling bad about yourself (implied through the father's need for comfort).
+
+
+
+Severity Reasoning:
+
+The evidence suggests some emotional distress related to the father's behavior, but it does not indicate the presence of significant depressive symptoms as defined by the PHQ-9. The experiences described do not meet the criteria for mild depression, as there are no clear indications of persistent depressive symptoms.

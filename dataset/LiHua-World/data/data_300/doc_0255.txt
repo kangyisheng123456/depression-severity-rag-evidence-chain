@@ -1,0 +1,27 @@
+Post ID: 301
+
+Label: moderate
+
+Original Text:
+
+I keep it together at work and hear I'm doing great, but I'm always on the edge of falling apart. I've been through tough adjustments before which always suck, but this is hitting me differently, maybe because it's high level/can't and don't want to quit. (But kinda want to win the lotto so I could quit). I want to get through this transition and get good at this job, bit I can't do survival mode much longer. Working too much but idk how to stop.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being on the edge of falling apart, indicates they are in survival mode, and mentions working too much without knowing how to stop. These suggest feelings of being overwhelmed and possibly low energy or motivation.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned, but implied by the struggle to keep it together.', '2': 'Feeling down, depressed, or hopeless is implied by the mention of being on the edge of falling apart.', '3': 'Not explicitly mentioned.', '4': 'Implied by the mention of being in survival mode and working too much.', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about oneself is implied by the struggle to manage work and life transitions.', '7': 'Trouble concentrating is implied by the overwhelming feelings and the inability to stop working.', '8': 'Implied by the mention of being in survival mode and feeling overwhelmed.', '9': 'No explicit mention of self-harm or suicidal thoughts.'}
+
+Severity Reasoning:
+
+The individual describes a significant level of distress and difficulty coping with their current situation, which aligns with moderate depressive symptoms.
+
+Classification Rationale:
+
+The combination of feeling overwhelmed, being in survival mode, and struggling with work-related stress suggests a moderate level of depressive symptoms, as they are experiencing significant challenges but do not indicate severe symptoms or self-harm.
+
+Intervention Strategy:
+
+Encourage seeking support from a mental health professional, exploring stress management techniques, and considering work-life balance strategies.

@@ -1,0 +1,27 @@
+====================
+Post ID: 639
+Label: minimum
+====================
+
+
+Original Text:
+
+It was hard to function I didn't used to be like this though. **Is there a road back to normalcy? **  I want my life back. I guess I'll start doping myself up with Escitalopram for now, but I'd rather it not become a crutch.
+
+
+
+PHQ-9 Evidence:
+
+It was hard to function.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Hard to function (implies feeling tired or having little energy)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates difficulty functioning, which may suggest some level of depressive symptoms, but does not provide enough evidence to classify as mild or higher severity.

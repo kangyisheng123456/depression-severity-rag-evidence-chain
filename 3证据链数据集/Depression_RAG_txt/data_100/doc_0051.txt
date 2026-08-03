@@ -1,0 +1,27 @@
+====================
+Post ID: 81
+Label: minimum
+====================
+
+
+Original Text:
+
+Most mild of it was my dad used to hit my butt and call it a love tap, I told him not to do that and he’d say “you’ll understand when you are older” Like I said this is mild and I don’t think constitutes and sex abuse, but I was absolutely uncomfortable and my boundaries were crossed hardcore. I told my dad I wanted to play football when I was 8. He told me I should try for the lingerie league instead. My mom used to go clothes shopping for me, and he would tell me to wear the opened back and low cut shirts because “that’s what the boys like” even though I didn’t want to One night he walked into my room completely naked and turned my light on, I woke up and he stood there for about five seconds completely nude, and then turned the light off.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of discomfort and boundary violations related to past experiences with the father, but does not explicitly mention symptoms such as persistent sadness, loss of interest, or other depressive symptoms as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied discomfort but not explicitly stated as feeling down or hopeless', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Implied feelings of discomfort and boundary crossing, but not explicitly stated as feeling bad about oneself', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates discomfort and boundary violations but does not provide evidence of significant depressive symptoms as per the PHQ-9 criteria. The experiences described do not suggest a pervasive pattern of depressive symptoms over the past two weeks.

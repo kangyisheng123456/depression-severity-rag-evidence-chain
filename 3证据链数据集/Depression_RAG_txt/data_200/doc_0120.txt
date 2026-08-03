@@ -1,0 +1,27 @@
+====================
+Post ID: 202
+Label: mild
+====================
+
+
+Original Text:
+
+I thought I did well but I was severely depressed. That weekend was my birthday weekend and he made it miserable. He said I was a brat to ever think that it was a special day. I received the silent treatment from him and him being drunk and telling me that i'm worthless and don't do anything for him. I didn't even get a gift or affection.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of worthlessness and mentions being treated poorly on their birthday, indicating emotional distress. They also refer to feeling severely depressed, which suggests a significant impact on their mood and self-esteem.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual describes feelings of worthlessness and emotional distress, which align with mild depressive symptoms. However, the text does not provide enough evidence to classify the severity as moderate or severe.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2432
+Label: moderate
+====================
+
+
+Original Text:
+
+Sometimes, when I finally got out of bed and stood up, I felt like "Ugh, *finally*". Still, it did not happen every morning, and even when it did, I still felt rested from the long sleep, so I thought no more of it. Also, they were never nightmares. Sadly, my body got habituated to the sleep-component of Mirtazapine after about five months, and my old warped sleep cycle slowly creeped back into my life. The only benefit left in the medicine was the mild mental cushioning it provided, but at the same time I started to suspect that what I needed wasn't cushioning but to make new constructive life decisions, that only I could make.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of tiredness and a warped sleep cycle, suggesting issues with energy and sleep. The mention of needing to make new constructive life decisions implies a level of dissatisfaction or feeling down, but does not explicitly state feelings of hopelessness or lack of interest in activities.
+
+
+
+PHQ-9 Symptom Mapping:
+
+3. Trouble falling or staying asleep, sleeping too much, or waking too early. 4. Feeling tired or having little energy. 2. Feeling down, depressed, or hopeless (implied).
+
+
+
+Severity Reasoning:
+
+The presence of trouble with sleep and feelings of tiredness aligns with moderate depressive symptoms, as these can significantly impact daily functioning and overall mood.

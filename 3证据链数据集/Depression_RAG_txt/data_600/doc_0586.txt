@@ -1,0 +1,27 @@
+====================
+Post ID: 874
+Label: severe
+====================
+
+
+Original Text:
+
+I’m going to kill myself. I can’t take this anymore. I was doing so much fucking better lately, and just like a snap of a finger, I am disassociating harder then I ever have before. It comes out of nowhere, when I’m having an other wise good day. No anxiety or depression but out of nowhere I get extremely disassociated.
+
+
+
+PHQ-9 Evidence:
+
+I’m going to kill myself. I can’t take this anymore.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of suicidal ideation (Item 9) is a critical safety signal indicating severe depression severity regardless of other symptom frequencies or scores.

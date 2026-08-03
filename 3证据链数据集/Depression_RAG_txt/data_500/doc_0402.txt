@@ -1,0 +1,27 @@
+====================
+Post ID: 630
+Label: minimum
+====================
+
+
+Original Text:
+
+It seemed like there was no recognition of my emotional state and like he just wanted me to be quiet. That scares me. He claims he was trying to help comfort me, but I really am having trouble believing that. This is the second time something like this has happened. The first time was when we were arguing and it was getting really heated.
+
+
+
+PHQ-9 Evidence:
+
+It seemed like there was no recognition of my emotional state and like he just wanted me to be quiet. That scares me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a feeling of being misunderstood and emotional distress, which aligns with experiencing feelings of hopelessness or being down.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1624
+Label: minimum
+====================
+
+
+Original Text:
+
+My abuse ended years ago. My life is good now. I'm about to get married to someone really wonderful. Everything is great. But it still feels wrong that I'm still alive.
+
+
+
+PHQ-9 Evidence:
+
+It still feels wrong that I'm still alive.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of thoughts related to being better off dead indicates a significant concern, but the overall context suggests that the individual is not experiencing ongoing depressive symptoms, as they report a good life and upcoming marriage.

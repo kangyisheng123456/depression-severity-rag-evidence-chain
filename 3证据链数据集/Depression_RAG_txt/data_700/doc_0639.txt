@@ -1,0 +1,27 @@
+====================
+Post ID: 951
+Label: minimum
+====================
+
+
+Original Text:
+
+It started with a panic attack that led to hypertension. I felt my heart pounding with shortness of breath. I felt dizzy, and I thought I was having a heart attack, this was the first time I ever experienced this. I thought I was going to die. I went to the ER.
+
+
+
+PHQ-9 Evidence:
+
+The text describes experiencing a panic attack, shortness of breath, dizziness, and a fear of dying, but does not mention any depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms such as loss of interest, feelings of hopelessness, or changes in sleep or appetite, which are necessary for a higher severity classification.

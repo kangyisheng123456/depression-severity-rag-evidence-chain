@@ -1,0 +1,27 @@
+====================
+Post ID: 460
+Label: moderate
+====================
+
+
+Original Text:
+
+I live alone, make sure my dog gets the exercise he needs, I keep my apartment tidy, I do my laundry, I make sure I’m eating good, I work out, and I still hang with friends and such. Really, the only time I play video games is after work (which is normally after 8:30pm) or when I’m off. Even when I’m off, I still do chores and such between playing games. Even though I’m good at getting this stuff done, I still feel like there’s this weight on my shoulders that I should do MORE. Even when I cut video games out of the equation (which I did for the last week and a half) I still don’t do MORE because I’m normally too tired to do anything else.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feeling a weight on their shoulders and mentions being too tired to do anything else, which suggests feelings of fatigue and possibly low energy. They also indicate a sense of not doing enough despite maintaining responsibilities, which may relate to feelings of inadequacy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of fatigue and a sense of inadequacy, which align with moderate depressive symptoms. They are managing daily responsibilities but still experience significant emotional distress.

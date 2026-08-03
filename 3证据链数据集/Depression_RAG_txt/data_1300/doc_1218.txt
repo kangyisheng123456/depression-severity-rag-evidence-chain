@@ -1,0 +1,27 @@
+====================
+Post ID: 1744
+Label: minimum
+====================
+
+
+Original Text:
+
+I desperately need a car and found a great opportunity but the previous owner died of a heart attack in it. Thats my number one cause of anxiety, the fear of heart attacks. He was relatively healthy and young. I feel like a big idiot for not taking it. But I have vivid nightmares of me having heart attacks then I wake up with a panic attack that lasts hours.
+
+
+
+PHQ-9 Evidence:
+
+Fear of heart attacks, vivid nightmares of having heart attacks, panic attacks that last hours.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 4: Feeling tired or having little energy. Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied through panic attacks).
+
+
+
+Severity Reasoning:
+
+The individual expresses anxiety and panic attacks related to the fear of heart attacks, but there is no indication of persistent depressive symptoms or a total score that meets the criteria for mild or higher severity.

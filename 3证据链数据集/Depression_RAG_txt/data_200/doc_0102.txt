@@ -1,0 +1,27 @@
+====================
+Post ID: 156
+Label: minimum
+====================
+
+
+Original Text:
+
+It was only thanks to a few friends (and a few wonderful strangers here on Reddit) that I was able to pay our electric bill, but doing so drained all of the money we had on hand, and once we used the food we had from the food bank (we can only go once a month here) we are now totally out of most things. At the moment, we can't even do laundry because we don't have the quarters, but that's a smaller problem compared to no food. If anyone wants to help, my sister and I made a wishlist that I'm including here. Any help is greatly appreciated! [Amazon <url>
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of distress related to financial struggles and lack of food, but does not explicitly mention symptoms such as low interest in activities, feeling down, sleep issues, fatigue, poor appetite, feelings of worthlessness, trouble concentrating, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Implied distress but not explicitly stated', '3': 'Not mentioned', '4': 'Implied fatigue from financial stress but not explicitly stated', '5': 'Implied poor appetite due to lack of food', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant stress and concern about basic needs, but does not provide evidence of the specific depressive symptoms required to classify as mild or higher severity.

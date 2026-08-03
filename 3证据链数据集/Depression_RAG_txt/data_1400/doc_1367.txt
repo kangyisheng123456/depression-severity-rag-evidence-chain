@@ -1,0 +1,27 @@
+====================
+Post ID: 1942
+Label: minimum
+====================
+
+
+Original Text:
+
+I was sexually abused when I was a kid and I suspect that I have PTSD because of it. I've never been diagnosed with PTSD, but I have been diagnosed with agoraphobia. I rarely leave my house. I'm not really anxious about leaving my house and once I get somewhere, I'm usually fine. I just have a very strong feeling of not being able to leave my house.
+
+
+
+PHQ-9 Evidence:
+
+I rarely leave my house. I'm not really anxious about leaving my house and once I get somewhere, I'm usually fine. I just have a very strong feeling of not being able to leave my house.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9 items. The individual expresses feelings related to agoraphobia and past trauma but does not indicate symptoms such as low mood, lack of interest, or energy loss.

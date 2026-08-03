@@ -1,0 +1,27 @@
+====================
+Post ID: 162
+Label: minimum
+====================
+
+
+Original Text:
+
+Unfortunately with the way things have worked out this month, I am left with little cash until my SSDI is deposited a week from Friday. And normally I’d say I’d just wait until then to take my dog, Kane, to the vet, but he has developed a little bit of a cough, and he doesn’t seem as active as he normally is (<2yo chocolate lab, so he should be pretty active). I called the vet and they suspect it could be heartworms, so while I have the $50 for the office visit, I don’t have the $45 for the test. Any help towards this would be greatly appreciated. I can pay back, but as sad as it sounds, I might have to make it in a couple payments as I’m on a fixed income.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses financial stress and concern for a pet's health, but does not indicate persistent depressive symptoms such as loss of interest, sadness, or energy issues over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': "Implied sadness about financial situation and pet's health", '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The concerns expressed are situational and do not reflect a pattern of depressive symptoms over the past two weeks.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2046
+Label: 
+====================
+
+
+Original Text:
+
+I'm not the kind of guy who likes to ask for help with things like this, especially when it feels like there are so many people with worse problems, but after three years of trying to save up on a disabled person's income with nothing but failure (as soon as I have a little saved, something else comes up), and at the encouragement of my online acquaintances, I have decided to try setting up a gofundme account in order to get dentures: <url> I feel like I have tried every government assistance program and charity in the US, but as a 35 year old male, there is no help for me. I'm not young enough for assistance, I'm not old enough for assistance, and I am not a female with kids, so there is just no help available. As proof here is the thread I made three years ago. I wasn't asking for anything then, just showing off the teeth I had pulled: <url>
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of failure and frustration related to financial struggles and lack of assistance, but does not explicitly mention symptoms such as sadness, hopelessness, or self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of frustration and failure but lacks evidence of more severe depressive symptoms such as persistent sadness, sleep disturbances, or self-harm thoughts.

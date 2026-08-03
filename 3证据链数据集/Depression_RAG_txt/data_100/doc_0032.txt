@@ -1,0 +1,27 @@
+====================
+Post ID: 52
+Label: minimum
+====================
+
+
+Original Text:
+
+He blames me. He's wrong. [This is what my spine looks <url> I've got Ehlers Danlos Syndrome, which is a genetic connective tissue disorder that makes faulty collagen everywhere in my body, so my muscles are always in pain trying to keep my body in place (and have clearly failed in that regard). I've had symptoms all my life.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any of the nine PHQ-9 symptoms. It discusses a medical condition (Ehlers Danlos Syndrome) and the associated pain, but does not provide information on depressive symptoms such as loss of interest, feelings of hopelessness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration difficulties, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 are identified in the text.
+
+
+
+Severity Reasoning:
+
+The severity label is classified as 'minimum' because there are no indications of depressive symptoms present in the text. The individual discusses a physical health condition but does not express feelings or behaviors that align with the PHQ-9 criteria for depression.

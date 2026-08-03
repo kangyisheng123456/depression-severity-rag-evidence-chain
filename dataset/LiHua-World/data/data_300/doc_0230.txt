@@ -1,0 +1,27 @@
+Post ID: 2218
+
+Label: mild
+
+Original Text:
+
+I don’t have anything to ask atm or anything that anyone else need to know, but i cant go to someone when I’m not coping or in a state, I feel like it’s something I have to ride out on my own, that I can’t tell anyone about. I hate going throw this on my own, not that my family don’t try to support me, I just don’t want to see mum cry again because I’m broken and she’s tryed every thing she can but nothing helps. Iv had more 5 therapist and seen at least that again in one off meeting, but I can’t engage and have developed a vague phobia towards them, I used to hide in the house when I knew I had an appointment and only come out if I was promised I didn’t have to go. So It’s been largely untreated, not throw lack of trying.  I can’t see my condition changing.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being broken, not coping, and a vague phobia towards therapists. They mention feeling like they have to ride out their struggles alone and that nothing helps, indicating a sense of hopelessness. They also describe avoiding therapy appointments and hiding in the house, which suggests trouble with engagement and possibly low energy.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual reports feelings of hopelessness and a sense of being broken, which aligns with mild depressive symptoms. Their avoidance of therapy and feelings of low energy further support this classification.
+
+Classification Rationale:
+
+Given the expressed feelings of hopelessness, avoidance behaviors, and low energy, the symptoms align with a mild severity classification according to the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage gradual engagement with supportive resources, such as therapy or support groups, while addressing avoidance behaviors and exploring coping strategies.

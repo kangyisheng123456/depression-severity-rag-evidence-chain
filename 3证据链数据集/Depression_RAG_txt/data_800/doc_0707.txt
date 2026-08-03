@@ -1,0 +1,27 @@
+====================
+Post ID: 1040
+Label: mild
+====================
+
+
+Original Text:
+
+I feel like I'm going to go insane. I can't stop crying or wanting to pull my hair out or screaming. I can't stop shaking. I'm on medications for anxiety and they help some but not much and not often... Ultimately, I know I'm not me anymore.
+
+
+
+PHQ-9 Evidence:
+
+I can't stop crying, wanting to pull my hair out, screaming, can't stop shaking.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by crying and feeling not like oneself)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by feeling overwhelmed)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by shaking)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not explicitly mentioned but could be inferred from extreme distress)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress, including crying and feelings of losing control, which suggests mild depressive symptoms. However, there is no explicit mention of self-harm or severe hopelessness, which would indicate a higher severity.

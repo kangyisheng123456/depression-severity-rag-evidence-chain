@@ -1,0 +1,27 @@
+Post ID: 1607
+
+Label: mild
+
+Original Text:
+
+I've told her each time to stop, she apologised but doesn't see what the big deal is because she "hasn't been in love with me for a long time." This is when I started to feel awful. I can't fully figure out why though because Im not in love with her - I probably hate her and haven't realised it yet. I just feel terrible. I can barely get out of bed to go to uni.
+
+PHQ-9 Evidence:
+
+I just feel terrible. I can barely get out of bed to go to uni.
+
+PHQ-9 Symptom Mapping:
+
+{'item_4': 'Feeling tired or having little energy.', 'item_1': 'Little interest or pleasure in doing things.'}
+
+Severity Reasoning:
+
+The individual expresses feeling terrible and has difficulty getting out of bed, indicating low energy and possibly a lack of interest in daily activities, which aligns with mild depressive symptoms.
+
+Classification Rationale:
+
+The evidence suggests the presence of mild depressive symptoms without indicating more severe symptoms such as persistent sadness, significant self-harm thoughts, or other indicators of moderate or severe depression.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from friends, family, or a mental health professional to discuss their feelings and explore coping strategies.

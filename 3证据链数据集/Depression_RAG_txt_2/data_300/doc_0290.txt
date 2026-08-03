@@ -1,0 +1,27 @@
+Post ID: 688
+
+Label: moderate
+
+Original Text:
+
+I'm assuming I have PTSD and my work gave me a number to call and I'm debating doing so. But I hate asking for help and I feel pathetic because nothing happened. I'm physically fine. I just really need advice because I'm struggling on how to feel. I don't know why I can't just brush this off considering I'm alright.
+
+PHQ-9 Evidence:
+
+struggling on how to feel, feeling pathetic, hating asking for help
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and self-criticism, which align with moderate depressive symptoms.
+
+Classification Rationale:
+
+The presence of multiple symptoms related to feeling down, self-worth, and emotional struggle supports a classification of moderate severity.
+
+Intervention Strategy:
+
+Encourage seeking professional help and support, as well as exploring coping strategies for emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 969
+Label: severe
+====================
+
+
+Original Text:
+
+It feels great, but I'm worried. I tried to kill myself one year and one month ago. I am prone to depression. I am worried about crashing too hard, and I have kids to care for. Has anyone else experienced anything like this?
+
+
+
+PHQ-9 Evidence:
+
+Tried to kill myself one year and one month ago; prone to depression; worried about crashing too hard.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual has a history of suicidal thoughts and expresses ongoing concerns about their mental health, indicating significant depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 514
+Label: minimum
+====================
+
+
+Original Text:
+
+He would call me by the name peepee until I was 21. I asked him to stop but he just yells at me. I wish he would die or never talk to me. He also forces me to take medication because I got mad at him because of this. He will just scream at me and threaten to call the police to throw me on the street or something.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of wishing someone would die and mentions threats and emotional distress, which could relate to feelings of hopelessness and self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of thoughts about wishing someone would die and feelings of distress indicate some level of emotional struggle, but the overall context does not suggest persistent depressive symptoms over the past two weeks.

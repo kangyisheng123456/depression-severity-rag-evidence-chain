@@ -1,0 +1,27 @@
+====================
+Post ID: 543
+Label: mild
+====================
+
+
+Original Text:
+
+It all is just so tiresome you know?. I am 37, with autism, chronic PTSD, pretty strong quiet borderline traits and depression. I have a 21 year old sister with full blown, not at all quiet BPD, who came over last evening and spent several hours trying to talk/guilt me into going to an uncles house to find her grass. I quit two weeks ago and did not want to, but finally agreed to go over with her. The uncle has schizophrenia and a pretty bad meth addiction.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being tired and overwhelmed, which aligns with symptoms of depression. The mention of chronic PTSD and borderline traits suggests ongoing emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'4': 'Feeling tired or having little energy.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of tiredness and emotional exhaustion, which are indicative of mild depressive symptoms. However, there is no indication of more severe symptoms such as significant self-harm thoughts or pervasive hopelessness.

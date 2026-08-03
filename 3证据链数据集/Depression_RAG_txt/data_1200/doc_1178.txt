@@ -1,0 +1,27 @@
+====================
+Post ID: 1695
+Label: severe
+====================
+
+
+Original Text:
+
+She thinks instead I should ask if I can read him how it has impacted me since this has happened. I don't know what to do. It's coming up so quickly and I'm feeling a twinge of anxiety as it gets closer. I keep telling myself I did everything I possibly could and that I should do what feels right to me even if it means I may feel like I'm going backwards at times. I also have to make a decision on if I want a permanent restraining order or a non violent contact order.
+
+
+
+PHQ-9 Evidence:
+
+feeling a twinge of anxiety
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The presence of anxiety and the mention of feeling like going backwards suggest significant emotional distress, which aligns with severe depressive symptoms.

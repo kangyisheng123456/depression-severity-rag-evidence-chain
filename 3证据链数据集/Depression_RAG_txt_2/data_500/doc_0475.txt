@@ -1,0 +1,27 @@
+Post ID: 1516
+
+Label: moderate
+
+Original Text:
+
+Is it more than that? I have been considering finally confessing my secret because it feels like I am choking on it. I repress it as much as I can, but when it bubbles to the surface, it effects everything in my life. Thank you for listening/reading. I need help and I need to find the right way to deal and approach this.
+
+PHQ-9 Evidence:
+
+Considering confessing a secret, feeling like choking on it, repressing it, and it affecting everything in life.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress related to a secret that impacts their overall functioning, indicating moderate depressive symptoms.
+
+Classification Rationale:
+
+The presence of feelings of being overwhelmed and the impact on daily life suggests a moderate level of depressive symptoms, aligning with the known severity label.
+
+Intervention Strategy:
+
+Encourage seeking professional help to explore feelings and develop coping strategies.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1886
+Label: severe
+====================
+
+
+Original Text:
+
+I'm pretty broke and almost all of my money for now is going towards bills and food. I have my state's basic free insurance OHP (Oregon Health Plan) but I'm not sure what kind of psychological services they could provide. I'm hesitant to start a regimen of anxiety medications if it's possible to work through things. Open to any advice. Thank you very much in advance.
+
+
+
+PHQ-9 Evidence:
+
+I'm pretty broke and almost all of my money for now is going towards bills and food.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by financial stress)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by financial stress)', '5': 'Poor appetite or overeating (implied by financial stress)', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant financial stress, which can contribute to feelings of hopelessness and fatigue, indicating a potential for severe depressive symptoms.

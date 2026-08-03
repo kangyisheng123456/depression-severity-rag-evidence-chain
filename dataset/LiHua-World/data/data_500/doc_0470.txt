@@ -1,0 +1,27 @@
+Post ID: 264
+
+Label: minimum
+
+Original Text:
+
+All these sexual abuse accusations, while wonderful to see so many men and women coming forward about sexual abuse, I just can't escape it. So much victim blaming, the increasingly clear proof that many men do not actually understand what consent means, it's just too much. I haven't left the apartment in days and the only reliable form of self medication is too expensive (weed). I'm also autistic so I've noticed it's also overstimulating me to the point I'm hiding. It's just too much and I thank you for reading my vent.
+
+PHQ-9 Evidence:
+
+The individual mentions not leaving the apartment for days, feeling overwhelmed, and using self-medication (weed) due to stress. However, there are no explicit mentions of persistent low mood, loss of interest, or other symptoms that would indicate more than minimal depressive symptoms.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Implied by not leaving the apartment', '4': 'Implied by feeling overwhelmed', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Implied by hiding due to overstimulation', '9': 'Not explicitly mentioned'}
+
+Severity Reasoning:
+
+The text indicates feelings of being overwhelmed and a tendency to isolate, but does not provide evidence of persistent depressive symptoms such as low mood or loss of interest in activities. The individual expresses a need to vent rather than a clinical presentation of depression.
+
+Classification Rationale:
+
+Given the lack of explicit symptoms that align with moderate or severe depression, and the presence of only minimal indicators of distress, the classification of 'minimum' is appropriate.
+
+Intervention Strategy:
+
+Encourage the individual to seek social support, consider engaging in activities that promote well-being, and explore affordable coping strategies for stress management.

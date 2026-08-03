@@ -1,0 +1,27 @@
+====================
+Post ID: 677
+Label: minimum
+====================
+
+
+Original Text:
+
+I’m leaving for the airport right now and i’m so fucking scared. I’ve been nauseous all day and already puked like 4 times even though i haven’t had anything to eat since yesterday. I will have to check my bags in and talk to the attendant and then go through security without holding up the queue. And then sit inches away from a stranger on the plane. At least I have a window seat.
+
+
+
+PHQ-9 Evidence:
+
+I’m so fucking scared. I’ve been nauseous all day and already puked like 4 times even though I haven’t had anything to eat since yesterday.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 3: Trouble falling or staying asleep, sleeping too much, or waking too early. Item 4: Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The individual expresses significant fear and physical symptoms of nausea and vomiting, indicating distress, but does not provide evidence of persistent depressive symptoms over the past two weeks.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2631
+Label: 
+====================
+
+
+Original Text:
+
+It's unfortunate we can't crosspost links from other subs like r/psychology to r/ptsd because sometimes a useful article comes along that might really help. TL;DR - This study suggests, for whatever reason, some people who experience trauma learn to associate signifiers of the event with less invasive memories which helps them be less affected by it. And that it could potentially be applied in CBT therapy. It doesn't say how as of yet. Disclaimer: I have not read [the <url> itself, just the article.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms related to depression as defined by the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+
+
+
+
+Severity Reasoning:
+
+The text discusses a study related to trauma and its effects but does not indicate any depressive symptoms or experiences that would suggest a higher severity level.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1875
+Label: minimum
+====================
+
+
+Original Text:
+
+It does not help that my mom leans on me and only me emotionally, when it comes to my father who I don't have a relationship with and all their financial issues etc...I am dealing with a lot personally, and then on the outside there family stuff on top of me too, and I feel trapped honestly. I went to see a counselor in college and he thought if I got more of a routine going I would be fine, he also was extremely judgemental and scolded me for not coming into college regularly, he didn't believe me things I told him, so I left. I did go to a counselor about 12 times after the abusive relationship ended, I still felt vulnerable and scared leaving it that place and told her I don't feel ready to stop this. She said there was nothing more she could do. Now I am at the point where I feel like there is nothing nobody can do for me, I feel emotionally trapped and I don't know what to do, or where to go anymore.
+
+
+
+PHQ-9 Evidence:
+
+Feeling trapped, dealing with a lot personally, feeling vulnerable and scared, feeling emotionally trapped.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being trapped and emotionally overwhelmed, which suggests some level of distress. However, there is no explicit mention of the frequency of these feelings or other symptoms that would indicate a higher severity level.

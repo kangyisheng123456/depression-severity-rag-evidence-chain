@@ -1,0 +1,27 @@
+====================
+Post ID: 228
+Label: severe
+====================
+
+
+Original Text:
+
+She humiliates me in front of other people and when we're alone. I'm always just a servant who's there to get her drinks and hype her up. I'm always just the butt of her jokes. She used to invite me over when she was hanging out with a guy she was trying to hook up with, just so she could make fun of me in front of him the whole time to make herself look better and/or cooler. I'm just a prop.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of humiliation, being treated as a servant, and being the butt of jokes, which suggests feelings of worthlessness and low self-esteem. There is also an implication of emotional distress due to being used as a prop for someone else's amusement.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional pain and feelings of worthlessness, which align with severe depressive symptoms. The context of humiliation and being treated poorly contributes to a sense of hopelessness.

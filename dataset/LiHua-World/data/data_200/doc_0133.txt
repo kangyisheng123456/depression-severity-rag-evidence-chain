@@ -1,0 +1,27 @@
+Post ID: 343
+
+Label: severe
+
+Original Text:
+
+I’m coming to find that my family are rapist sympathizers given the “right” circumstance (ie. sports). How would you want the media to change? What would make it easier to watch the news while also covering newsworthy topics? My head is in a fog still so hopefully that all made sense.
+
+PHQ-9 Evidence:
+
+The text indicates a feeling of being overwhelmed and a lack of clarity ('my head is in a fog'), which suggests cognitive difficulties. The mention of family dynamics and societal issues may also reflect feelings of hopelessness or distress.
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble concentrating on things, such as reading or watching television.', '4': 'Feeling tired or having little energy.'}
+
+Severity Reasoning:
+
+The presence of cognitive difficulties and feelings of being overwhelmed suggests significant distress, which aligns with the severe classification.
+
+Classification Rationale:
+
+The text reflects a level of distress and cognitive impairment that is consistent with severe depressive symptoms, particularly in the context of family and societal issues.
+
+Intervention Strategy:
+
+Encourage seeking professional support, such as therapy or counseling, to address feelings of distress and cognitive difficulties. Suggest engaging in self-care practices and connecting with supportive friends or groups.

@@ -1,0 +1,27 @@
+====================
+Post ID: 575
+Label: minimum
+====================
+
+
+Original Text:
+
+It is emotionally and physically taxing for us all to deal with these. I am worried that one day someone might snap and she may become injured. I don’t know what to do anymore. **tldr: younger sister has horrible rage fits all the time and I’m worried about our family** edit: should have specified that we have had her since she was 1 day old
+
+
+
+PHQ-9 Evidence:
+
+Younger sister has horrible rage fits all the time and I’m worried about our family.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied concern about family dynamics). Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied through rage fits).
+
+
+
+Severity Reasoning:
+
+The text indicates emotional and physical taxing experiences but does not provide specific evidence of depressive symptoms as defined by the PHQ-9. The concern expressed does not equate to a formal assessment of depression severity.

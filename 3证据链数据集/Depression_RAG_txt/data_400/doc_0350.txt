@@ -1,0 +1,27 @@
+====================
+Post ID: 565
+Label: severe
+====================
+
+
+Original Text:
+
+One instance was last year when I graduated from college. There was something in me that couldnt believe and accept that I’m finally done with college. Fast forward to today, next week will mark my 1st year anniversary at work. Part of me wants to enjoy it with my parents, co-workers, and friends but another part of me wants to just forget about it and spend it as an ordinary day. Anything I should do?
+
+
+
+PHQ-9 Evidence:
+
+Part of me wants to enjoy it with my parents, co-workers, and friends but another part of me wants to just forget about it and spend it as an ordinary day.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses conflicting feelings about a significant life event, indicating a lack of interest in celebrating and a desire to avoid the occasion, which suggests depressive symptoms.

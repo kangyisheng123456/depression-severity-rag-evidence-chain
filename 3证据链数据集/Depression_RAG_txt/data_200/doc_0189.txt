@@ -1,0 +1,27 @@
+====================
+Post ID: 307
+Label: minimum
+====================
+
+
+Original Text:
+
+I wasn't sure when I argued with him and she said that when him and I were breaking up and I asked if he still is attracted to me (and he had said yes but now I know otherwise) that is considered as arguing. I explained that I just wanted to understand because I was so thrown. She said that it counts as arguing and there is no point to ask him that and she built on that and said some other stuff that expressed that I am wrong to feel this way. I finally told her that I am sick and tired of being told that I cannot feel betrayed/hurt. I didn't stay at ex's place for an hour because we were arguing.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of betrayal and hurt, indicating emotional distress, but does not provide evidence of persistent depressive symptoms such as loss of interest, sleep issues, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Feeling down, depressed, or hopeless (implied through feelings of betrayal and hurt)', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text reflects emotional distress related to a relationship issue but does not indicate the presence of multiple depressive symptoms or a significant impact on daily functioning.

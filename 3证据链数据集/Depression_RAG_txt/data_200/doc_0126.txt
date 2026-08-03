@@ -1,0 +1,27 @@
+====================
+Post ID: 205
+Label: mild
+====================
+
+
+Original Text:
+
+He's exactly what I've needed, maintains his side of an equal partnership, etc. My only problem is that, though our sex life is great, I catch myself being overly sexual sometimes, even if he shows no interest that occasional day, then feeling extremely hurt and rejected if he says that he doesn't want to do anything that day. It's not like we never do anything, I just seem to still be attached to this idea. He shows me he loves me in many different ways but this is so hurtful when I'm aware that it's ridiculous to have these expectations. I guess I'm afraid I'll never stop feeling this way and I'll end up hurt him.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of hurt and rejection when their partner is not interested in sexual activity, indicating emotional distress. They also mention being overly sexual and having expectations that lead to feelings of hurt, which suggests a struggle with emotional regulation and attachment issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual experiences emotional distress related to their relationship and attachment, which aligns with mild depressive symptoms. They acknowledge their feelings as hurtful and recognize the irrationality of their expectations, indicating self-awareness but also a struggle with emotional regulation.

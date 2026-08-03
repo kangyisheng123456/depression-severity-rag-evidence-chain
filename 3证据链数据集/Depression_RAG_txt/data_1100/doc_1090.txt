@@ -1,0 +1,27 @@
+====================
+Post ID: 1558
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi Im a 19 year old kid dealing with Agoraphobia over the past year. Very boldly said, Agoraphobia is the fear of going to public places, sometimes to even leave the house. The past week, some very unpleasant things have happened in my household. I told my parents about what I've been dealing with a while back.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions dealing with Agoraphobia, which is a fear of going to public places and sometimes leaving the house. They also reference unpleasant events in their household, but do not specify feelings of depression or other symptoms from the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things: Not mentioned.', '2': 'Feeling down, depressed, or hopeless: Not mentioned.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early: Not mentioned.', '4': 'Feeling tired or having little energy: Not mentioned.', '5': 'Poor appetite or overeating: Not mentioned.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down: Not mentioned.', '7': 'Trouble concentrating on things, such as reading or watching television: Not mentioned.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless: Not mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way: Not mentioned.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as outlined in the PHQ-9. The individual discusses Agoraphobia and unpleasant events but does not express feelings of sadness, hopelessness, or other symptoms that would indicate depression.

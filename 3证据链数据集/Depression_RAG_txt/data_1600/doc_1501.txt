@@ -1,0 +1,27 @@
+====================
+Post ID: 2130
+Label: minimum
+====================
+
+
+Original Text:
+
+For the past couple months I have had really bad soreness and tightness in my upper back and neck. Sometimes it gets so stiff I can barely move my head. At first i thought it was a physical injury so I went to the doctors and had an xray but they could not find anything. I notice it flares up when im anxious. I have tried many self massages, creams, baths, pads, you name it.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions experiencing anxiety, which can be related to feelings of tension or discomfort, but does not explicitly state symptoms from the PHQ-9 such as little interest in activities, feeling down, or trouble with sleep.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the symptoms described do not align with the specific items listed in the PHQ-9.
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms as defined by the PHQ-9, such as feelings of sadness, hopelessness, or changes in appetite or sleep patterns. The focus is on physical symptoms related to anxiety rather than depressive symptoms.

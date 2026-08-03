@@ -1,0 +1,27 @@
+====================
+Post ID: 2019
+Label: 
+====================
+
+
+Original Text:
+
+At least 20 Ritalin 30mg maybe more (I've learned how to take many at once over the years of daily medication). I don't remember everything but i tried to lie to him and he had to drag me to the bathroom and tried to make me throw up. After a bit i realized what i was doing and tried myself. It didn't work. The scary thing is that when he went to call the ambulance and i thought i just might die i repeated to myself "It's finally over".
+
+
+
+PHQ-9 Evidence:
+
+Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expressed a thought of relief at the prospect of dying, indicating a significant level of distress and potential risk of self-harm.

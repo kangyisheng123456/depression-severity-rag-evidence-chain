@@ -1,0 +1,27 @@
+====================
+Post ID: 811
+Label: severe
+====================
+
+
+Original Text:
+
+I just can't do it. Some days I think: "You know what, i'll do it!". But I never actually did it. There's a fucking huge wall, a Trump wall, stopping me. All I wanted was a job, now I got a job offer but the wall is stopping me.
+
+
+
+PHQ-9 Evidence:
+
+Some days I think: 'You know what, i'll do it!'. But I never actually did it. There's a fucking huge wall, a Trump wall, stopping me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of hopelessness and a significant barrier preventing action, which aligns with severe depressive symptoms. The mention of a 'huge wall' suggests a profound struggle, and the implication of thoughts about not being able to do it could indicate self-harm ideation.

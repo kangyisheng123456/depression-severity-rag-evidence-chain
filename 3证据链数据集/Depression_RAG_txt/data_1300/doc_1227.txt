@@ -1,0 +1,27 @@
+====================
+Post ID: 1745
+Label: minimum
+====================
+
+
+Original Text:
+
+And in the 10 years since my emancipation, I've only watched my cognitive state decline. I've been agoraphobic for 3 years now. 3 years ago I moved into the shelter system after a domestic dispute triggered my agoraphobia again. I felt like I was under constant threat, and that I wasn't safe anymore. So I moved.
+
+
+
+PHQ-9 Evidence:
+
+Cognitive state decline, agoraphobia for 3 years, feeling under constant threat.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Feeling down, depressed, or hopeless (implied by cognitive decline and agoraphobia)', '3': 'Not mentioned', '4': 'Feeling tired or having little energy (implied by cognitive decline)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of cognitive decline and agoraphobia, which suggest some level of distress but do not provide sufficient evidence for moderate or severe symptoms. The absence of more severe indicators and the overall context suggest minimal depressive symptoms.

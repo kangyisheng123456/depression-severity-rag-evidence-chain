@@ -1,0 +1,27 @@
+====================
+Post ID: 2815
+Label: mild
+====================
+
+
+Original Text:
+
+I live in a different country than where I'm from and I feel like all my actual friends are back home and that I have very few good friends in this country that I can talk to and who want to spend time with me. I just suddenly don't really know what to do with myself or what I want. Like I'm kinda stuck and going nowhere and I hate feeling so insignificant. I don't know, maybe I'm making a big deal for nothing and my anxiety is getting to me. I have CBT tomorrow so I know I'll have a chance to talk about it there but I just feel so hopeless today and didn't know where else to turn but to reddit.
+
+
+
+PHQ-9 Evidence:
+
+Feeling hopeless, feeling insignificant, and experiencing anxiety.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and insignificance, which align with mild depressive symptoms. The mention of anxiety suggests emotional distress but does not indicate a higher severity level.

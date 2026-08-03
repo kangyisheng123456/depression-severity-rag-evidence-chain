@@ -1,0 +1,27 @@
+====================
+Post ID: 1458
+Label: minimum
+====================
+
+
+Original Text:
+
+He wouldn't take me to the hospital but I could feel the gaping wound in the back of my head and the hole in my lip my tooth had done. He kept packing. So I called the police. I couldn't see out of my left eye and clearly couldn't drive and felt I had no other option. The police department chose not to press charges.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feeling physical pain from injuries (gaping wound in the back of the head, hole in the lip) and a sense of desperation (calling the police due to inability to drive and feeling unsafe). However, there are no indications of depressive symptoms such as low mood, lack of interest, or energy levels.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No direct mapping to PHQ-9 items as the text does not indicate any depressive symptoms.
+
+
+
+Severity Reasoning:
+
+The severity label is reasonable because the text does not provide evidence of depressive symptoms as defined by the PHQ-9. The focus is on physical injuries and a crisis situation rather than emotional distress.

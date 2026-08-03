@@ -1,0 +1,27 @@
+Post ID: 679
+
+Label: severe
+
+Original Text:
+
+We were doing so good.” I’m feel as if I can’t be angry at any of his actions, and my words mean nothing,  and my threats are empty. He makes me feel so horrible about myself when I even show the slightest bit of distance from him, he treats me as if I owe him sex. Never forces me to but will bring it up constantly, about how we haven’t and it’s just “makes him feel so bad and self conscious about himself” I don’t know what to do I told him I wanted to move back home and he went in behind me and unpacked my bags as I packed them.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of worthlessness and self-hatred, indicating a negative self-image. They also mention feeling horrible about themselves when showing distance, which suggests emotional distress. The mention of threats being empty and feeling pressured regarding intimacy indicates a lack of control and emotional turmoil.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The text indicates significant emotional distress, feelings of worthlessness, and pressure regarding intimacy, which align with severe depressive symptoms. The individual feels trapped and experiences a lack of agency in their relationship, contributing to a heightened sense of hopelessness.
+
+Classification Rationale:
+
+Given the expressed feelings of worthlessness, emotional distress, and the pressure in the relationship, the symptoms align with a severe classification on the PHQ-9 scale.
+
+Intervention Strategy:
+
+Encourage the individual to seek professional support, such as therapy or counseling, to address their feelings of worthlessness and emotional distress, and to explore their relationship dynamics.

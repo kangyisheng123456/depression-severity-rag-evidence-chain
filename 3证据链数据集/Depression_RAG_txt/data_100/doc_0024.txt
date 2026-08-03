@@ -1,0 +1,27 @@
+====================
+Post ID: 44
+Label: minimum
+====================
+
+
+Original Text:
+
+Typically this involves simply leaving the building inside the dream. If I can find a door and get out, the dream goes away. Sometimes I wake up at this point, and sometimes I don't, but I always remember it the next morning. Has anyone else been able to "escape" from your nightmares in a similar way? I hope this is helpful for some.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms but discusses a coping mechanism for nightmares, indicating a level of distress related to dreams.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items are directly mapped as the text does not provide clear evidence of depressive symptoms.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating that there are none or minimal depressive symptoms present based on the provided text.

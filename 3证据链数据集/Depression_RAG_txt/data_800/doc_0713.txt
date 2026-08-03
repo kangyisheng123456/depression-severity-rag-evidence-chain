@@ -1,0 +1,27 @@
+====================
+Post ID: 1053
+Label: minimum
+====================
+
+
+Original Text:
+
+It made me feel so... small. After I left, I felt angry, really fucking angry. I don't want to call the office and make a fuss, I want it behind me. I'm just angry that someone could really think that way. I'm angry.
+
+
+
+PHQ-9 Evidence:
+
+After I left, I felt angry, really fucking angry.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by feeling small and angry).
+
+
+
+Severity Reasoning:
+
+The text expresses feelings of anger and frustration but does not indicate persistent depressive symptoms or significant impairment in functioning.

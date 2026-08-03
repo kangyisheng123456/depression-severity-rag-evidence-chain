@@ -1,0 +1,27 @@
+====================
+Post ID: 2529
+Label: minimum
+====================
+
+
+Original Text:
+
+Edit 2: in the wonderful world of good news, the user /u/sexistentialpanic contacted me and wanted to donate two boxes! Thanks to their generosity, we should be able to fulfill 50% or those who poster a request! It was a hard decision, but ultimately we went with users that have extensive Reddit histories, who haven't received other assistance, and whose need was clearly established through their posting history. I'll be sending beauty boxes to: /u/_agent_perk
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms related to depression. It focuses on a positive interaction regarding donations and assistance.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports the classification of minimum severity.

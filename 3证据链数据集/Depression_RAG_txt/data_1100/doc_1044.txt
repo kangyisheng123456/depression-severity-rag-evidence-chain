@@ -1,0 +1,27 @@
+====================
+Post ID: 1510
+Label: mild
+====================
+
+
+Original Text:
+
+I don't know what to do right now. I'm having so much anxiety and I feel that there is no hope for me right now. It took a lot of effort to post this. I panic very easily. I also have trust issues.
+
+
+
+PHQ-9 Evidence:
+
+I feel that there is no hope for me right now. I panic very easily.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and experiences panic, which aligns with mild depressive symptoms.

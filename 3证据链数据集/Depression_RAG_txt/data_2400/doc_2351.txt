@@ -1,0 +1,27 @@
+====================
+Post ID: 2350
+Label: 
+====================
+
+
+Original Text:
+
+Our study involves an online survey (approx. 45 mins), which may be accessed at the following link(s) along with more details on our project: FOR PC/LAPTOP USERS: <url> FOR MOBILE USERS: <url> If you are any age above 18, we would like to hear from you even if you are not currently using cannabis, or have not ever tried it in your life.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any symptoms related to depression or mental health.
+
+
+
+PHQ-9 Symptom Mapping:
+
+
+
+
+
+Severity Reasoning:
+
+The absence of any reported symptoms indicates no depressive symptoms are present.

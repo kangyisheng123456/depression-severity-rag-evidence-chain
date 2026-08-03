@@ -1,0 +1,27 @@
+====================
+Post ID: 1076
+Label: moderate
+====================
+
+
+Original Text:
+
+I am not sad, I am not depressed, I am still a very happy and optimistic person with a great life, good friends, family, job, all that. But I am struggling to manage this anxiety because it spills into life. I don't have thoughts I obsess over, I don't worry about anything really. It's just the stress I have been through set up my body for this crap response. Besides relaxation, meditation and such, what can you recommend?
+
+
+
+PHQ-9 Evidence:
+
+struggling to manage this anxiety
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses difficulty in managing anxiety, which can be associated with symptoms of depression such as trouble sleeping and fatigue.

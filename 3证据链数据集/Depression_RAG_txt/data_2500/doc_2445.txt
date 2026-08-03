@@ -1,0 +1,27 @@
+====================
+Post ID: 2439
+Label: 
+====================
+
+
+Original Text:
+
+So today was me and my ex's son's birthday, she left me about 3 months ago. We talked here and there but we'd get frustrated towards each other, anyways long story short. I wasn't doing much with her at the end of our relationship, I was just so tired of it all, I was depressed and at the time dealing with PTSD which I had no knowledge I had. I cut all contact with her two weeks ago, going through my mother for my son. Today we finally hung out together to shop for his birthday, we had fun, we laughed, we giggled, we just had an overall good time which we didn't for the longest of time even when together.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions feeling tired and depressed during the end of the relationship, indicating a lack of interest and energy. They also reference dealing with PTSD, which can contribute to depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '4': 'Feeling tired or having little energy.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual describes experiencing tiredness and depression, which aligns with mild depressive symptoms. However, they also mention having fun and laughing during the recent interaction, suggesting that the symptoms may not be pervasive.

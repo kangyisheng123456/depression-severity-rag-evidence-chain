@@ -1,0 +1,27 @@
+====================
+Post ID: 2758
+Label: minimum
+====================
+
+
+Original Text:
+
+Today I have $4. And no gas. I have to pick my son up from school in half an hour. My wife and my phones are due tomorrow. And we have cricket so if its not paid.
+
+
+
+PHQ-9 Evidence:
+
+Today I have $4. And no gas. I have to pick my son up from school in half an hour. My wife and my phones are due tomorrow. And we have cricket so if its not paid.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates financial stress and concerns about responsibilities, which may suggest feelings of being overwhelmed or anxious, but does not provide evidence of persistent depressive symptoms.

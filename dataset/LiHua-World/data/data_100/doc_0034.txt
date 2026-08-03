@@ -1,0 +1,27 @@
+Post ID: 293
+
+Label: minimum
+
+Original Text:
+
+and "how could you let me do this?" Although my family and friends will never see this, I'm here to answer the question: "why?" It wasn't as simple as some of my friends may think. I didn't magically wake up one day and think "You know what, I think I'll let my abuser walk me down the aisle." It's taken 5 years for me just to sit across from him and have dinner without having a full blown panic attack.
+
+PHQ-9 Evidence:
+
+The text indicates feelings of distress related to past trauma, specifically mentioning panic attacks when in the presence of an abuser. However, it does not provide evidence of persistent depressive symptoms over the past two weeks as outlined in the PHQ-9 items.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Panic attacks may relate to trouble concentrating or feeling tired, but not explicitly stated.', '4': 'Indicated by the mention of panic attacks.', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Panic attacks may suggest restlessness.', '9': 'No indication of self-harm or suicidal thoughts.'}
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of ongoing depressive symptoms as per the PHQ-9 criteria. While there are indications of distress and anxiety, there are no clear signs of persistent low mood or other depressive symptoms.
+
+Classification Rationale:
+
+Given the lack of consistent depressive symptoms over the past two weeks, the severity label of 'minimum' is appropriate. The text reflects emotional distress but does not meet the criteria for mild depression.
+
+Intervention Strategy:
+
+Encourage seeking support from a mental health professional, consider therapy for trauma processing, and explore coping strategies for managing anxiety and panic attacks.

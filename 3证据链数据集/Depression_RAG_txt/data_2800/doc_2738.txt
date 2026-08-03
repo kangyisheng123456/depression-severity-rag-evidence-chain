@@ -1,0 +1,27 @@
+====================
+Post ID: 2733
+Label: 
+====================
+
+
+Original Text:
+
+I got upset and called the dogs in and closed the door. When he came in he avoided me at first and when I confronted him about lying and sneaking around he defended it by saying it's my fault that I'm not okay with it. I've never been okay with it and i feel like I've been lead on throughout this entire relationship. The fact that he would prioritizing getting high over comforting me really hurts my feelings. I'm tired of feeling like a plant is more important then me.
+
+
+
+PHQ-9 Evidence:
+
+I feel like I've been lead on throughout this entire relationship. The fact that he would prioritize getting high over comforting me really hurts my feelings. I'm tired of feeling like a plant is more important than me.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being led on and hurt, indicating emotional distress. They also mention feeling tired and bad about themselves, which aligns with mild depressive symptoms.

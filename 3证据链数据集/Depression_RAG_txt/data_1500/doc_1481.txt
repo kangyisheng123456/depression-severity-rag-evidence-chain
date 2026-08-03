@@ -1,0 +1,27 @@
+====================
+Post ID: 2112
+Label: minimum
+====================
+
+
+Original Text:
+
+Any help on how to stop ruminating? I work with some pretty toxic people and I can accept when people are ignorant and generally rude about my PTSD. I get it, some people are just really stupid and ignorant and won't understand how the assault affected me. But I spend WEEKS ruminating on all the things they've said, things they might say next... and the grounding techniques that my therapist suggests never stops it. How do you distract yourself from ruminating or arguing with people in your head?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses difficulty in managing ruminating thoughts related to interactions with toxic people and mentions PTSD, but does not indicate feelings of sadness, hopelessness, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. The focus is on ruminating thoughts rather than feelings of depression or related symptoms.

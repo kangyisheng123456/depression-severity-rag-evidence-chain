@@ -1,0 +1,27 @@
+====================
+Post ID: 729
+Label: mild
+====================
+
+
+Original Text:
+
+I've never spoken to anyone about my anxiety but I'm pretty sure I have generalized anxiety disorder. When I was young I used to be very bright and would take charge of projects and doing assignments. As time went on I became lazier but still fairly on top of things. When I went into college I suffered and things never clicked. Doing even the most simple of tasks or assignments were just so difficult for me.
+
+
+
+PHQ-9 Evidence:
+
+Difficulty with simple tasks or assignments.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Not explicitly mentioned', '3': 'Not explicitly mentioned', '4': 'Difficulty with tasks suggests low energy or motivation.', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Trouble concentrating on tasks.', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual reports difficulty with simple tasks and assignments, which indicates some level of impairment in functioning. However, there is no mention of more severe symptoms such as persistent sadness, feelings of worthlessness, or thoughts of self-harm.

@@ -1,0 +1,27 @@
+Post ID: 751
+
+Label: moderate
+
+Original Text:
+
+I’ve quit weed. I’ve started having nightmares again. I’ve been diagnosed with PTSD (finally) and am working very little to try to get through this all. Now I’ve gone no contact with my dad and Tim as well. Dad never really respected this (as he never agrees with my views about what I need) Sent an email to Tim last November informing him that I can’t be around him anymore.
+
+PHQ-9 Evidence:
+
+Having nightmares again, working very little, going no contact with family members, feeling disrespected by family.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by PTSD and going no contact)', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (nightmares)', '4': 'Feeling tired or having little energy (implied by working very little)', '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by family issues)', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+Severity Reasoning:
+
+The individual is experiencing symptoms related to PTSD, including nightmares and difficulties with family relationships, which can contribute to feelings of depression. The context suggests moderate distress.
+
+Classification Rationale:
+
+The combination of PTSD symptoms, nightmares, and the impact of family relationships indicates a moderate level of depressive symptoms, aligning with the PHQ-9 classification.
+
+Intervention Strategy:
+
+Consider therapy focused on PTSD and coping strategies for managing family relationships.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2555
+Label: 
+====================
+
+
+Original Text:
+
+My wife got in a very bad car accident a year ago and is lucky to be alive today. She is unable to work so it is just me working. Which is fine because we have an autistic daughter who is beautiful, full of joy, and a handful. However finances are always tight. I mturk after work and do various surveys to make more.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates that the individual is managing a challenging situation with their wife's recovery from a car accident and caring for their autistic daughter, but does not explicitly mention any depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 items are directly evidenced in the text.
+
+
+
+Severity Reasoning:
+
+The absence of explicit depressive symptoms in the text supports a classification of minimum severity, as there are no indications of significant distress or impairment.

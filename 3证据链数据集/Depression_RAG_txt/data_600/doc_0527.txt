@@ -1,0 +1,27 @@
+====================
+Post ID: 790
+Label: moderate
+====================
+
+
+Original Text:
+
+But I was feeling more and more lonely... like I couldn't trust or rely on her. It was tearing me to pieces and I was always anxious. Finally, after a breakdown I had on christmas over my fears and the lack of help from my partner in healing from this, she broke up with me. I went home the next day and we haven't spoken since. I've been devastated.
+
+
+
+PHQ-9 Evidence:
+
+feeling more and more lonely, couldn't trust or rely on her, always anxious, breakdown over fears, devastated
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'feeling more and more lonely', '2': "couldn't trust or rely on her", '4': 'always anxious', '9': 'breakdown over fears'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of loneliness, anxiety, and devastation, which indicate a significant emotional struggle. The breakdown suggests a heightened level of distress.

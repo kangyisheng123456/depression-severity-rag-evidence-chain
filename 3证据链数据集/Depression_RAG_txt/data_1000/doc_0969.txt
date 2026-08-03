@@ -1,0 +1,27 @@
+====================
+Post ID: 1408
+Label: minimum
+====================
+
+
+Original Text:
+
+I have had mobility issues since I was twenty three following a difficult pregnancy that triggered inflammatory arthritis and fibromyalgia/chronic fatigue syndrome. Over the years I've had a few falls due to being very unsteady on my feet at the best of times, which have added to my mobility issues. My right ankle and calf are permanently injured, I have achilles tendonitis, plantar faciitis and the muscle in my calf has tightened so much due to the shortening of my tendons that my foot points instead of sitting normally. I have osteoarthritis in my right hip, which slips in the socket and causes a lot of pain, and this has all had an ongoing impact on the rest of my body as my back often spasms or locks and I have issues with a frozen shoulder that limits the use of my right arm. On top of all of this, I have kidney, liver and bladder problems.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide evidence of depressive symptoms such as little interest or pleasure in doing things, feeling down, trouble sleeping, feeling tired, poor appetite, feeling bad about oneself, trouble concentrating, moving or speaking slowly, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual describes physical health issues and mobility problems but does not report any depressive symptoms as defined by the PHQ-9.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1496
+Label: moderate
+====================
+
+
+Original Text:
+
+My mood has been worse because it’s so fucking hot in the uk and I feel sticky and gross 24/7 unless I’m in the shower. Maybe dehydration is the reason behind my depressed anxious feeling? I really thought the meds were helping me before this so I don’t want to give up on them....but I don’t know what to expect right now. Sorry for going on too much, advice would be amazing right now. ❤️
+
+
+
+PHQ-9 Evidence:
+
+Mood has been worse, feeling depressed and anxious.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a worsening mood and feelings of depression and anxiety, which suggests moderate depressive symptoms.

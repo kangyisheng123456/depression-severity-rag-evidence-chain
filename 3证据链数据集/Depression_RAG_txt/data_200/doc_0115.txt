@@ -1,0 +1,27 @@
+====================
+Post ID: 186
+Label: mild
+====================
+
+
+Original Text:
+
+This isn’t so much a cry for help but I just want to rant about all my problems somewhere and this seems like the place. I’ve had anxiety for a few years now but this year I’m full on depressed. I’ve considered running away so many fucking time but I always feel bad for those I’m trying to leave. I’ve never self harmed (thankfully) but I’m always bummed out and paranoid. College is surprisingly the only thing that doesn’t make me anxious.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being 'bummed out' and 'paranoid,' indicating low mood and anxiety. They mention considering running away, which suggests distress and possible suicidal ideation, although they clarify they have never self-harmed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': "Feeling down, depressed, or hopeless (implied by 'bummed out')", '3': 'Not explicitly mentioned', '4': "Feeling tired or having little energy (implied by 'bummed out')", '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself (implied by considering running away)', '7': 'Trouble concentrating (implied by anxiety)', '8': 'Moving or speaking slowly or being unusually fidgety (implied by anxiety)', '9': 'Thoughts of self-harm (considering running away)'}
+
+
+
+Severity Reasoning:
+
+The individual reports ongoing feelings of being 'bummed out' and experiences anxiety, which aligns with mild depressive symptoms. The mention of considering running away indicates distress but does not confirm a severe level of depression.

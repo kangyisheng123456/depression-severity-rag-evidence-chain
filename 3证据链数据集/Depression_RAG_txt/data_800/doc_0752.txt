@@ -1,0 +1,27 @@
+====================
+Post ID: 1105
+Label: minimum
+====================
+
+
+Original Text:
+
+It was his birthday a few days. I wished him happy birthday because I still care. He texted me back saying I made his day. It ruined mine. Now that I texted him, that I opened that door again.
+
+
+
+PHQ-9 Evidence:
+
+Wishing him happy birthday and feeling that it ruined my day.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Wishing him happy birthday indicates some interest in doing things.', '2': 'Feeling that it ruined my day suggests feeling down or disappointed.'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests minimal depressive symptoms, as the feelings expressed are related to a specific event rather than a pervasive sense of depression.

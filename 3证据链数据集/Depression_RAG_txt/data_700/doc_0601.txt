@@ -1,0 +1,27 @@
+====================
+Post ID: 889
+Label: minimum
+====================
+
+
+Original Text:
+
+He has struggled to hold jobs, finish his degree, or make rent on a monthly basis. Joe and Janet live in the big city a few hours away from the small town where they grew up. They came here for university and stayed. About half of Joe’s circle of friends is Janet’s friend circle including ex boyfriends and her college peers. The other half are bar friends.
+
+
+
+PHQ-9 Evidence:
+
+He has struggled to hold jobs, finish his degree, or make rent on a monthly basis.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9 items. The struggles mentioned do not indicate the presence of specific symptoms related to depression.

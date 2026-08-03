@@ -1,0 +1,27 @@
+====================
+Post ID: 1649
+Label: severe
+====================
+
+
+Original Text:
+
+I cant function just having a hostile room mate, not needing to work, there's literally no way I can function homeless. I'm barely keeping myself from suicide at this point. I cant go into a residential care facility because they mistreat and abuse people extremely often in the united states, and I cant handle further abuse or I'll end up killing myself. Any ideas on what to do? thanks.
+
+
+
+PHQ-9 Evidence:
+
+barely keeping myself from suicide
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a significant level of distress and suicidal thoughts, indicating severe depressive symptoms.

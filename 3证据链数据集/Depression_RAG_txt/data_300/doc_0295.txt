@@ -1,0 +1,27 @@
+====================
+Post ID: 451
+Label: minimum
+====================
+
+
+Original Text:
+
+I am weary of this whole emotional drama that I have to go through to end a relationship. I almost feel like it's not even my choice to end a relationship. Is there a way to avoid this whole process?   ---   **tl;dr**: My break-ups tend to be long and drawn out, with me unable to really break-up with my partner.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses weariness and emotional distress related to the process of ending a relationship, indicating a struggle with emotional management.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses weariness and emotional fatigue, but does not indicate persistent depressive symptoms or significant impairment in daily functioning.

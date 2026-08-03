@@ -1,0 +1,27 @@
+====================
+Post ID: 2832
+Label: 
+====================
+
+
+Original Text:
+
+Hello, You are invited to complete a survey for a WMU psychology department research project designed to assess treatment preferences among adults seeking treatment for a variety of concerns. We hope to learn if and how preferences for treatment change over time, and if patient’s perception of their treatment’s match to their preferences is related to the benefit received from treatment. The survey is open to anyone ages 18 or older who is currently engaged in mental health treatment for at least one month and four therapy sessions, and not longer than one year. If you choose to participate, you will be asked to provide some demographic/background information, respond to survey items about your preferences for treatment and how they have changed over time, and about your quality of life. The survey may take between 30-40 minutes to complete.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms related to depression but mentions participation in a survey about treatment preferences and quality of life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms or related experiences in the text supports a classification of minimum severity.

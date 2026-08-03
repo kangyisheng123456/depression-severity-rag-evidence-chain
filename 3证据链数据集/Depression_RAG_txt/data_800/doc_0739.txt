@@ -1,0 +1,27 @@
+====================
+Post ID: 1093
+Label: minimum
+====================
+
+
+Original Text:
+
+The survey will only take about 5 to 10 minutes and all we ask is that you are at least 18 years old and only fill out the survey once! We are hoping to reach 1000 responses but the more the merrier, so please also spread it among your friends and family! Feel free to comment below if you have any questions and I’ll try my best to answer them. Here’s the link: <url> Edit: I've already posted this to r/SampleSize, but if anyone else know a good sub to send this to, please let me know!
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms related to depression or mental health. It is a request for survey participation without any mention of feelings or experiences related to the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are represented in the text.
+
+
+
+Severity Reasoning:
+
+Since there are no symptoms or indications of depressive feelings or behaviors in the text, it aligns with the 'minimum' severity label, indicating no or minimal depressive symptoms.

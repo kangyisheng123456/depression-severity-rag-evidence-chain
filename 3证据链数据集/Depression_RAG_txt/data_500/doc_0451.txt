@@ -1,0 +1,27 @@
+====================
+Post ID: 682
+Label: minimum
+====================
+
+
+Original Text:
+
+It was more calm then I had felt in months. But then I remembered, scars. That has stopped me since those three days of calm. I only have few scratches and cuts and one glass cut but I easily hide them with a few wristbands and a watch. Thing is, everything scars and if I keep going, its going to affect me later in life.
+
+
+
+PHQ-9 Evidence:
+
+It was more calm then I had felt in months. But then I remembered, scars. That has stopped me since those three days of calm. I only have few scratches and cuts and one glass cut but I easily hide them with a few wristbands and a watch. Thing is, everything scars and if I keep going, its going to affect me later in life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a sense of calmness but also reflects on past scars and potential future consequences, suggesting some level of distress. However, there are no clear indications of persistent depressive symptoms or significant impairment.

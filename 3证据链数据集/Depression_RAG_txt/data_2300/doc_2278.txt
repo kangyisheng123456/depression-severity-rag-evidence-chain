@@ -1,0 +1,27 @@
+====================
+Post ID: 2275
+Label: 
+====================
+
+
+Original Text:
+
+You don’t play unless you know how to play. &nbsp; Weaponizing mental health and addictions appears to be par for the course in North American media. The recent election of Doug Ford to leader of the Progressive Conservative Party of Ontario has seen a great wave of weaponized addiction posts. His brother who was famously addicted to cocaine, and Doug who used to deal drugs are lampooned by media who in the next breath (I kid you not) say things like, “Addicts are people too” and “Addiction doesn’t lessen somebody’s humanity”.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions weaponizing mental health and addictions in media, references to addiction and drug dealing, and societal attitudes towards addicts. There is no mention of personal symptoms such as depressed mood, sleep problems, fatigue, appetite changes, feelings of worthlessness, concentration issues, psychomotor changes, or suicidal thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No PHQ-9 symptom items are evidenced in the text. The content focuses on social commentary and stigma related to addiction, not on individual depressive symptoms.
+
+
+
+Severity Reasoning:
+
+Since no depressive symptoms or their frequencies are described or implied, the total PHQ-9 score would be zero or near zero, consistent with the 'minimum' label indicating none or minimal depressive symptoms.

@@ -1,0 +1,27 @@
+Post ID: 247
+
+Label: moderate
+
+Original Text:
+
+I self harm sometimes too. I’ve also lately begun to have constant, daily, and explicit nightmares about tarantulas, roaches, and beetles crawling over me while I’m paralyzed. I don’t know it’s that’s relevant or anything, but it may be good to add anyways. I’m asking bc I don’t want the therapist to yell at me or call me a liar like the last few did, so I’m low key nervous and I don’t want to get in any more trouble with my school. Any thoughts or criticisms are welcome.
+
+PHQ-9 Evidence:
+
+Self-harm, constant daily nightmares, feelings of nervousness about therapy and school.
+
+PHQ-9 Symptom Mapping:
+
+{'self_harm': 'Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.', 'nightmares': 'Item 3: Trouble falling or staying asleep, sleeping too much, or waking too early.', 'nervousness': 'Item 2: Feeling down, depressed, or hopeless.'}
+
+Severity Reasoning:
+
+The presence of self-harm indicates significant distress and potential risk, while the constant nightmares suggest ongoing sleep disturbances. The nervousness about therapy and school reflects feelings of hopelessness and anxiety, contributing to a moderate level of depressive symptoms.
+
+Classification Rationale:
+
+Given the evidence of self-harm and the impact of nightmares on sleep, along with feelings of nervousness and distress, the symptoms align with a moderate severity classification.
+
+Intervention Strategy:
+
+Encourage seeking professional help, consider therapy focused on trauma and anxiety management, and explore coping strategies for managing nightmares and self-harm urges.

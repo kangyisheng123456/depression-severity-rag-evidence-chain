@@ -1,0 +1,27 @@
+====================
+Post ID: 2812
+Label: minimum
+====================
+
+
+Original Text:
+
+The food we normally buy is $8, including tax. It would feed them for a month, which would give us time to settle bills and for my paychecks to even out. I have PayPal and can definitely include the proof of purchase if someone would be willing to help. To anyone reading, I sincerely thank you. Edit: [added an Amazon wishlist] <url>
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any direct evidence of depressive symptoms. It focuses on a request for financial assistance and expresses gratitude, with no mention of feelings or behaviors related to depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of 'minimum'.

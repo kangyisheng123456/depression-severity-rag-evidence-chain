@@ -1,0 +1,27 @@
+====================
+Post ID: 2449
+Label: minimum
+====================
+
+
+Original Text:
+
+The sensation lasted hours. It seemed like a circulation problem, and I panicked and of course ended up in the ER again. This time a doctor came to see me immediately. He wanted to talk about my anxiety. He said he could run some more tests, but he didn't think it would help.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions anxiety and a panic response, but does not provide specific symptoms from the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating none or minimal depressive symptoms. The text does not provide evidence of depressive symptoms.

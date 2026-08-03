@@ -1,0 +1,1040 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d5" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d4" for="edge" attr.name="description" attr.type="string"/>
+<key id="d3" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d2" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="description" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="&quot;HE&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"A person who is experiencing feelings of doom and considering his health, possibly feeling anxious or hypochondriacal."&lt;SEP&gt;"He is the subject who experienced feelings of doom and sought medical information, indicating concern for his health."&lt;SEP&gt;"He is the subject who experiences feelings of doom and decides to look up related symptoms, indicating concern for his health."&lt;SEP&gt;"The person is feeling a sense of doom and considering going for rest, indicating some form of health concern."&lt;SEP&gt;"He is the subject experiencing feelings of doom and concern for his health."&lt;SEP&gt;"He is the subject who experienced feelings of doom and was advised to rest by someone else."&lt;SEP&gt;"He refers to the person who is experiencing feelings of doom and is concerned about his health."&lt;SEP&gt;"The person being referred to, who has experienced feelings of doom and is considering getting a physical examination."&lt;SEP&gt;"He refers to the individual who is experiencing feelings of doom and has concerns about his health."&lt;SEP&gt;"He refers to the person who is experiencing feelings of doom and is concerned about his health."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;I&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Another instance of the same person who decides to look up 'feelings of doom' for more information."&lt;SEP&gt;"I refers to a hypochondriac individual who decides to look up 'feelings of doom' in hopes of finding something trivial or amusing."&lt;SEP&gt;"I refers to another person, likely a friend or companion of He, suggesting He seeks advice or support from this individual."&lt;SEP&gt;"The individual is looking up information on 'feelings of doom' to possibly find humor in the situation or take it seriously, showing a mix of curiosity and anxiety."&lt;SEP&gt;"The person is experiencing a severe depressive and suicidal crisis and has reached out to multiple crisis lines."&lt;SEP&gt;"I refers to another person, likely a friend or acquaintance who suggested he rest when he was feeling unwell."&lt;SEP&gt;"The person is experiencing a severe depressive and suicidal crisis after a slip and is reaching out for help."&lt;SEP&gt;"I refers to the narrator who decided to look up 'feelings of doom' out of concern, showing a sense of self-awareness and anxiety."&lt;SEP&gt;"The person experiencing anxiety when something changes on their body, specifically related to hearing in a car."&lt;SEP&gt;"I represents the same individual, also expressing concerns about his health, specifically mentioning a feeling of doom and heart-related worries."&lt;SEP&gt;"The person is experiencing a depressive and suicidal crisis after a bender and is contacting crisis lines for help."&lt;SEP&gt;"The speaker or 'I' is someone experiencing health concerns and considering an upcoming physical exam."&lt;SEP&gt;"I refers to a companion or another person involved in the conversation, possibly providing advice to 'He'."&lt;&lt;entity_description&gt;&gt;&lt;SEP&gt;"The person is dealing with depression and has a history of quitting their job to continue their education, leading them to follow another person on Instagram.")&lt;SEP&gt;"The person is experiencing a depressive and suicidal crisis after a drinking episode."&lt;SEP&gt;"I represents another individual, possibly a friend or acquaintance of 'he', suggesting advice or concern towards him."&lt;SEP&gt;"The person is dealing with depression and has a history of meeting someone in a class, leading to a significant encounter."&lt;SEP&gt;"The person is experiencing anxiety when their senses are affected by a change, specifically in a car with their father."&lt;SEP&gt;"The person is an individual who experienced a depressive and suicidal crisis after slipping into a bender."&lt;SEP&gt;"The person is dealing with depression, quit their job to finish college education, met someone in a class, and had a significant romantic encounter."&lt;SEP&gt;"The person is experiencing anxiety when their senses are affected by sudden changes, specifically mentioning hearing issues."</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa&lt;SEP&gt;chunk-cc2d11d17e715912dc43fd99fe69b11c&lt;SEP&gt;chunk-b40937d258af72f53989ff22e81097e7&lt;SEP&gt;chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</node>
+<node id="&quot;FEELINGS OF DOOM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"An event or state where a person experiences a sense of impending doom."&lt;SEP&gt;"Feelings of Doom are a subjective experience that triggers the person's concern about their health and potential health issues."&lt;SEP&gt;"Feelings of Doom are described as symptoms that can be indicative of various health ailments, leading the person to worry about their heart health."&lt;SEP&gt;"Feelings of doom are described as an initial concern that later leads to worry about health issues, particularly the heart."&lt;SEP&gt;"Feelings of doom are the primary concern and trigger for further research into potential health issues."&lt;SEP&gt;"Feelings of doom are described as an experience that triggered the narrator's research and subsequent anxiety."&lt;SEP&gt;"Feelings of doom describe a psychological state experienced by the person, indicating potential health concerns."&lt;SEP&gt;"Feelings of doom are described as symptoms that can be indicative of various health ailments."&lt;SEP&gt;"Feelings of doom are described as a potential indicator of various health issues, particularly heart-related problems."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;PHYSICAL IN 48 HOURS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A physical exam is scheduled in 48 hours, which adds pressure and anxiety to He's concerns about his health."&lt;SEP&gt;"A scheduled medical check-up that is looming and adding to the person's anxiety about their health."&lt;SEP&gt;"A physical in 48 hours is an upcoming medical check-up, which adds to the person's concerns."&lt;SEP&gt;"A scheduled physical examination is mentioned as occurring in 48 hours, indicating the person’s plan for further evaluation."&lt;SEP&gt;"A scheduled physical examination is mentioned as an upcoming event that will provide insight into the speaker's health condition."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;PHYSICAL&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A physical in 48 hours is a scheduled medical examination that adds to the individual's concern over potential health issues."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;FAMILY VACATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Family vacation describes an upcoming event involving travel and family time."&lt;SEP&gt;"Family vacation is the context of the upcoming flights, indicating a personal event."&lt;SEP&gt;"The family vacation is the context of the upcoming flights, involving travel between different locations."&lt;SEP&gt;"Family vacation is the reason for the upcoming flights, indicating a personal event that triggers some concerns."&lt;SEP&gt;"The family vacation is the planned trip that involves flights, which triggers the person's anxiety."&lt;SEP&gt;"Family vacation refers to a planned trip with family members, which includes flying as part of the travel experience."&lt;SEP&gt;"The family vacation is the event that involves flying, which triggers the individual鈥檚 anxiety."&lt;SEP&gt;"Family vacation is the context of the upcoming travel, providing background on why the person will be flying."&lt;SEP&gt;"Family vacation is an upcoming event where the person will be traveling with their family by air."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;FLYING&quot;">
+  <data key="d0">"ACTIVITY"</data>
+  <data key="d1">"Flying is a significant activity that triggers anxiety due to loss of control and fear of terrorism or mass shootings."&lt;SEP&gt;"Flying is described as an event that triggers anxiety and fear for the individual."&lt;SEP&gt;"Flying refers to air travel, which causes anxiety and discomfort due to the loss of control over surroundings."&lt;SEP&gt;"Flying refers to air travel, a specific activity causing significant anxiety for the individual due to lack of control and safety concerns."&lt;SEP&gt;"Flying refers to air travel which the author finds anxiety-inducing due to a lack of control and other fears."&lt;SEP&gt;"Flying refers to air travel, an activity that causes significant anxiety for the individual due to loss of control and safety concerns."&lt;SEP&gt;"Flying refers to the act of traveling by airplane, which triggers anxiety for the person involved."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;CONTROL&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Control over oneself and surroundings is an important concept that the person values highly, which is challenged during flights."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;TERRORIST ATTACKS/MASS SHOOTINGS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Terrorist attacks and mass shootings are events feared by the individual, leading to anxiety during public gatherings like movie theaters."&lt;SEP&gt;"Terrorist attacks and mass shootings are specific fears associated with flying and other crowded public places."&lt;SEP&gt;"Terrorist attacks and mass shootings are specific fears related to safety concerns during travel, especially in public places like movie theaters."&lt;SEP&gt;"Terrorist attacks and mass shootings are fears associated with flying and other public places, indicating safety concerns for the individual."&lt;SEP&gt;"Terrorist attacks and mass shootings are events that the author fears could occur on flights or in other public places, exacerbating their anxiety."&lt;SEP&gt;"Terrorist attacks and mass shootings are events that the individual fears could occur in crowded public places like movie theaters, exacerbating their anxiety about flying."&lt;SEP&gt;"Terrorist attacks and mass shootings are fears that also contribute to the speaker's anxiety about flights and crowded public places."&lt;SEP&gt;"Terrorist attacks and mass shootings are fears that contribute to the person's anxiety about flying, also impacting their comfort in public spaces."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;HYPOCONDRIAC&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"HYPOCONDRIAC refers to someone who is overly concerned with their health, which describes the person's mental state."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;MSY&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"MSY (Memphis International Airport) is a location where flights are departing from and arriving at, part of the travel itinerary."&lt;SEP&gt;"MSY is the abbreviation for Memphis International Airport, a starting point for the flights."&lt;SEP&gt;"MSY likely refers to Memphis International Airport (MEM), a place where flights originate or terminate."&lt;SEP&gt;"MSY likely refers to Memphis International Airport, where the flights start or end."&lt;SEP&gt;"MSY (Memphis International Airport) is a location where one flight starts from or ends at."&lt;SEP&gt;"MSY is the airport code for Memphis International Airport, a point of departure or arrival for the family vacation."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;LAS&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"LAS (Las Vegas McCarran International Airport) is a destination for the flights involved in the vacation."&lt;SEP&gt;"LAS (Las Vegas McCarran International Airport) is another airport involved in the trip, serving as an intermediate stop during the vacation."&lt;SEP&gt;"LAS is likely shorthand for Las Vegas McCarran International Airport, a stopover point on the way to MSY."&lt;SEP&gt;"LAS likely refers to Las Vegas McCarran International Airport (LAS), another place of origin or destination for the flights."&lt;SEP&gt;"LAS is the abbreviation for Las Vegas McCarran International Airport, an intermediate stop during the vacation flights."&lt;SEP&gt;"LAS is the airport code for Las Vegas McCarran International Airport, a transit stop during the trip."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;LAX&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"LAX (Los Angeles International Airport) is a final destination for part of the family's travel itinerary, used on the way home from the vacation."&lt;SEP&gt;"LAX is the abbreviation for Los Angeles International Airport, a destination and return point for the flights."&lt;SEP&gt;"LAX likely refers to Los Angeles International Airport (LAX), a place where flights also originate or terminate."&lt;SEP&gt;"LAX refers to Los Angeles International Airport, which is part of the return journey from MSY."&lt;SEP&gt;"LAX (Los Angeles International Airport) is another location where flights are involved, connecting to or from MSY."&lt;SEP&gt;"LAX is the airport code for Los Angeles International Airport, where the family will ultimately return from their vacation."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;MSY TO LAS THEN LAX TO MSY ON THE WAY HOME&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"These are specific flight routes for the family vacation, indicating the journey details."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;ANXIETY&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Anxiety is a concept experienced by the individual during flights, affecting their comfort and control."&lt;SEP&gt;"Anxiety is a mental state experienced by the person due to lack of control during flights."&lt;SEP&gt;"Anxiety is a mental state experienced by the narrator due to changes in their environment, specifically related to increased sound levels."&lt;SEP&gt;"Anxiety is a condition that affects the author, for which they sought relief through Suboxone and other means."&lt;SEP&gt;"Anxiety is a key emotional state triggered by flights for the speaker."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895&lt;SEP&gt;chunk-b7a6a558e20e279b0407f98c9e5e13ff&lt;SEP&gt;chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;CONTROL OVER SELF AND SURROUNDINGS&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Control over oneself and surroundings is a concept that the individual values but struggles with in flying."&lt;SEP&gt;"Control over oneself and surroundings is important to the speaker, which is why being in a metal tube 30,000 feet in the air is not ideal."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;MY BEST FRIEND&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"My best friend is a close acquaintance involved in planning for their upcoming wedding."&lt;SEP&gt;"My best friend is a close acquaintance involved in the process of finding a wedding dress."&lt;SEP&gt;"My best friend is a personal acquaintance who is getting married and has found an affordable wedding dress through a contest."&lt;SEP&gt;"My best friend is getting married and has found a dress she can't afford, but there's a contest to win money towards it."&lt;SEP&gt;"My best friend is getting married and has found a desired dress she cannot afford."&lt;SEP&gt;"My best friend is a personal acquaintance who has found a desired wedding dress but cannot afford it."&lt;SEP&gt;"My best friend is a close companion who is getting married and has found an affordable dress through a contest."&lt;SEP&gt;"My best friend is a person who has found an affordable wedding dress through a contest but faces competition from another voter."&lt;SEP&gt;"My best friend is a close acquaintance who is getting married and has found an affordable wedding dress through a contest."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;THE BOUTIQUE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The boutique is a store hosting a contest to win $1000 towards a wedding dress, which is related to my friend's situation."&lt;SEP&gt;"The boutique is a store participating in a contest to help brides find affordable dresses."&lt;SEP&gt;"The boutique where the friend found the dress is hosting a contest for $1000 towards the dress purchase."&lt;SEP&gt;"The boutique is the retail store where my best friend found the dress she wants to buy but can't afford."&lt;SEP&gt;"The boutique is the location where my best friend found the wedding dress and is also hosting a contest to win money towards it."&lt;SEP&gt;"The boutique is hosting a contest where participants can win $1000 towards their wedding dress, which is the source of my friend's excitement but also competition."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="NAME">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"name refers to another participant in the contest for the $1000 prize, competing with my best friend for the first place."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;NAME&quot;">
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+  <data key="d1">"name is also participating in the same contest organized by The boutique, competing with my best friend for first place."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;HEART&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Heart is a specific location where the person is concerned about potential health issues."&lt;SEP&gt;"Heart refers to a specific concern within the narrator's physical health that they are worried about."&lt;SEP&gt;"Heart refers to a specific body part that the individual is worried about due to the feelings of doom and upcoming physical examination."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;BOUTIQUE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The boutique is a retail store hosting a contest to win money towards purchasing a wedding dress."&lt;SEP&gt;"The boutique is hosting a contest where the winner receives $1000 towards their wedding dress."&lt;SEP&gt;"The boutique is the retail store where my best friend found the dress she's been waiting for, now hosting a contest."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;&lt;NAME&gt;&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"&lt;name&gt; is the competitor who has taken first place in the contest hosted by the boutique."&lt;SEP&gt;"A competitor in the contest, whose name is provided but not revealed, has moved into first place, putting my best friend's friend at risk of losing the lead."&lt;SEP&gt;"A competitor in the contest, whose name is not specified but has taken the lead over my best friend."&lt;SEP&gt;"&lt;name&gt; is the competitor who has taken the lead in the contest for the $1000 prize."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;GLOOM&quot;">
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+  <data key="d1">"Gloom is a state of sadness and despondency, associated with the person's current emotional state."&lt;SEP&gt;"The feelings of doom have led to an exacerbation in the person's gloom, indicating a negative emotional state."</data>
+  <data key="d0">"CONCEPT"</data>
+</node>
+<node id="&quot;MOVIE THEATERS&quot;">
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+  <data key="d1">"Movie theaters represent a specific type of crowded public place that causes anxiety for the speaker."&lt;SEP&gt;"Terrorist attacks and mass shootings are fears that extend beyond flights to other public places like movie theaters."</data>
+  <data key="d0">"LOCATION"</data>
+</node>
+<node id="&quot;CRISIS LINE&quot;">
+  <data key="d2">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+  <data key="d1">"The person has contacted multiple crisis lines for ten hours during their depressive, suicidal crisis."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;30,000 FEET IN THE AIR&quot;">
+  <data key="d0">"ACTIVITY"</data>
+  <data key="d1">"Being 30,000 feet in the air during flight represents the specific situation that causes anxiety due to the loss of control over surroundings."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;SUBOXONE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Suboxone is a medication that might have been used to help manage the individual's anxiety, though it is not explicitly stated if they are associated with any specific organization."&lt;SEP&gt;"Suboxone is a medication used to treat opioid addiction, mentioned as something that helped the individual's anxiety."&lt;SEP&gt;"Suboxone is an organization or product that used to help manage anxiety, often associated with treatment programs."&lt;SEP&gt;"Suboxone is mentioned as something that used to help anxiety, implying it might have been prescribed or recommended by a healthcare provider."&lt;SEP&gt;"Suboxone is mentioned as something that used to help with anxiety, indicating its relevance in managing the individual's condition."&lt;SEP&gt;"Suboxone is mentioned as an anxiety treatment that the author used to help manage their anxiety."&lt;SEP&gt;"Suboxone is mentioned as something that used to help with anxiety, though it's not clear if it's an organization or a medication/supplement."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;GRANDPARENTS&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Grandparents are living arrangements where the individual resides, indicating a familial and supportive environment."&lt;SEP&gt;"The grandparents are the individuals living with whom the person resides. It suggests a familial support system."&lt;SEP&gt;"The grandparents are mentioned as cohabitants, providing context for the living situation of the individual."&lt;SEP&gt;"Grandparents are the living situation of the narrator, providing context about his current residence and support system."&lt;SEP&gt;"Grandparents are mentioned as the location where the author lives, indicating their living situation."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;28 YEAR OLD MALE&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"28 year old male describes the age and gender of the narrator, providing personal details."&lt;SEP&gt;"A 28-year-old male is described as the subject of the text, providing demographic information about the individual."&lt;SEP&gt;"A 28-year-old male is describing his personal situation, including anxiety management and employment status."&lt;SEP&gt;"This describes the demographic information of the individual, including age and gender."&lt;SEP&gt;"The individual is identified as a 28-year-old male experiencing anxiety and seeking employment."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;HEART PROBLEM&quot;">
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+  <data key="d1">"Feelings of doom are indicative of potential health issues, specifically a heart problem, causing worry and further research."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;HYPOCONDRIAC LIKE ME&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"HYPOCONDRIAC LIKE ME is used as a reference point for the narrator, indicating shared characteristics or experiences with the subject."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;SENSE OF DOOM&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Sense of doom is a health-related symptom that the subject experiences, causing them to look up more information."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;EMPLOYMENT&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Employment is a concept that the author is actively seeking, as they are unemployed and looking for work."&lt;SEP&gt;"Employment is an event or state of seeking job opportunities, mentioned as part of the individual's current situation."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;FATHER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Father is a family member who owns and operates a professional stereo system in his car."&lt;SEP&gt;"Father is the individual who installed and used a high-end stereo system in his car, causing the son's anxiety."&lt;SEP&gt;"The father is a character who installs a high-end stereo system in his car and adjusts the volume without considering the narrator's discomfort."&lt;SEP&gt;"The father is a character who owns a 2K dollar professional stereo system in his car and has the ability to control it using a remote."("")&lt;SEP&gt;"The Father has a 2K dollar professional stereo system in his car and was operating the remote control during an incident that caused anxiety to the narrator."</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;CAR&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Car is the setting where the anxiety-inducing event occurred, involving a father and a professional stereo system."&lt;SEP&gt;"The car is the setting where the incident takes place and where the father adjusts the stereo system without regard for the narrator's discomfort."&lt;SEP&gt;"The car is the vehicle where the event takes place, specifically mentioned as belonging to the father's possession."("")&lt;SEP&gt;"The Car is where the incident took place, involving the narrator's father and a stereo system."&lt;SEP&gt;"Car refers to the vehicle where the events occurred, involving both the speaker and their father."</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;2K DOLLAR PROFESSIONAL STEREO SYSTEM&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"A high-quality audio system that can cause sensory overload for the person."&lt;SEP&gt;"The stereo system installed by the father in his car, which caused high volume and subsequent anxiety for the person."&lt;SEP&gt;"This refers to a high-quality audio system with a significant price tag that caused sensory overload for the narrator when adjusted by the father."&lt;SEP&gt;"This refers to an expensive and high-quality audio system installed in the father's car."("")</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;CRISIS LINES&quot;">
+  <data key="d2">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+  <data key="d1">"Crisis lines are organizations designed to provide immediate support in times of psychological distress."&lt;SEP&gt;"The person contacted multiple crisis lines over ten hours for support during their mental health crisis."</data>
+  <data key="d0">"ORGANIZATION"</data>
+</node>
+<node id="&quot;RESIDENCE&quot;">
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+  <data key="d1">"The individual lives with their grandparents, showing a support system in their current living situation."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;&quot;NAME&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"name is a participant in a contest to win $1000 towards a wedding dress, currently leading the voting as of the time of writing."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;I (THE PERSON) &quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The person experienced a depressive and suicidal crisis after slipping and going on a bender."</data>
+  <data key="d2">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</node>
+<node id="&quot;CRISIS LINE&quot; &quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Crisis lines are organizations that the person contacted during their crisis, providing support over ten hours."</data>
+  <data key="d2">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</node>
+<node id="&quot;MY ANXIETY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Anxiety is described as an issue the individual experiences, affecting their decision-making and daily life."&lt;SEP&gt;"My anxiety refers to a personal event or condition that has affected the individual."&lt;SEP&gt;"My anxiety refers to the mental state of feeling anxious and stressed, which is a significant personal event for the narrator."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;I AM AFRAID THEY'D ADMIT ME AND MAKE ME GO COLD TURKEY.&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"This event describes a fear of being admitted to a facility for detoxification without any medication assistance, highlighting concerns about treatment methods."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;UNEMPLOYMENT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Unemployment is an event in the life of the author, impacting their current state and future prospects."&lt;SEP&gt;"Unemployment is mentioned as a current state, indicating the individual's job status and its impact on their life."&lt;SEP&gt;"Unemployment is the state of not having employment and actively seeking it, which can be a life event or condition."&lt;SEP&gt;"Unemployment is mentioned as a state of being without work and actively seeking employment, indicating a current situation for the narrator."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;DOLLARAMA&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"Dollarama is a discount store chain where the user usually purchases cables at a lower price."&lt;SEP&gt;"Dollarama is a retail store that typically offers cheaper products, in this case, cables."&lt;SEP&gt;"Dollarama is a retail store where the user typically buys a $4 cable."&lt;SEP&gt;"Dollarama is a retail store where the user usually buys cables at a lower price."&lt;SEP&gt;"Dollarama is a retail store known for selling goods at low prices, specifically mentioned as the usual source of a $4 cable."</data>
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</node>
+<node id="&quot;DIFFERENT DOLLAR STORE&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"A different dollar store is mentioned as selling the cheapest alternative to Dollarama, with a price of $7 for the cable."&lt;SEP&gt;"Another dollar store, not specified, where the cheapest cable is found for $7."&lt;SEP&gt;"This refers to another retail store selling cables at $7, which is more expensive than Dollarama."&lt;SEP&gt;"This refers to another dollar store where the user can find cheaper cables than London Drugs and The Source, but more expensive than Dollarama."&lt;SEP&gt;"This refers to another dollar store where the cheapest cable costs $7, not specified but distinct from Dollarama."</data>
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</node>
+<node id="&quot;LONDON DRUGS&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"London Drugs is a pharmacy and retail chain known for selling various goods, including cables priced at least $30 here."&lt;SEP&gt;"London Drugs is a pharmacy and retail store chain mentioned as one of the places selling cables at a higher price."&lt;SEP&gt;"London Drugs is a pharmacy chain that also sells various products including cables at a higher price of $30."&lt;SEP&gt;"London Drugs is a retail pharmacy where cables cost at least $30."&lt;SEP&gt;"London Drugs is a retail pharmacy where the user finds the most expensive cable among the mentioned stores."</data>
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</node>
+<node id="&quot;THE SOURCE&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"The Source is another retail store selling cables, with the highest price tag of $30 among the mentioned stores."&lt;SEP&gt;"The Source, another retail store chain where cables are sold for $30 or more."&lt;SEP&gt;"The Source is another store selling cables but also at a high price point of at least $30."&lt;SEP&gt;"The Source is another retail store where users can find cables, but at a higher price than Dollarama and London Drugs."&lt;SEP&gt;"The Source likely refers to another retail store or online platform where cables are priced at least $30."</data>
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</node>
+<node id="&quot;BANK ACCOUNT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The user's bank account is in a 'weird limbo' and the balance, along with service charges, are currently unknown."&lt;SEP&gt;"The user's bank account is in a weird limbo, causing uncertainty about the current balance and upcoming service charges."&lt;SEP&gt;"This refers to the financial institution where the user's bank account is held, currently in a 'weird limbo' state affecting their balance and service charges."&lt;SEP&gt;"This refers to the user's bank account which is currently in a state of overdrawn due to pending service charges."</data>
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</node>
+<node id="&quot;SERVICE CHARGES&quot;">
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+  <data key="d1">"The bank account is in a state of uncertainty, which will be impacted by upcoming service charges based on transaction history."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;HEART WORRY&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Heart worry refers to concerns about heart-related issues, which are of particular concern given the speaker's predisposition to certain health conditions."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;OUR FAMILY VACATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The event is a family vacation involving travel by air, which the author is dreading due to flight anxiety."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;ME&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Refers to the author of the post who experiences anxiety while flying and seeks advice for managing it."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;&quot;NAME&quot;&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"'name' refers to another participant in the contest who currently holds the first position, competing with my best friend for winning the prize."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;CONTEST&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"The contest is an organized event at the boutique aimed at winning a monetary prize towards purchasing a wedding dress."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;I (THE NARRATOR)&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The narrator experienced a severe mental health crisis involving depression and suicide ideation, seeking help through crisis lines."&lt;SEP&gt;"The narrator is a 28-year-old male experiencing anxiety and considering treatment options, specifically mentioning suboxone but being afraid of admitting himself for treatment due to potential forced withdrawal."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff&lt;SEP&gt;chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</node>
+<node id="&quot;MY FATHER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"My father is a person who owns a professional stereo system in his car and uses a remote control to adjust the volume."</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;PROFESSIONAL STEREO SYSTEM&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"The 2K dollar professional stereo system is an audio device installed in my father's car, capable of high-volume output."</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;EX-HUSBAND&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The ex-husband is the former partner who is accusing the narrator of cheating and other actions that did not occur."</data>
+  <data key="d2">chunk-54a603f97cc112275c6adf11a8721312</data>
+</node>
+<node id="&quot;NARRATOR&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The Narrator is a person who claims they did not cheat on their ex and was never involved in XXX pictures or certain fabricated events."&lt;SEP&gt;"The narrator is the individual whose relationship with the ex is in question, denying the accusations made by the ex."&lt;SEP&gt;"The narrator is the person sharing their experience and defending against false accusations from their ex-husband."</data>
+  <data key="d2">chunk-54a603f97cc112275c6adf11a8721312</data>
+</node>
+<node id="&quot;JAIL CALL INCIDENT&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"A fabricated event where the ex-husband claims the narrator called him from jail and cried after a wrong action, which is disputed by the narrator."&lt;SEP&gt;"Jail Call Incident is an event where the Narrator claims to have called their ex from jail while at a friend's house, which Ex has falsely accused of being a different scenario."</data>
+  <data key="d2">chunk-54a603f97cc112275c6adf11a8721312</data>
+</node>
+<node id="&quot;&lt;NAME&gt; (CONTESTANT) &quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"&lt;name&gt; is the competitor in the boutique's contest for the $1000 prize, currently in first place and ahead of my friend."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;I AM AFRAID THEY'D ADMIT ME AND MAKE ME GO COLD TURKEY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"This is an event where fear of being admitted into a treatment program might lead to abrupt discontinuation of medication, indicating a significant concern about withdrawal symptoms."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;MY GRANDPARENTS&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"My grandparents are the living arrangement where the individual resides, indicating a family setting."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;EX&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Ex is the former partner of the narrator who has made false accusations, claiming the narrator cheated and fabricated past incidents."&lt;SEP&gt;"The ex is the former partner who believes in false accusations about cheating and fabricated incidents."&lt;SEP&gt;"The ex is the subject who accuses the narrator of cheating and other behaviors, despite their denial."</data>
+  <data key="d2">chunk-54a603f97cc112275c6adf11a8721312</data>
+</node>
+<node id="&quot;SHE&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"She is the other individual in the story who attends a club and initiates a kiss with the first person, eventually moving into his parents' place."&lt;SEP&gt;"She is the person the narrator followed on Instagram, attended the same class, went to a club, kissed the narrator, and moved into his parents' place after their relationship developed."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;TRIGGER AHEAD IF YOU'RE A HYPOCONDRIAC LIKE ME&quot;">
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+  <data key="d1">"The cautionary statement provides a context for the conversation between 'He' and 'I', warning against potentially harmful content."&lt;&lt;relationship_description&gt;&gt;)</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;EVENT&quot;">
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+  <data key="d1">"Feelings of doom trigger a series of events including looking up information and worrying about health conditions."&lt;&lt;relationship_description&gt;&gt;)</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;&lt;NAME&gt;&lt; (CONTESTANT) &quot;">
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+  <data key="d1">"The contestant &lt;name&gt; is competing for first place in the boutique's contest.</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;FLIGHTS&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Flights are a component of the family vacation and trigger anxiety for the speaker."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;MSY TO LAS FLIGHT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"MSY to LAS represents one part of the travel route, which is from Memphis International Airport (MSY) to Las Vegas McCarran International Airport (LAS)."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;LAX TO MSY FLIGHT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"LAX to MSY represents another part of the travel route, which is from Los Angeles International Airport (LAX) back to Memphis International Airport (MSY)."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;PUBLIC PLACES&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"Public places, in general, are areas where the speaker feels anxious due to fears of potential attacks or incidents."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;STEREO SYSTEM&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"A 2K dollar professional stereo system in the car was causing sensory overload for the narrator when operated by their father."</data>
+  <data key="d2">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</node>
+<node id="&quot;I (THE AUTHOR)&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"I (the author) is the current speaker, claiming innocence regarding cheating and certain events during their relationship."</data>
+  <data key="d2">chunk-54a603f97cc112275c6adf11a8721312</data>
+</node>
+<node id="&quot;DEPRESSION&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Depression describes the mental health condition experienced by the narrator for months before meeting 'she'."&lt;SEP&gt;"Depression is the condition affecting the individual's mental state for months."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;JOB&quot;">
+  <data key="d0">"ROLE"</data>
+  <data key="d1">"Job refers to the employment the narrator had, which was abandoned to finish college education."&lt;SEP&gt;"The job refers to the employment that the person quit to finish their college education."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;COLLEGE EDUCATION&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"College education is an event in the narrator's life where they finished their studies after quitting a job due to depression."&lt;SEP&gt;"The college education is the educational pursuit the person was completing when they quit their job."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;CLASSMATE&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The classmate is a person in the same class who started an important relationship with 'I'."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;INSTAGRAM&quot;">
+  <data key="d0">"TECHNOLOGY"</data>
+  <data key="d1">"Instagram is mentioned as a platform where 'I' followed the classmate, leading to further interaction."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;CLUB&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"The club is a location where 'I' and their friend encountered the classmate for the first romantic interaction."</data>
+  <data key="d2">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</node>
+<node id="&quot;MYSELF&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The person is experiencing severe anxiety, affecting their sleep and relationships, feeling paranoid about health, and scared over small things."&lt;SEP&gt;"The speaker refers to themselves, experiencing severe anxiety, sleep issues, and paranoia."</data>
+  <data key="d2">chunk-24b6d10c9a24e5e4a8622ad23e9e3d7e</data>
+</node>
+<node id="&quot;HE (THE SPEAKER) &quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The speaker is experiencing feelings of doom and is concerned about his health, particularly his heart."</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;I (THE PERSON ADDRESSING THE SPEAKER)&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The person is suggesting that the speaker go rest and advising to look up 'feelings of doom' for potential reasons.""</data>
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+</node>
+<node id="&quot;CONTROL OVER MYSELF AND MY SURROUNDINGS&quot;">
+  <data key="d0">"CONCEPT"</data>
+  <data key="d1">"Control over oneself and surroundings refers to the person's desire for autonomy during the flight, which causes anxiety."</data>
+  <data key="d2">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</node>
+<node id="&quot;NAME (REDACTED)&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"name (redacted) is a competitor in the contest hosted by the boutique who has taken the lead in voting for the dress prize."</data>
+  <data key="d2">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</node>
+<node id="&quot;ME GOING COLD TURKEY&quot;">
+  <data key="d0">"EVENT"</data>
+  <data key="d1">"Going cold turkey refers to stopping the use of a substance abruptly without medical supervision, which is a risky process often used in drug withdrawal management."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;MY GRANDPARENTS'">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"My grandparents' refers to the living arrangements where the narrator resides with their grandparents, indicating a specific location or family environment."</data>
+  <data key="d2">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</node>
+<node id="&quot;MY BANK ACCOUNT&quot;">
+  <data key="d0">"LOCATION"</data>
+  <data key="d1">"This is the financial institution associated with the user's account, currently in a state of overdrawn balance."</data>
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</node>
+<node id="&quot;THERAPIST&quot;">
+  <data key="d0">"ORGANIZATION"</data>
+  <data key="d1">"A therapist is mentioned as an option for the speaker, indicating a need for professional help but unaffordable due to lack of money."</data>
+  <data key="d2">chunk-24b6d10c9a24e5e4a8622ad23e9e3d7e</data>
+</node>
+<node id="&quot;HIM&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"Refers to a male individual who has been unresponsive and causing conflicts with the speaker's mother."</data>
+  <data key="d2">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</node>
+<node id="&quot;THE SPEAKER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The person telling the story, experiencing emotional distress and confusion regarding their relationship."</data>
+  <data key="d2">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</node>
+<node id="&quot;HIS MOTHER&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"The speaker's mother, involved in conflicts with the male individual."</data>
+  <data key="d2">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</node>
+<node id="&quot;THAT GUY&quot;">
+  <data key="d0">"PERSON"</data>
+  <data key="d1">"A third party being dated by the speaker, causing tension and misunderstandings."</data>
+  <data key="d2">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</node>
+<node id="&quot;HEART CONDITION&quot;">
+  <data key="d2">chunk-b40937d258af72f53989ff22e81097e7</data>
+  <data key="d1">"The feeling of doom is linked to possible heart conditions, indicating a connection between emotional state and physical health."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<node id="&quot;SERVICE CHARGE&quot;">
+  <data key="d2">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+  <data key="d1">"The bank account is currently overdrawn due to service charges that haven't been applied yet, indicating a financial complication."</data>
+  <data key="d0">"UNKNOWN"</data>
+</node>
+<edge source="&quot;HE&quot;" target="&quot;I&quot;">
+  <data key="d3">41.0</data>
+  <data key="d4">"'He' seeks advice or reassurance from 'I', possibly a friend or family member."("&lt;SEP&gt;"'He' seeks advice or support from 'I', who suggests resting."&lt;&lt;relationship_description&gt;&gt;)&lt;SEP&gt;"Both instances refer to the same individual, showing continuity in his thoughts and actions."&lt;SEP&gt;"He seeks advice or support from I, showing a relationship of care and concern between them."&lt;SEP&gt;"The person is concerned for 'He' who might be experiencing feelings of doom, indicating a care or empathy from one individual to another."&lt;SEP&gt;"He is influenced by I's suggestion to rest, leading him to seek more information about his feelings."&lt;SEP&gt;"He is advised by someone else (likely I) to rest, indicating a relationship of care or guidance."</data>
+  <data key="d5">"advice seeking, concern sharing"&lt;SEP&gt;"advice seeking, reassurance"&lt;SEP&gt;"same entity, internal thought process"&lt;SEP&gt;&lt;"advice-seeking, concern"&lt;SEP&gt;&lt;"empathy, care"&lt;SEP&gt;&lt;"support, concern"&lt;SEP&gt;&lt;source_entity&gt;</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;HE&quot;" target="&quot;FEELINGS OF DOOM&quot;">
+  <data key="d3">29.0</data>
+  <data key="d4">"He is experiencing feelings of doom, which are causing him concern."&lt;SEP&gt;"The person is experiencing a sense of doom which has led to further anxiety about his health."&lt;SEP&gt;"The subject experienced Feelings of Doom, which caused him to worry about his heart health."&lt;SEP&gt;"The person has experienced feelings of doom, which are causing him concern."</data>
+  <data key="d5">"anxiety, health concern"&lt;SEP&gt;"anxiety, health concerns"&lt;SEP&gt;"health concerns, anticipatory anxiety"&lt;SEP&gt;"health worries, psychological state"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;HE&quot;" target="&quot;PHYSICAL&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The subject is scheduled for a physical in 48 hours, adding to his concerns about potential health problems."</data>
+  <data key="d5">"medical appointment, anxiety exacerbation"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;HE&quot;" target="&quot;HYPOCONDRIAC&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The hypocondriac is someone who experiences feelings of doom, indicating a connection between the two."("</data>
+  <data key="d5">"health anxiety, self-diagnosis"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;FEELINGS OF DOOM&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"The hypochondriac individual researched 'feelings of doom' and found information that heightened their concern over potential health issues."&lt;SEP&gt;"The individual is actively researching about feelings of doom in an attempt to understand or dismiss them, showing a direct link between their actions and the event."</data>
+  <data key="d5">"information-seeking, increased anxiety"&lt;SEP&gt;&lt;"research, understanding"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;CRISIS LINE&quot;">
+  <data key="d3">16.0</data>
+  <data key="d4">"The person has been phoning multiple crisis lines for ten hours during their crisis, indicating they are seeking assistance."&lt;SEP&gt;"The person has contacted multiple crisis lines for ten hours during their depressive, suicidal crisis."</data>
+  <data key="d5">"seeking help, prolonged distress"</data>
+  <data key="d6">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;CRISIS LINES&quot;">
+  <data key="d3">33.0</data>
+  <data key="d4">"The person contacted multiple crisis lines for support during their suicidal crisis."&lt;SEP&gt;"The person contacted multiple crisis lines over ten hours for support during their mental health crisis."&lt;SEP&gt;"The person is calling multiple crisis lines during a ten-hour period while intoxicated, indicating they are seeking assistance."&lt;SEP&gt;"The person sought help from crisis lines during their ten-hour period of calling, indicating the need for support during a severe mental health crisis."</data>
+  <data key="d5">"seeking help, alcohol-induced crisis"&lt;SEP&gt;"seeking help, crisis management"&lt;SEP&gt;"seeking help, prolonged engagement"</data>
+  <data key="d6">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;FATHER&quot;">
+  <data key="d3">24.0</data>
+  <data key="d4">"The Father's use of the stereo system caused anxiety to the narrator, indicating a clear relationship due to shared context and interaction."&lt;SEP&gt;"The person's anxiety is triggered by their father's use of a high-end stereo system in the car."&lt;SEP&gt;"The person experiences anxiety due to their father operating a noisy audio system in the car."</data>
+  <data key="d5">"anxiety, family dynamics"&lt;SEP&gt;"parental actions, anxiety trigger"&lt;SEP&gt;"sensory impact, anxiety trigger"</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;HEART&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The individual is specifically worried about their heart due to the feelings of doom and impending physical examination."</data>
+  <data key="d5">"medical concerns, specific focus"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;GLOOM&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The speaker is experiencing a state of gloom due to various health-related worries and concerns."</data>
+  <data key="d5">"emotional state, health anxiety"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;PHYSICAL IN 48 HOURS&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The speaker is preparing for a physical examination scheduled in 48 hours to address concerns about their health."</data>
+  <data key="d5">"planning, precautionary measure"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;TRIGGER AHEAD IF YOU'RE A HYPOCONDRIAC LIKE ME&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The cautionary statement provides a context for the conversation between 'He' and 'I', warning against potentially harmful content."&lt;&lt;relationship_description&gt;&gt;)</data>
+  <data key="d5">"caution, warning"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;SHE&quot;">
+  <data key="d3">10.0</data>
+  <data key="d4">"The narrator followed 'she' on Instagram, met her in class, had a significant romantic encounter, and they spent time together after."&lt;SEP&gt;"The two individuals meet at a club where she initiates physical contact, indicating a significant relationship develops between them."</data>
+  <data key="d5">&lt;"first encounter, romantic interest"&lt;SEP&gt;&lt;"romantic interest, shared activities, mutual attraction"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;DEPRESSION&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"The person has been dealing with depression for months, affecting their life and decisions."&lt;SEP&gt;"The person's depression is affecting their life choices, including quitting their job to focus on education."</data>
+  <data key="d5">&lt;"emotional state, decision making"&lt;SEP&gt;&lt;"emotional state, mental health condition, motivation"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;JOB&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"Leaving the job was a significant life choice related to 'I's mental health and educational pursuits."&lt;SEP&gt;"The narrator quit their job to finish college education during a period of depression, showing the impact on their career."</data>
+  <data key="d5">&lt;"career change, personal decision"&lt;SEP&gt;&lt;"life change, personal development"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;I&quot;" target="&quot;COLLEGE EDUCATION&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"The college education is a central part of 'I's life during this period, influencing their decisions."&lt;SEP&gt;"The person's decision to finish college education after quitting a job is directly related to their mental state and life circumstances."</data>
+  <data key="d5">&lt;"academic pursuit, post-depression goal"&lt;SEP&gt;&lt;"education, personal growth"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;PHYSICAL IN 48 HOURS&quot;">
+  <data key="d3">20.0</data>
+  <data key="d4">"Feelings of doom lead to increased anxiety about the upcoming physical exam, highlighting He's health concerns."&lt;SEP&gt;"The upcoming physical examination adds pressure to the existing feelings of doom, creating a cycle of anxiety and concern."&lt;SEP&gt;"Feelings of doom may lead to increased anxiety during the upcoming physical examination."</data>
+  <data key="d5">"anticipation, medical concern"&lt;SEP&gt;"proximity, exacerbation"&lt;SEP&gt;&lt;"health concerns, anticipation"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;HYPOCONDRIAC&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Being hypocondriac influences the perception and experience of 'feelings of doom,' making it more likely for the person to interpret these feelings as serious health concerns."</data>
+  <data key="d5">&lt;"health anxiety, interpretation"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;GLOOM&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The feelings of doom have led to an exacerbation in the person's gloom, indicating a negative emotional state."</data>
+  <data key="d5">"emotional state, worsening condition"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;HEART&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The sense of doom has specifically led to concerns about heart health, showing the impact on physical well-being."</data>
+  <data key="d5">"specific concern, health anxiety"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;HEART PROBLEM&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Feelings of doom are indicative of potential health issues, specifically a heart problem, causing worry and further research."</data>
+  <data key="d5">&lt;"health concerns, anxiety"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;SENSE OF DOOM&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Feelings of doom and sense of doom are closely related concepts, both describing the same underlying experience."("&lt;SEP&gt;"Sense of doom is a subset or more specific manifestation of feelings of doom, indicating a direct relationship in the narrative."</data>
+  <data key="d5">"symptom description, overlap in meaning"&lt;SEP&gt;&lt;source_entity&gt;</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;HEART WORRY&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Feelings of doom are contributing to the person's heart worries, making them more anxious about their cardiac health."</data>
+  <data key="d5">"health anxiety, symptom overlap"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;EVENT&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"Feelings of doom trigger a series of events including looking up information and worrying about health conditions."&lt;&lt;relationship_description&gt;&gt;)</data>
+  <data key="d5">"causation, anxiety propagation"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FEELINGS OF DOOM&quot;" target="&quot;HEART CONDITION&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The feeling of doom is linked to possible heart conditions, indicating a connection between emotional state and physical health."</data>
+  <data key="d5">"health concerns, emotional impact"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;FAMILY VACATION&quot;" target="&quot;ANXIETY&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The person's anxiety is triggered by the upcoming family vacation, specifically due to the nature of flying."</data>
+  <data key="d5">&lt;"flying anxiety, control issues"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FAMILY VACATION&quot;" target="&quot;FLYING&quot;">
+  <data key="d3">22.0</data>
+  <data key="d4">"Flying is a part of the family vacation but causes anxiety due to the loss of control over surroundings."&lt;SEP&gt;"Flying is a part of the family vacation, which causes significant anxiety for the individual."&lt;SEP&gt;"The family vacation involves flying, which is a source of anxiety for the person."</data>
+  <data key="d5">"anxiety trigger, vacation activity"&lt;SEP&gt;"trigger, discomfort"&lt;SEP&gt;&lt;"anxiety trigger, event participation"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FLYING&quot;" target="&quot;CONTROL&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Flying causes anxiety because it challenges the person's need for control over themselves and their surroundings."</data>
+  <data key="d5">"loss of control, anxiety trigger"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FLYING&quot;" target="&quot;TERRORIST ATTACKS/MASS SHOOTINGS&quot;">
+  <data key="d3">44.0</data>
+  <data key="d4">"Flying and the fear of terrorist attacks/mass shootings are interconnected as both contribute to the individual's overall anxiety about air travel."&lt;SEP&gt;"Flying is related to fears about terrorist attacks and mass shootings, both being events that cause anxiety."&lt;&lt;SEP&gt;"The fear of terrorist attacks and mass shootings is directly linked to flying, as these events are a significant source of anxiety during flights."&lt;SEP&gt;"The individual's fears about terrorist attacks and mass shootings are related to flying and other public places, indicating safety concerns during air travel."&lt;SEP&gt;"The fear of terrorist attacks and mass shootings in crowded public places like movie theaters also contributes to the individual鈥檚 anxiety about flying."&lt;SEP&gt;"The fear of terrorist attacks and mass shootings exacerbates the person's anxiety when flying or in public spaces."</data>
+  <data key="d5">"anxiety triggers, safety concerns"&lt;SEP&gt;"public fear, anxiety"&lt;SEP&gt;"safety concerns, anxiety"&lt;SEP&gt;"shared underlying cause, safety concern"&lt;SEP&gt;"specific fears, heightened anxiety"&lt;SEP&gt;&lt;"public space concerns, heightened anxiety"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FLYING&quot;" target="&quot;ANXIETY&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Flying is a trigger for anxiety as described by the individual."&lt;</data>
+  <data key="d5">"trigger, anxiety"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FLYING&quot;" target="&quot;CONTROL OVER SELF AND SURROUNDINGS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The fear of flying is linked to the individual's desire for control in their environment."&lt;</data>
+  <data key="d5">"desire for control, anxiety"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FLYING&quot;" target="&quot;ME&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The author's anxiety is directly related to flying, as they mention having control issues during flights."</data>
+  <data key="d5">"anxiety, control issues"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;FLYING&quot;" target="&quot;CONTROL OVER MYSELF AND MY SURROUNDINGS&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Flying triggers the person's anxiety primarily because they lack control over their environment during the flight."</data>
+  <data key="d5">&lt;"lack of control, anxiety source"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;TERRORIST ATTACKS/MASS SHOOTINGS&quot;" target="&quot;MOVIE THEATERS&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"Terrorist attacks and mass shootings are fears that extend beyond flights to other public places like movie theaters."</data>
+  <data key="d5">&lt;"public safety concerns, fear expansion"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;TERRORIST ATTACKS/MASS SHOOTINGS&quot;" target="&quot;ME&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The author's fear of terrorist attacks and mass shootings is a significant contributing factor to their flight anxiety."</data>
+  <data key="d5">"fear, safety concerns"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;ANXIETY&quot;" target="&quot;SUBOXONE&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Suboxone was used to help manage anxiety, indicating a relationship between the medication and mental health condition."</data>
+  <data key="d5">"treatment, relief"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;ANXIETY&quot;" target="&quot;EMPLOYMENT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Unemployment may be causing or exacerbating the anxiety of the individual,"</data>
+  <data key="d5">"stress, uncertainty"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;ANXIETY&quot;" target="&quot;CAR&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The anxiety experienced by the narrator is triggered by events that occur within the car environment."</data>
+  <data key="d5">"environmental trigger, emotional response"</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;ANXIETY&quot;" target="&quot;FLIGHTS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"Flights trigger the speaker's anxiety because they lack control over their surroundings."</data>
+  <data key="d5">&lt;"lack of control, triggering anxiety"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;ANXIETY&quot;" target="&quot;MYSELF&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The person's anxiety has significantly impacted various aspects of their life, including sleep and personal relationships."</data>
+  <data key="d5">"mental health impact, daily life disruption"</data>
+  <data key="d6">chunk-24b6d10c9a24e5e4a8622ad23e9e3d7e</data>
+</edge>
+<edge source="&quot;MY BEST FRIEND&quot;" target="&quot;THE BOUTIQUE&quot;">
+  <data key="d3">45.0</data>
+  <data key="d4">"My best friend and her dress are part of a contest hosted by the boutique for $1000 towards the purchase."&lt;SEP&gt;"My best friend is participating in a contest at The boutique to win money towards her wedding dress."&lt;SEP&gt;"My best friend found a desired dress at The boutique but can't afford it, and now they are competing for a chance to purchase it with help from a contest."&lt;SEP&gt;"My best friend is participating in a contest hosted by the boutique to win money towards her wedding dress."&lt;SEP&gt;"My best friend found a dress at The boutique but now faces competition from another voter named &lt;name&gt;. "&lt;SEP&gt;"My best friend's situation is directly related to the contest hosted by The Boutique, as it affects her ability to afford the wedding dress she found there."</data>
+  <data key="d5">"competition, financial assistance"&lt;SEP&gt;"competition, shared goal"&lt;SEP&gt;"competition, support"&lt;SEP&gt;"contest participation, financial support"&lt;SEP&gt;"friendship, financial struggle"&lt;SEP&gt;"participation, competition"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;MY BEST FRIEND&quot;" target="&quot;BOUTIQUE&quot;">
+  <data key="d3">24.0</data>
+  <data key="d4">"My best friend found an affordable dress at this boutique and is participating in their contest."&lt;SEP&gt;"My best friend found her desired dress at the boutique participating in a contest to win $1000 towards it."&lt;SEP&gt;"My best friend found her desired wedding dress at the boutique and is participating in their contest."</data>
+  <data key="d5">"contest participation, desire for prize"&lt;SEP&gt;"dress purchase, competition"&lt;SEP&gt;"friendship, competition"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;MY BEST FRIEND&quot;" target="&quot;&lt;NAME&gt;&quot;">
+  <data key="d3">19.0</data>
+  <data key="d4">"My best friend and &lt;name&gt; are competing for the same prize in the contest hosted by The boutique."&lt;SEP&gt;"My best friend is competing against &lt;name&gt; for the $1000 prize in the boutique's contest."&lt;SEP&gt;"The competitor named &lt;name&gt; is in first place in the contest, which could affect my best friend's position."</data>
+  <data key="d5">"competition, lead change"&lt;SEP&gt;"competition, rivalry"&lt;SEP&gt;"contest, rivalry"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;MY BEST FRIEND&quot;" target="&quot;NAME&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"My best friend is competing with 'name' in the contest for the $1000 prize towards her wedding dress."</data>
+  <data key="d5">"competition, rivalry"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;THE BOUTIQUE&quot;" target="&quot;NAME&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"name is also participating in the same contest organized by The boutique, competing with my best friend for first place."</data>
+  <data key="d5">"competition, rivalry"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;THE BOUTIQUE&quot;" target="&quot;&quot;NAME&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"name is participating in a contest organized by The boutique to win $1000 towards purchasing a wedding dress at the store where my best friend found her desired dress."</data>
+  <data key="d5">"competition, voting"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;THE BOUTIQUE&quot;" target="&quot;&lt;NAME&gt;&lt; (CONTESTANT) &quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The contestant &lt;name&gt; is competing for first place in the boutique's contest.</data>
+  <data key="d5">"competition, prize"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;THE BOUTIQUE&quot;" target="&quot;NAME (REDACTED)&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"name (redacted) is a competitor in the contest hosted by The Boutique who has taken the lead in voting for the prize, which directly impacts my friend's position in the competition."</data>
+  <data key="d5">"competition, voting"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;HEART&quot;" target="&quot;SENSE OF DOOM&quot;">
+  <data key="d3">1.0</data>
+  <data key="d4">"Heart is one of the health ailments that can be indicative of a sense of doom, highlighting its connection to physical well-being."</data>
+  <data key="d5">&lt;source_entity&gt;</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;BOUTIQUE&quot;" target="&quot;&lt;NAME&gt;&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"The boutique is hosting a contest where both my best friend and &lt;name&gt; are participating to win the prize."&lt;SEP&gt;"The competitor is also participating in the same contest hosted by the boutique and has currently taken the lead."</data>
+  <data key="d5">"competition, lead position"&lt;SEP&gt;"contest host, competitor"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;BOUTIQUE&quot;" target="&quot;CONTEST&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The contest is organized by the boutique to attract customers and offer a prize for purchasing dresses from them."</data>
+  <data key="d5">"promotion, incentive"</data>
+  <data key="d6">chunk-851451af666b0c5eb88dfe9299a6248c</data>
+</edge>
+<edge source="&quot;MOVIE THEATERS&quot;" target="&quot;ME&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The author's fear of public places like movie theaters is linked to their broader anxiety and safety concerns associated with flying."</data>
+  <data key="d5">"public spaces, safety concerns"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;CRISIS LINE&quot;" target="&quot;I (THE NARRATOR)&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The narrator phoned multiple crisis lines for ten hours during their mental health crisis."</data>
+  <data key="d5">"seeking help, prolonged distress"</data>
+  <data key="d6">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</edge>
+<edge source="&quot;SUBOXONE&quot;" target="&quot;28 YEAR OLD MALE&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The individual used Suboxone to help manage their anxiety, suggesting a past medical or treatment involvement."</data>
+  <data key="d5">"anxiety management, past treatment"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;SUBOXONE&quot;" target="&quot;MY ANXIETY&quot;">
+  <data key="d3">22.0</data>
+  <data key="d4">"Suboxone is mentioned as something that used to help with my anxiety, suggesting it was previously involved in managing this event."&lt;SEP&gt;"Suboxone might have been used to help manage the individual's anxiety." "&lt;SEP&gt;"Suboxone was used to help manage the individual's anxiety, indicating a past relationship with a medical intervention."</data>
+  <data key="d5">"treatment, management"&lt;SEP&gt;&lt;"treatment, management"&lt;SEP&gt;&lt;relationship_keywords&gt;</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;SUBOXONE&quot;" target="&quot;I (THE NARRATOR)&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The narrator used suboxone to manage anxiety but is hesitant to use it due to potential negative consequences."</data>
+  <data key="d5">"anxiety management, treatment hesitation"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;GRANDPARENTS&quot;" target="&quot;28 YEAR OLD MALE&quot;">
+  <data key="d3">20.0</data>
+  <data key="d4">"The 28-year-old male lives with his grandparents, indicating support and familial care."&lt;SEP&gt;"The individual lives with their grandparents, indicating a close living arrangement."&lt;SEP&gt;"The 28-year-old male lives with his grandparents, which is part of his current living situation and may influence his employment search."</data>
+  <data key="d5">"living situation, support network"&lt;SEP&gt;"residence, support network"&lt;SEP&gt;&lt;"cohabitation, support structure"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;GRANDPARENTS&quot;" target="&quot;RESIDENCE&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The individual lives with their grandparents, showing a support system in their current living situation."</data>
+  <data key="d5">"support, residence"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;GRANDPARENTS&quot;" target="&quot;I (THE NARRATOR)&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The narrator lives with grandparents who are part of his support system and current living situation."</data>
+  <data key="d5">"support system, residence"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;28 YEAR OLD MALE&quot;" target="&quot;MY GRANDPARENTS&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The individual lives with their grandparents, providing support and living arrangements." "</data>
+  <data key="d5">"support network, residence"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;28 YEAR OLD MALE&quot;" target="&quot;UNEMPLOYMENT&quot;">
+  <data key="d3">14.0</data>
+  <data key="d4">"The 28-year-old male is experiencing unemployment, which is affecting his current state and future prospects."&lt;SEP&gt;"Unemployment is a current situation for the 28 year old male, indicating a significant life circumstance."</data>
+  <data key="d5">"current condition, future prospects"&lt;SEP&gt;&lt;relationship_keywords&gt;</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;28 YEAR OLD MALE&quot;" target="&quot;EMPLOYMENT&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The 28-year-old male is actively seeking employment, indicating a change in his situation from being unemployed."</data>
+  <data key="d5">"seeking improvement, transition"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;28 YEAR OLD MALE&quot;" target="&quot;MY GRANDPARENTS'">
+  <data key="d3">6.0</data>
+  <data key="d4">"The narrator lives with my grandparents', which is their current living situation and provides support or environment for the 28 year old male."</data>
+  <data key="d5">&lt;relationship_keywords&gt;</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;FATHER&quot;" target="&quot;2K DOLLAR PROFESSIONAL STEREO SYSTEM&quot;">
+  <data key="d3">21.0</data>
+  <data key="d4">"Father owns and operates this high-quality audio system which causes sensory issues for the person."&lt;SEP&gt;"The father controls the 2K dollar professional stereo system using a remote, showing his ability to operate it."(|)control, operation"(&lt;SEP&gt;"The father uses and adjusts this expensive audio equipment, causing anxiety in the narrator."</data>
+  <data key="d5">"ownership, operation"&lt;SEP&gt;"parental behavior, sensory overload"&lt;SEP&gt;8</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;FATHER&quot;" target="&quot;CAR&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"The father owns the car where the 2K dollar professional stereo system is installed, indicating his possession of the vehicle."("|)location ownership, control"(</data>
+  <data key="d5">6</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;CAR&quot;" target="&quot;2K DOLLAR PROFESSIONAL STEREO SYSTEM&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The stereo system in the car is the source of the anxiety-inducing event."</data>
+  <data key="d5">"environment, sensory overload"</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;CAR&quot;" target="&quot;STEREO SYSTEM&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The Stereo System is located in the Car and its operation by the Father causes sensory issues for the narrator."</data>
+  <data key="d5">"location-specific issue, sensory overload"</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;I (THE PERSON) &quot;" target="&quot;CRISIS LINE&quot; &quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The person sought help from crisis lines during a severe mental health crisis."</data>
+  <data key="d5">"seeking help, duration of interaction"</data>
+  <data key="d6">chunk-e31c6c083b95c95492faef09a6a37e3f</data>
+</edge>
+<edge source="&quot;MY ANXIETY&quot;" target="&quot;UNEMPLOYMENT&quot;">
+  <data key="d3">6.0</data>
+  <data key="d4">"Unemployment may contribute to or exacerbate anxiety, showing a potential indirect relationship between job status and mental health."</data>
+  <data key="d5">&lt;"stress, impact"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;UNEMPLOYMENT&quot;" target="&quot;I AM AFRAID THEY'D ADMIT ME AND MAKE ME GO COLD TURKEY&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Unemployment could be a contributing factor to the fear of being admitted into treatment for withdrawal from Suboxone." "</data>
+  <data key="d5">"stressor, risk perception"</data>
+  <data key="d6">chunk-b7a6a558e20e279b0407f98c9e5e13ff</data>
+</edge>
+<edge source="&quot;DOLLARAMA&quot;" target="&quot;DIFFERENT DOLLAR STORE&quot;">
+  <data key="d3">25.0</data>
+  <data key="d4">"Both are retail stores selling cables, with Dollarama being cheaper."&lt;SEP&gt;"Both stores are places where cables can be purchased, with different price points."&lt;SEP&gt;"Dollarama is compared to another dollar store for the price of the cable."&lt;SEP&gt;"Both stores sell cables, with Dollarama being cheaper and Different Dollar Store having a price between Dollarama and London Drugs/ The Source."&lt;SEP&gt;"The different dollar store is mentioned as an alternative to Dollarama for purchasing cables at a higher price."</data>
+  <data key="d5">"price comparison"&lt;SEP&gt;"pricing competition, cost comparison"&lt;SEP&gt;&lt;"price comparison"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;DOLLARAMA&quot;" target="&quot;BANK ACCOUNT&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"Dollarama is mentioned in relation to the user's search for cheaper products due to their financial situation."</data>
+  <data key="d5">"budget constraint"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;DOLLARAMA&quot;" target="&quot;LONDON DRUGS&quot;">
+  <data key="d3">4.0</data>
+  <data key="d4">"Both stores are mentioned in relation to the high cost of cables, with London Drugs being one of them."</data>
+  <data key="d5">&lt;"price comparison"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;DOLLARAMA&quot;" target="&quot;THE SOURCE&quot;">
+  <data key="d3">4.0</data>
+  <data key="d4">"Both stores are part of a list of places where cables cost at least $30."</data>
+  <data key="d5">&lt;"price comparison"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;LONDON DRUGS&quot;" target="&quot;THE SOURCE&quot;">
+  <data key="d3">25.0</data>
+  <data key="d4">"Both London Drugs and The Source are compared in terms of cable pricing, both being more expensive than the usual source or different dollar store."&lt;SEP&gt;"Both are organizations that sell cables at high prices, $30 each."&lt;SEP&gt;"Both stores are retail locations selling similar products at higher prices than the user's usual purchase location."&lt;SEP&gt;"Both are retail locations where the user finds expensive cables compared to Dollarama and the other dollar store. They have a similar relationship in terms of price range but operate as competitors."</data>
+  <data key="d5">"high price sellers"&lt;SEP&gt;"price competition, cost comparison"&lt;SEP&gt;"pricing competition"&lt;SEP&gt;&lt;"pricing competition"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;BANK ACCOUNT&quot;" target="&quot;SERVICE CHARGES&quot;">
+  <data key="d3">23.0</data>
+  <data key="d4">"The bank account is affected by service charges which are pending, leading to an overdrawn balance."&lt;SEP&gt;"The bank account is in a state of uncertainty, which will be impacted by upcoming service charges based on transaction history."&lt;SEP&gt;"The user's bank account balance is uncertain, and service charges will be applied, affecting the account status."</data>
+  <data key="d5">"financial impact, uncertainty"&lt;SEP&gt;"uncertainty, financial impact"&lt;SEP&gt;&lt;"financial uncertainty"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;OUR FAMILY VACATION&quot;" target="&quot;ME&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The author's anxiety is triggered by the upcoming family vacation involving flights."</data>
+  <data key="d5">"anxiety, travel"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;MY FATHER&quot;" target="&quot;PROFESSIONAL STEREO SYSTEM&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"My father uses and controls the professional stereo system in his car."</data>
+  <data key="d5">"ownership, control"</data>
+  <data key="d6">chunk-1f9e08907a9ee40c0b3755f9557afdfa</data>
+</edge>
+<edge source="&quot;EX-HUSBAND&quot;" target="&quot;NARRATOR&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The ex-husband is accusing the narrator of actions that did not occur, which are being denied by the narrator."</data>
+  <data key="d5">"false accusations, denial"</data>
+  <data key="d6">chunk-54a603f97cc112275c6adf11a8721312</data>
+</edge>
+<edge source="&quot;NARRATOR&quot;" target="&quot;EX&quot;">
+  <data key="d3">16.0</data>
+  <data key="d4">"Ex has made false accusations against the Narrator, claiming they cheated and fabricating past incidents."&lt;SEP&gt;"The ex accuses the narrator of various behaviors, including cheating and posting inappropriate pictures online, which the narrator denies."</data>
+  <data key="d5">"accusations, denial"&lt;SEP&gt;"false accusations, fabrication"</data>
+  <data key="d6">chunk-54a603f97cc112275c6adf11a8721312</data>
+</edge>
+<edge source="&quot;EX&quot;" target="&quot;I (THE AUTHOR)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The ex accuses I (the author) of cheating and creating a false narrative about past events in their relationship."</data>
+  <data key="d5">"accusations, false information"</data>
+  <data key="d6">chunk-54a603f97cc112275c6adf11a8721312</data>
+</edge>
+<edge source="&quot;MSY TO LAS FLIGHT&quot;" target="&quot;LAX TO MSY FLIGHT&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Both flights are parts of the same journey and related by being components of the family vacation that triggers the speaker's anxiety."</data>
+  <data key="d5">&lt;"journey, anxiety throughout travel"</data>
+  <data key="d6">chunk-c6a12e83e5973b2c7e34aa197eac6895</data>
+</edge>
+<edge source="&quot;DEPRESSION&quot;" target="&quot;JOB&quot;">
+  <data key="d3">5.0</data>
+  <data key="d4">"Depression influenced the decision to quit the job to focus on college education."</data>
+  <data key="d5">&lt;"mental health impact, career change"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;CLASSMATE&quot;" target="&quot;CLUB&quot;">
+  <data key="d3">9.0</data>
+  <data key="d4">"The classmate and the club are related through the first romantic encounter between them."</data>
+  <data key="d5">&lt;"romantic connection, initial meeting"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;CLASSMATE&quot;" target="&quot;INSTAGRAM&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"Following the classmate on Instagram helped 'I' plan their interaction at the club."</data>
+  <data key="d5">&lt;"digital communication, planning encounter"</data>
+  <data key="d6">chunk-cc2d11d17e715912dc43fd99fe69b11c</data>
+</edge>
+<edge source="&quot;MYSELF&quot;" target="&quot;THERAPIST&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The speaker recognizes their own issues and desires help from a therapist, but financial constraints prevent this."</data>
+  <data key="d5">&lt;"seeking help, financial constraint"</data>
+  <data key="d6">chunk-24b6d10c9a24e5e4a8622ad23e9e3d7e</data>
+</edge>
+<edge source="&quot;HE (THE SPEAKER) &quot;" target="&quot;I (THE PERSON ADDRESSING THE SPEAKER)&quot;">
+  <data key="d3">8.0</data>
+  <data key="d4">"The person giving advice is directly interacting with the speaker who is experiencing health concerns."</data>
+  <data key="d5">"advice, concern"</data>
+  <data key="d6">chunk-b40937d258af72f53989ff22e81097e7</data>
+</edge>
+<edge source="&quot;MY BANK ACCOUNT&quot;" target="&quot;SERVICE CHARGE&quot;">
+  <data key="d3">7.0</data>
+  <data key="d4">"The bank account is currently overdrawn due to service charges that haven't been applied yet, indicating a financial complication."</data>
+  <data key="d5">&lt;"overdraft, charges"</data>
+  <data key="d6">chunk-a8a7eaeaaa7926dde668838b7b81caf2</data>
+</edge>
+<edge source="&quot;HIM&quot;" target="&quot;THE SPEAKER&quot;">
+  <data key="d3">1.0</data>
+  <data key="d4">"The speaker is trying to communicate with 'him' but receiving no response or acknowledgment from him."</data>
+  <data key="d5">&lt;source_entity&gt;</data>
+  <data key="d6">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</edge>
+<edge source="&quot;THE SPEAKER&quot;" target="&quot;HIS MOTHER&quot;">
+  <data key="d3">1.0</data>
+  <data key="d4">"His mother and the speaker are in a conflict, which started due to 'him' ignoring the speaker."</data>
+  <data key="d5">&lt;source_entity&gt;</data>
+  <data key="d6">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</edge>
+<edge source="&quot;THE SPEAKER&quot;" target="&quot;THAT GUY&quot;">
+  <data key="d3">1.0</data>
+  <data key="d4">"The third party ('that guy') is causing tension in the relationship between the speaker and 'him', leading to further misunderstandings."</data>
+  <data key="d5">&lt;source_entity&gt;</data>
+  <data key="d6">chunk-0566634a0818d580f6f2eda70bb9f3e9</data>
+</edge>
+</graph></graphml>

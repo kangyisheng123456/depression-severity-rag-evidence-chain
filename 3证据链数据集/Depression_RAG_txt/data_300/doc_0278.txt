@@ -1,0 +1,27 @@
+====================
+Post ID: 425
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm not mad, but it makes it very hard to compete as I'm quickly figuring out that my school was fairly easy and I did not try very hard. Which yes it is my fault, but I didn't think I was going to have to compete with the best of the best. Just know the course well. I have always been able to apply myself, endless amounts of will power with a drive to learn. So yeah I thought I could learn what I needed to know, but it's more than that, it's knowing EVERY little fucking thing about everything because that's how much everyone else knows.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of frustration and pressure related to competition in school, but does not indicate persistent depressive symptoms such as sadness, loss of interest, or other PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Feelings of pressure and frustration could relate to restlessness or anxiety, but not directly to PHQ-9 items.', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The individual expresses challenges and frustrations but does not report feelings of hopelessness, lack of interest, or other key depressive symptoms.

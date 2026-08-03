@@ -1,0 +1,27 @@
+====================
+Post ID: 142
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm dating her for more than one year now and everything seems fine. She's loving, she's caring and so am I. I know she truly loves me and I also loves her. However, although all of this, some thoughts keep coming at me. I'll try to focus on these problems below in a objective manner. **The I want to see other girls problem**.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses internal conflict and troubling thoughts about wanting to see other girls, which may indicate feelings of dissatisfaction or anxiety in the relationship. However, it does not explicitly mention symptoms such as sadness, hopelessness, or energy loss.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Thoughts about wanting to see other girls may indicate some level of distress or conflict, but it does not explicitly indicate self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of moderate depressive symptoms as defined by the PHQ-9. The mention of wanting to see other girls suggests some level of conflict or dissatisfaction, but it lacks the specific symptoms typically associated with moderate depression.

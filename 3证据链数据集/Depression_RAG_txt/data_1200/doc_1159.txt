@@ -1,0 +1,27 @@
+====================
+Post ID: 1666
+Label: minimum
+====================
+
+
+Original Text:
+
+<url> my puppy, was born unable to eat or drink for herself. I have been tube feeding her every 4-6 hours for 7 weeks with the hope that whatever the issue is would mend itself. Unfortunately, she has had no such luck. I took her to the vet and they believe it is a disorder called Pharyngeal Achalasia. The test to confirm the diagnosis is between $800 and $1,000, with the surgery to repair it being another $2,500.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses concern and stress related to the health of a puppy, but does not indicate any specific depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9, indicating that the individual may not be experiencing any significant depressive feelings.

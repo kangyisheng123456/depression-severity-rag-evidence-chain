@@ -1,0 +1,27 @@
+Post ID: 1385
+
+Label: mild
+
+Original Text:
+
+I was walking to a class when someone behind me at their locker dropped their stuff. I went into a panic and I started reliving the trauma. After it went away, I told my friends about it outside of class. In response, they started jokingly throwing things at the ground (including some of my stuff). I started crying in the middle of class, but no one noticed.
+
+PHQ-9 Evidence:
+
+Panic and reliving trauma, crying in class.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+Severity Reasoning:
+
+The individual experienced panic and emotional distress, which indicates some level of depressive symptoms. Crying in class suggests a significant emotional response.
+
+Classification Rationale:
+
+The symptoms described align with mild depressive symptoms, as they indicate emotional distress without overwhelming severity.
+
+Intervention Strategy:
+
+Encourage the individual to seek support from friends or a mental health professional to process their feelings and experiences.

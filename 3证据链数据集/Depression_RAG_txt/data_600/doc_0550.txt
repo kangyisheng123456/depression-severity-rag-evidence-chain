@@ -1,0 +1,27 @@
+====================
+Post ID: 823
+Label: minimum
+====================
+
+
+Original Text:
+
+Her parents didn't know about me at this point. I kept this bottled in for a long time, but exploded and was ready to break up with her over it but she said she would stop being in touch with him. She claims he has mental issues and had threatened numerous times to commit suicide. If I take her at her word, there was no sexual contact between them after we started dating. This contributed to me not trusting her.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms experienced by the individual. It discusses a relationship issue and concerns about another person's mental health, but does not provide evidence of the individual's own feelings of depression or related symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+Given that there are no symptoms of depression indicated in the text, the severity label of 'minimum' is reasonable as it suggests the absence of depressive symptoms.

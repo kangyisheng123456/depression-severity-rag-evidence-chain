@@ -1,0 +1,27 @@
+====================
+Post ID: 246
+Label: minimum
+====================
+
+
+Original Text:
+
+When I was younger, not even double digits, another minor around my age came very close to sexually assaulting me. It luckily didn’t happen and my two cousins busted the boy’s door. Years later, I couldn’t be around men without feeling anxious. I don’t remember having any nightmares but, I couldn’t trust men. Not even my own father.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of anxiety around men and a lack of trust, particularly towards the father, but does not explicitly mention symptoms such as low mood, lack of interest, or other depressive symptoms as defined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'anxiety around men': 'Item 2: Feeling down, depressed, or hopeless (implied anxiety may relate to feelings of hopelessness)', 'lack of trust': 'Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied feelings of distrust may relate to self-perception)'}
+
+
+
+Severity Reasoning:
+
+The individual does not report any significant depressive symptoms as per the PHQ-9 criteria. The feelings of anxiety and lack of trust do not meet the threshold for mild depressive symptoms.

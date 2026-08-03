@@ -1,0 +1,27 @@
+====================
+Post ID: 1966
+Label: minimum
+====================
+
+
+Original Text:
+
+I was just going to bail the next morning and not come back but I called the cops to come get me that night that how unsafe I felt. I feared for my life. Please people I need to get a job and some type of place to stay. In Florida. Shelters do more harm than good
+
+
+
+PHQ-9 Evidence:
+
+I feared for my life.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The text indicates a feeling of extreme fear for personal safety, which aligns with Item 9. However, there is no indication of persistent depressive symptoms or other items from the PHQ-9 being present.

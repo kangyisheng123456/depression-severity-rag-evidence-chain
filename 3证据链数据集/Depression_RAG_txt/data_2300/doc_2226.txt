@@ -1,0 +1,27 @@
+====================
+Post ID: 2230
+Label: 
+====================
+
+
+Original Text:
+
+My wife is a school teacher who works in an inner city school with kids that literally shake in the morning because their parents don't A: feed them dinner B: get them to school early enough for the free breakfast. So we have been buying them little food care packages to take home, which is a little pricy and I feel like our dollars can go further... I am looking for any recommendations on ways to get the food cheaper.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses the challenges faced by children in an inner city school and the efforts made by the user's wife to provide food care packages, indicating concern for others rather than symptoms of depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

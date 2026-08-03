@@ -1,0 +1,27 @@
+====================
+Post ID: 2393
+Label: minimum
+====================
+
+
+Original Text:
+
+We had plans to move in together, a fancy $1,800/month home that she would contribute $400 or so. We spoke of children, marriage, all sorts of stuff. It's not that I thought she owed me anything for me doing these things. It's just that I felt like I did so incredibly much and it kills me that I look back and know that over a 5 month period, we only had intimate contact less than 15 times, that we never made out, outside sex (and I initiated and was rejected many, many times). Every time I brought up my frustrations regarding my unmet romantic needs, she took it as gaslighting and used it as fuel to further drive the reason why she wasn't comfortable with intimate contact.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of frustration regarding unmet romantic needs and reflects on a lack of intimate contact over a five-month period.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses frustration and disappointment in their relationship, which may indicate some emotional distress, but there is no clear indication of persistent depressive symptoms or significant impairment in daily functioning.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2299
+Label: 
+====================
+
+
+Original Text:
+
+This is one if the most perplexing symptoms I get when I'm in high anxiety or panic mode. It's the only time I can think of as yawning as being stressful. I have a lot of fatigue anxiety. The more anxious I get, the more fatigued, which makes me anxious. I've almost fallen asleep after calming down and then I have a big yawn and that just restarts it.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions symptoms of fatigue and anxiety, indicating a cycle of increased fatigue due to anxiety, which aligns with feelings of tiredness or having little energy (Item 4).
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy; Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by the mention of anxiety).
+
+
+
+Severity Reasoning:
+
+The presence of fatigue and anxiety suggests moderate depressive symptoms, as the individual experiences significant distress and a cycle of symptoms that impact their daily functioning.

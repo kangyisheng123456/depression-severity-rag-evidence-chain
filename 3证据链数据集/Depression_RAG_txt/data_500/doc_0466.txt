@@ -1,0 +1,27 @@
+====================
+Post ID: 710
+Label: minimum
+====================
+
+
+Original Text:
+
+Sorry, this will probably be a little long. So, I broke up with my boyfriend of over a year early last month, and it's been... rough. Half the time, I don't even know why we broke up. When people ask me about it, I get so confused as to what to say, because I feel like even *I* don't know. I thought our breakup was mutual.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses confusion about the breakup and indicates that it has been rough, but does not report specific depressive symptoms such as persistent sadness, loss of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any specific depressive symptoms as defined by the PHQ-9. The individual expresses feelings related to a breakup but does not indicate persistent depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 869
+Label: minimum
+====================
+
+
+Original Text:
+
+His mom and aunt like me too. But there have been some dark portions of our relationships, which I am ashed to talk about. First of all, the lightest part - when he is nervous because of something, he lashes out on me in shape of harsh criticism. Or he yells. 'You always stare at your phone!!!'
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions experiencing harsh criticism and yelling from their partner when he is nervous, indicating potential emotional distress in the relationship.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Harsh criticism may relate to feeling bad about oneself.', '8': 'Lashing out and being nervous could indicate restlessness or agitation.'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests some emotional distress and interpersonal conflict, but does not indicate the presence of significant depressive symptoms as defined by the PHQ-9.

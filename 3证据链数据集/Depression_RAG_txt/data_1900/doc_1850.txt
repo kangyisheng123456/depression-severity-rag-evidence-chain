@@ -1,0 +1,27 @@
+====================
+Post ID: 2623
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm volunteering at a local food bank and a large number of our clients are probably homeless. We have some social workers who try to help them get housing and have had some success. But until then, I'm considering stocking a stash of supplies at the food bank that aren't food, but could be particularly useful for people before they can get into housing. The idea isn't to provide kits instead of housing, but to stock items that might be occasionally useful. Most people are resourceful and provide for themselves, but occasionally may be short an item or two that could make a significant difference if it were immediately available.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses volunteering at a food bank and providing supplies for clients, indicating a focus on community support and resourcefulness rather than expressing depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports a classification of minimum severity.

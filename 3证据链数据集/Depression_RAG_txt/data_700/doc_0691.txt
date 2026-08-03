@@ -1,0 +1,27 @@
+====================
+Post ID: 1006
+Label: minimum
+====================
+
+
+Original Text:
+
+More specifically, for example, I live with roommates and I can't remember the last time it has been quiet in the apartment. There's never a moment where it is completely silent and I know it's anxiety and sensory overload, but gosh does it make me angry. My roommates talk CONSTANTLY and they keep me from being able to sleep because all I can concentrate on is their voices. Another example, in one of my classes today, my professor talked non-stop and she's one of those extremely hyper, fast talking, off topic teachers who go off on tangents about things that aren't related to the lesson at all. It was so hard to stay in that class without storming out because I couldn't handle listening to her loud voice any longer.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anxiety and sensory overload due to constant noise from roommates and a professor's loud voice, which affects their ability to concentrate and sleep.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of anxiety and frustration but does not provide evidence of persistent depressive symptoms or significant impairment in daily functioning. The individual is primarily expressing situational stress rather than ongoing depressive symptoms.

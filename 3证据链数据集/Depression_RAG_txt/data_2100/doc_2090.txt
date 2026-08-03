@@ -1,0 +1,27 @@
+====================
+Post ID: 2076
+Label: 
+====================
+
+
+Original Text:
+
+I don't have the ability to cope with it anymore. I'm trying, but a lot of things are triggering me, and I'm shutting down at work, just finding the place I feel safest, and staying there for an hour or two until I feel like I can do something again. I'm tired of watching my back, tired of traveling to places I don't feel safe, tired of reliving that moment, tired of being triggered, tired of the stress, tired of anxiety and knots in my stomach, tired of irrational thought when triggered, tired of irrational paranoia. I'm exhausted and need a break, but know it won't be enough until I journey the long road through therapy. I'm not suicidal at all, just wishing this pain and misery would end, to have my life back again.
+
+
+
+PHQ-9 Evidence:
+
+I'm shutting down at work, just finding the place I feel safest, and staying there for an hour or two until I feel like I can do something again. I'm tired of watching my back, tired of traveling to places I don't feel safe, tired of reliving that moment, tired of being triggered, tired of the stress, tired of anxiety and knots in my stomach, tired of irrational thought when triggered, tired of irrational paranoia. I'm exhausted and need a break, but know it won't be enough until I journey the long road through therapy. I'm not suicidal at all, just wishing this pain and misery would end, to have my life back again.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Shutting down at work and avoiding activities suggests reduced interest or pleasure in doing things.', '2': 'Feeling triggered, reliving moments, and wishing pain and misery would end indicate feeling down, depressed, or hopeless.', '3': 'No explicit mention of sleep problems.', '4': 'Feeling tired, exhausted, and needing a break indicates low energy.', '5': 'No mention of appetite changes.', '6': 'No explicit mention of feeling bad about self or failure.', '7': 'Irrational thoughts and paranoia suggest trouble concentrating or cognitive disturbances.', '8': 'No clear evidence of psychomotor changes.', '9': 'Explicit statement of not being suicidal.'}
+
+
+
+Severity Reasoning:
+
+The text describes multiple symptoms consistent with depression including low energy, anhedonia, feelings of hopelessness, and cognitive difficulties, but denies suicidal ideation. The symptoms appear persistent and impactful but do not indicate the highest severity level.

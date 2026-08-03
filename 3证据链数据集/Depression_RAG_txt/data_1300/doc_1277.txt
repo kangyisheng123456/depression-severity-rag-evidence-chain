@@ -1,0 +1,27 @@
+====================
+Post ID: 1830
+Label: minimum
+====================
+
+
+Original Text:
+
+She is in need of some house repairs and a reliable car. Her fixed income and family support isn't enough to get everything done. The van she’s driving has some serious problems. The transmission is dying and there's no heater or defroster. The lights, blinkers, and brakes don't always work right due to electrical problems.
+
+
+
+PHQ-9 Evidence:
+
+The text describes practical issues related to house repairs and car problems, indicating stress related to financial constraints but does not mention any depressive symptoms or feelings of sadness, hopelessness, or other emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or feelings suggests that the individual is not experiencing depression.

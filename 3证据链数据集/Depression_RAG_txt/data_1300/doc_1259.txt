@@ -1,0 +1,27 @@
+====================
+Post ID: 1798
+Label: severe
+====================
+
+
+Original Text:
+
+The welfare office foe my county is too far and i can't get there without transportation to ask for help. I don't have any friends or family that can or are willing to take my cat and I. And i cannot get rid of my cat because he is my ESA and the only thing keeping me sane at this point. What do i do when i feel like i don't have any other options. Even though this is my fault because i'm an idiot.
+
+
+
+PHQ-9 Evidence:
+
+I feel like I don't have any other options. Even though this is my fault because I'm an idiot.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and self-blame, indicating significant emotional distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2118
+Label: minimum
+====================
+
+
+Original Text:
+
+No history of DV, married 8 years, together 10 years, nothing like this has ever happened before. We have two children, 2 & 5 that unfortunately witnessed nearly everything. Sunday night we had both been drinking, she was significantly more intoxicated than I (likely due to not eating much that day.) She came out of our bedroom and started "doing" the dishes - slamming everything in the process. I raised my voice telling her to go to bed and I would handle the dishes - she snapped, started screaming, hitting me in the chest (slapping to be a little more precise if alcohol+adrenaline actually allow for vivid memory recollection) before I know it she has a knife - I take it out of her hand and grab the second knife that was in sight (dinner had recently been prepared, we used multiple knives to do so) I threw them both in the trashcan, but her rampage continued and she soon had yet another knife in her hand, this time pointed directly (or close to) her heart, stating that she wanted it to all be over, never wanted any of this (we relocated 800 miles for my work approx 3 weeks ago and left behind every friend and family member we have that could help either of us right now) I grabbed both of her wrists and we struggled, we both hit the ground and I held her down until I could remove the knife from the situation - at some point I was stabbed just above my thumb even though I did not realize it until minutes later.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a situation involving significant emotional distress and potential self-harm, particularly the statement about wanting it to all be over. However, there are no clear indications of persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+While there are indications of distress and a moment of crisis, the text does not provide evidence of ongoing depressive symptoms or frequency of these feelings over the past two weeks, which is necessary for a higher classification.

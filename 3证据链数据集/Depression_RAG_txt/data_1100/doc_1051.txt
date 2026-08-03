@@ -1,0 +1,27 @@
+====================
+Post ID: 1515
+Label: minimum
+====================
+
+
+Original Text:
+
+*potential triggers: abuse* I was recently diagnosed with PTSD and have been prescribed Cymbalta. Since taking the drug I have found that my flashbacks have kind of intensified. I can now taste things and smell things whereas before it would just be a scene that played out it's like I'm THERE every time. I keep having urges to call my abusers and other people that were involved and tell them that I remember the truth now and I don't forgive them.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings related to flashbacks and urges to confront abusers, but does not report specific depressive symptoms such as low mood, lack of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items are directly supported by the text. The text does not indicate symptoms such as little interest or pleasure in doing things, feeling down, trouble sleeping, feeling tired, poor appetite, feeling bad about oneself, trouble concentrating, moving or speaking slowly, or thoughts of self-harm.
+
+
+
+Severity Reasoning:
+
+The individual does not report any of the nine symptoms listed in the PHQ-9 that would indicate depressive symptoms. The focus is on PTSD-related experiences rather than depressive feelings.

@@ -1,0 +1,27 @@
+====================
+Post ID: 51
+Label: minimum
+====================
+
+
+Original Text:
+
+His new wife would get mad at me for asking for basic things. Pads, new clothes for school, new glasses, ect. My grandma was the one who had to buy me new clothes and stuff because they refused to. When I told them I wanted to do Academic Bowl & BPA at school they both laughed at me and said in a mocking tone that its for smart kids. I did it anyways and won many awards.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of being mocked and unsupported by family, which may indicate feelings of worthlessness or low self-esteem, but does not explicitly mention symptoms such as sadness, hopelessness, or lack of interest in activities.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by being mocked and unsupported)', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of being unsupported and mocked, which may contribute to feelings of low self-worth, but there are no indications of significant depressive symptoms such as persistent sadness or loss of interest.

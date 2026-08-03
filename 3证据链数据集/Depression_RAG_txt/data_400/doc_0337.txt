@@ -1,0 +1,27 @@
+====================
+Post ID: 531
+Label: minimum
+====================
+
+
+Original Text:
+
+The "me too" movement I've found to be extremely inspirational and empowering. I am no longer ashamed of what happened to me, but I still don't feel like I'm healing. I was hoping that these flashbacks and the anxiety, fear and dread would go away over time, but they haven't. How do people cope? What do you read?
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of anxiety, fear, and dread, but does not provide specific frequency information for the nine PHQ-9 items. There is no indication of depressed mood or loss of interest, which are key indicators for a higher severity classification.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'anxiety': 'Not directly mapped to PHQ-9 items but may relate to Item 2 (Feeling down, depressed, or hopeless) in a broader context.', 'fear': 'Not directly mapped to PHQ-9 items.', 'dread': 'Not directly mapped to PHQ-9 items.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide sufficient evidence of depressive symptoms as defined by the PHQ-9. While there are mentions of anxiety and fear, these do not equate to the specific depressive symptoms required for a higher classification.

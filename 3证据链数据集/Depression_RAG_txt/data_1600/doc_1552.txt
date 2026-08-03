@@ -1,0 +1,27 @@
+====================
+Post ID: 2200
+Label: minimum
+====================
+
+
+Original Text:
+
+I spent the next few years being extremely reckless and impulsive. My home life was never easy I had an odd relationship with most of my relatives except my mom who was probably the only reason why I am even stable to this day. My brother was always seen as the golden child and me as the problem child so I was constantly shamed by extended family for being so impulsive and reckless which we all know is common signs of PTSD in adolescents. I think my mom was ashamed of my initial assault and though I was able to get help I was never allowed to tell anyone about it and a lot of my extended family I didn't even tell until the last couple of years so this has left a strange dynamic for me of not knowing how I feel about telling people my story but also desperately wanting to share it. In 2011 I finally met my husband who is the only reason I'm even doing as successful as I am today.
+
+
+
+PHQ-9 Evidence:
+
+The individual mentions being extremely reckless and impulsive, feeling shamed by extended family, and having a complicated relationship with relatives, but does not indicate persistent feelings of sadness, hopelessness, or other depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Feeling shamed by extended family (implied self-esteem issues)', '7': 'Not mentioned', '8': 'Recklessness and impulsivity (implied restlessness)', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms such as persistent sadness, hopelessness, or loss of interest in activities. The feelings of shame and impulsivity do not meet the criteria for moderate or severe depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1796
+Label: minimum
+====================
+
+
+Original Text:
+
+My bf and I went to his parents place in Iowa over Christmas. Over the years, I have always known that his parents don't absolutely love me but I didn't realize that they actually dislike me until this time I visited them. His dad is a difficult person to begin with, which is well known by everyone and he kept making little jabs at me and insulting me. For example, he asked if I am a citizen and how long I have been one, I mentioned that I have never watched Harry Potter and he "jokingly" asked me if I was busy clubbing and talking to boys and doubted my upbringing, and when I was using my bfs phone, he asked me why I am using it and if I am reading his texts. These are just a couple examples and there are many more.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of being disliked and insulted by the boyfriend's father, which may contribute to feelings of low self-worth or sadness, but does not explicitly mention symptoms such as little interest in activities, feeling down, trouble sleeping, fatigue, poor appetite, or self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': '', '2': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '3': '', '4': '', '5': '', '6': '', '7': '', '8': '', '9': ''}
+
+
+
+Severity Reasoning:
+
+The evidence suggests some feelings of low self-worth due to the interactions with the boyfriend's father, but there are no indications of pervasive depressive symptoms or significant impairment in functioning. The absence of multiple symptoms and the lack of a clear indication of frequency suggest a lower severity.

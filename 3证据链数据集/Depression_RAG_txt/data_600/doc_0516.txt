@@ -1,0 +1,27 @@
+====================
+Post ID: 765
+Label: minimum
+====================
+
+
+Original Text:
+
+3. Watch telenovelas (if you haven't seen the drama in those shows, it makes you forget about anxiety pretty quick. After all, who will Jane choose, Michael or Rafael??) 4. Go for a walk, though now that my new employment is 15 minutes away each way via walking, I am getting some decent walking in 5 days a week.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions engaging in activities like watching telenovelas and going for walks, which suggests the individual is finding ways to cope with anxiety and is physically active.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Engaging in activities like watching telenovelas indicates some interest in doing things.', '4': 'Going for walks suggests the individual has some energy and is physically active.'}
+
+
+
+Severity Reasoning:
+
+The individual is actively participating in enjoyable activities and maintaining physical activity, which indicates a lack of significant depressive symptoms.

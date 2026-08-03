@@ -1,0 +1,27 @@
+====================
+Post ID: 2155
+Label: mild
+====================
+
+
+Original Text:
+
+When I was living with people I would stand behind the door and wait for it to be quiet before I step out of my room. It makes me so anxious to have to talk to people. It didn’t help that one of them would play loud music all day so I would put in my headphones and go to sleep until he has stopped. I was so anxious and depressed that semester, it really affected my grades. Anyway, today was my first time seeing someone for help about my anxiety and I did not know what to expect at all.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of anxiety and depression, indicating that it affected their grades and led to behaviors such as waiting for quiet before leaving their room and using headphones to sleep.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports feeling anxious and depressed, which aligns with mild depressive symptoms. The impact on their grades suggests a level of distress that is more than minimal but does not indicate moderate or severe symptoms.

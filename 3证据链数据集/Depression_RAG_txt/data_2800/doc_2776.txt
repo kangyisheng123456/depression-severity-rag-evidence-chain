@@ -1,0 +1,27 @@
+====================
+Post ID: 2776
+Label: 
+====================
+
+
+Original Text:
+
+And now that they have been living separately I had to move back in with my dad (after I couldn’t afford college) and he’s gotten to the point that he won’t even clean up after his dog so the house smells of urine or clean his clothes and all he does is play video games and yell at people. He will smoke weed and go to work and come home and never clean his dishes or anything. He’s turned into this monster who doesn’t care about anyone and will get rid of everyone if they inconvenience him even a little and he’s obsessed with money and making music. Now I have these bad nights a lot when people poke at me about my past, since today someone poked fun at me about an identity issue I used to have and now I’m just in a horrible place. It feels like anxiety is slowly pulling me into my bed.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes feeling in a horrible place and mentions that anxiety is slowly pulling them into bed, indicating feelings of distress and possibly low energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests some feelings of distress and low energy, but does not indicate a significant level of depressive symptoms or impairment in functioning.

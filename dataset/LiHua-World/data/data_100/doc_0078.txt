@@ -1,0 +1,27 @@
+Post ID: 1304
+
+Label: mild
+
+Original Text:
+
+Hi I just wondered if any of you could offer some advice on this situation. I bought a house year ago, but I am yet to move in. I am in my early thirties but suffer from long-term depression, although I appear entirely normal in my appearance and in my communications with people, albeit a little quiet. I am currently still at home with my parents.
+
+PHQ-9 Evidence:
+
+suffer from long-term depression, appear entirely normal in my appearance and in my communications with people, albeit a little quiet
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+Severity Reasoning:
+
+The individual reports suffering from long-term depression, which indicates the presence of depressive symptoms. The mention of being a little quiet suggests possible low energy or social withdrawal, aligning with mild depressive symptoms.
+
+Classification Rationale:
+
+The evidence suggests the presence of depressive symptoms without indicating significant impairment or more severe symptoms, which aligns with a mild classification.
+
+Intervention Strategy:
+
+Consider engaging in supportive therapy or counseling to address depressive symptoms and explore coping strategies.

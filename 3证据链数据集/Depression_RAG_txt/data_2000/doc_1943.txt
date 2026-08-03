@@ -1,0 +1,27 @@
+====================
+Post ID: 2746
+Label: severe
+====================
+
+
+Original Text:
+
+From the moment I wake up and until I go to sleep I don't feel safe. When I'm around other people I feel even even more anxious/fearful. I know nothing bad is going to happen to me, but I still feel this way.  I don't really have any friends, and these intense chronic feelings makes it seem impossible to make a real connection with anyone. That's what I need the most is some sort of real connection with another human being.
+
+
+
+PHQ-9 Evidence:
+
+Feelings of anxiety and fear, chronic feelings of isolation, difficulty in making connections with others.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses intense chronic feelings of anxiety and fear, along with a sense of isolation and difficulty in forming connections, which aligns with severe depressive symptoms.

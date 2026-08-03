@@ -1,0 +1,27 @@
+====================
+Post ID: 1224
+Label: minimum
+====================
+
+
+Original Text:
+
+I loved this person dearly with all my heart, and it was an extremly tragic and sudden death. I want to go to my doctor but im already in counceling. Ive only gone once and my next visit is on wednesday. Should I tell my greif councellor? Thanks for reading.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of grief and loss due to a tragic and sudden death, but does not provide evidence of depressive symptoms such as lack of interest, feelings of hopelessness, sleep disturbances, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of specific depressive symptoms as outlined in the PHQ-9 suggests that the individual is experiencing grief rather than clinical depression.

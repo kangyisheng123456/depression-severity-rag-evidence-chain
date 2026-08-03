@@ -1,0 +1,27 @@
+====================
+Post ID: 2129
+Label: 
+====================
+
+
+Original Text:
+
+I then joined a few suport groups online, but the same problem happened again. Why this is a problem, is because its my attack trigger, along with other things related to the event like seeing screens smoke, smelling it on people, and other such things. The traumatic event was when I was forced to take it by friends when I was severely ill and could have used a nine-one-one call instead. I did eventually get help, but not after having pot butter and a pipe shoved in my mouth. I wasn't in a good crowd back then.
+
+
+
+PHQ-9 Evidence:
+
+The individual describes a traumatic event that involved being forced to take substances while severely ill, leading to feelings of distress and triggers related to that event. They mention being in a bad crowd and the negative impact of these experiences on their mental health.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant distress related to a traumatic experience, which aligns with severe depressive symptoms. The mention of being forced to take substances and the impact of that event suggests a high level of emotional turmoil.

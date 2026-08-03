@@ -1,0 +1,27 @@
+====================
+Post ID: 364
+Label: severe
+====================
+
+
+Original Text:
+
+I, too, am loyal to her. My insecurity came out pretty early in our relationship. I was still getting to know her and there was a lot to figure out. It's normal to be insecure in a new relationship, but the problem is that I can't stop being insecure. I feel like my insecurities spiraled out of control and now she is thinking of leaving me.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of insecurity and fear of losing a partner, which can be associated with feelings of hopelessness and low self-worth. The mention of insecurities spiraling out of control suggests a significant emotional burden.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses persistent feelings of insecurity and fear of abandonment, which can indicate a deeper emotional struggle. The intensity of these feelings suggests a significant impact on their mental well-being.

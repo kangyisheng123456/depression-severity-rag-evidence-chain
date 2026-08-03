@@ -1,0 +1,27 @@
+====================
+Post ID: 88
+Label: minimum
+====================
+
+
+Original Text:
+
+Don’t worry there are 3 police cases “in process.” But it is very sad how hard you have to fight to get REAL advocacy from the police for domestic violence, even with all the evidence in the world and they just drag their feet. I mean the violent incident with the gun happened almost a year ago! Where is the JUSTICE in this system of ours?! I hope to find some soon, starting with Wednesday. But I’m JUST SO SCARED to have to see him again!
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of sadness and fear related to a traumatic experience, but does not indicate persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses sadness and fear but does not report a frequency of symptoms that would indicate more than minimal depressive symptoms. The mention of being scared does not equate to a sustained depressive state.

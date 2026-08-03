@@ -1,0 +1,27 @@
+====================
+Post ID: 231
+Label: mild
+====================
+
+
+Original Text:
+
+This leads to me not liking the general mood in the classroom which leads to me being un-motivated and demoralised when I'm at school. Every day I try to see if I can pretend to be sick to avoid going to school because I find almost no joy at school which is a shame, because of all the schools I have been to over the years, i actually enjoy what we do and the teachers are nice. I have no idea why this simple fact is affecting me so much. But I just feel horrible whenever I think about school or the thought of having to go to school. TL;DR: I spent a lot of time with my friends during break, and I'm depressed because I have to go back to school with classmates that are very immature.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being unmotivated and demoralized at school, experiences a lack of joy related to school, and has thoughts of avoiding school due to these feelings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (lack of joy at school)', '4': 'Feeling tired or having little energy (unmotivated and demoralized)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (thoughts of pretending to be sick to avoid school)'}
+
+
+
+Severity Reasoning:
+
+The individual reports feelings of demoralization and lack of joy, which align with mild depressive symptoms. The avoidance behavior indicates a level of distress but does not suggest severe impairment.

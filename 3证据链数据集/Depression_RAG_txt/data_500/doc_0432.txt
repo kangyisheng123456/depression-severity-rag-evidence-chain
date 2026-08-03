@@ -1,0 +1,27 @@
+====================
+Post ID: 671
+Label: minimum
+====================
+
+
+Original Text:
+
+He took his sleeping pills before cleaning out his gun. The magazine was out, but there was a bullet stuck in the chamber. He accidentally pulled the trigger. It went straight through his arm chair and hit his dog in the head. She yelped slightly and tried to walk away before she slumped down and passed on.
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any direct evidence of depressive symptoms as defined by the PHQ-9. It describes an incident involving a gun and a dog, but does not mention feelings of sadness, hopelessness, or any other symptoms listed in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are applicable based on the provided text.
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression as per the PHQ-9 criteria supports the classification of minimum severity.

@@ -1,0 +1,27 @@
+Post ID: 194
+
+Label: severe
+
+Original Text:
+
+So I let myself get sucked in and... The incident that occured was that I threw a fit - my arms and legs thrashing in all directions. I had no idea what was happening, I came out of it terrified and there was one guy left in the room. This guy told me I was possessed by an evil spirit. I remember thinking, he felt "off".
+
+PHQ-9 Evidence:
+
+The text describes a fit with thrashing limbs and a feeling of being terrified, which may indicate severe emotional distress. The mention of being 'possessed by an evil spirit' suggests a significant level of psychological turmoil.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless is implied through the emotional distress described.', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy is implied through the overwhelming experience.', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself is implied through the reaction to the incident.', '7': 'Trouble concentrating is implied as the individual was confused during the incident.', '8': 'Moving or speaking so slowly or being unusually fidgety is indicated by the thrashing behavior.', '9': 'Thoughts of self-harm or death are not explicitly mentioned, but the level of distress could suggest a risk.'}
+
+Severity Reasoning:
+
+The description of a fit and the intense emotional response indicates a high level of distress, aligning with severe depressive symptoms.
+
+Classification Rationale:
+
+The combination of emotional turmoil, confusion, and physical manifestations of distress suggests a severe level of depression, as per the PHQ-9 classification.
+
+Intervention Strategy:
+
+Encourage seeking professional help, such as therapy or counseling, to address emotional distress and explore coping strategies. Support from friends or family may also be beneficial.

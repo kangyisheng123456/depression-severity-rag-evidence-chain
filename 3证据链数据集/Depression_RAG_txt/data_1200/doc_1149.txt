@@ -1,0 +1,27 @@
+====================
+Post ID: 1654
+Label: severe
+====================
+
+
+Original Text:
+
+I can't go anywhere without and inhaler and I tested positive for asthma even though I've never had an issue before all this happened. I'm on busphar, celexa, and atomoxetine and I've been on them longer than the hallucinations and such. I don't know what to do. I feel like I should go to get psychiatric help but now that I'm in college and only working part time I'm scared of not being able to pay the doctor bills. I don't know what to do.
+
+
+
+PHQ-9 Evidence:
+
+feel like I should go to get psychiatric help
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a need for psychiatric help, indicating significant distress and possible suicidal thoughts, which aligns with severe depression symptoms.

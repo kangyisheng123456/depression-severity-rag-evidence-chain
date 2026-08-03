@@ -1,0 +1,27 @@
+Post ID: 601
+
+Label: mild
+
+Original Text:
+
+I only get it when I have a flashback or strong reaction to a trigger. I notice it sticks around even when I feel emotionally calm and can stick around for a long time after the trigger, like days or weeks. It’s a new symptom I think. Also been having lots of nightmares again recently. Not sure what to do as I’m not currently in therapy, but I am waiting to be seen at a mental health clinic.
+
+PHQ-9 Evidence:
+
+Experiencing flashbacks, strong reactions to triggers, prolonged emotional symptoms, and nightmares.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied by emotional reactions).', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (nightmares).', '4': 'Feeling tired or having little energy (implied by prolonged symptoms).', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned.', '7': 'Trouble concentrating on things, such as reading or watching television (implied by emotional reactions).', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (not explicitly mentioned).', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not explicitly mentioned).'}
+
+Severity Reasoning:
+
+The individual reports experiencing emotional symptoms related to flashbacks and nightmares, which suggests mild depressive symptoms. The absence of more severe symptoms or self-harm thoughts supports a mild classification.
+
+Classification Rationale:
+
+The evidence indicates some emotional distress and sleep disturbances, but does not meet the criteria for moderate or severe depression. The symptoms are present but not pervasive enough to indicate a higher severity level.
+
+Intervention Strategy:
+
+Consider seeking therapy or counseling to address the emotional symptoms and explore coping strategies for managing triggers and nightmares.

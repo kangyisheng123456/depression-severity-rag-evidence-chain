@@ -1,0 +1,27 @@
+====================
+Post ID: 2662
+Label: minimum
+====================
+
+
+Original Text:
+
+I don't live in the country anymore. She thinks no one will help her and has a hard time trusting people. She doesn't want to go to a shelter. I at least gave her the number for a bilingual support person from the ywca. My mom also wants my dad to pay for my graduate school degree.
+
+
+
+PHQ-9 Evidence:
+
+She thinks no one will help her and has a hard time trusting people. She doesn't want to go to a shelter.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 6: Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of hopelessness and difficulty trusting others, which may suggest some depressive symptoms. However, there is no indication of the frequency or severity of these feelings, and they do not suggest a significant level of distress.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1928
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm obsessing over my new relationship also. Like... its starting out, and I can't get clear from him what he thinks of us etc. I haven't heard from him all day, I'm thinking at this point he may have left his phone at home or something on accident. But I'm checking my phone CONSTANTLY. And even Facebook messenger to see if he's logged in at all today.
+
+
+
+PHQ-9 Evidence:
+
+Obsessing over relationship, checking phone constantly.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied by anxiety over relationship).', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy (implied by constant checking and anxiety).', '5': 'Not explicitly mentioned.', '6': 'Not explicitly mentioned.', '7': 'Trouble concentrating on things (implied by obsession).', '8': 'Not explicitly mentioned.', '9': 'Not explicitly mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant anxiety and preoccupation with their relationship, which suggests moderate depressive symptoms related to emotional distress.

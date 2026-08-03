@@ -1,0 +1,27 @@
+====================
+Post ID: 1576
+Label: severe
+====================
+
+
+Original Text:
+
+Everyday I have to wake up and choose to push forward & live or fall apart & die. Lately, it's been really hard to push forward & live. I'm tired you guys. I am so tired. What do I do?
+
+
+
+PHQ-9 Evidence:
+
+Everyday I have to wake up and choose to push forward & live or fall apart & die. Lately, it's been really hard to push forward & live. I'm tired you guys. I am so tired.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by the struggle to push forward and the mention of falling apart and dying)', '3': 'Not explicitly mentioned', '4': "Feeling tired or having little energy (explicitly stated as 'I am so tired')", '5': 'Not explicitly mentioned', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by the struggle to live)', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by the mention of falling apart and dying)'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant emotional distress, including feelings of hopelessness and fatigue, as well as thoughts of death, which align with severe depressive symptoms.

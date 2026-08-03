@@ -1,0 +1,27 @@
+====================
+Post ID: 1267
+Label: severe
+====================
+
+
+Original Text:
+
+And we are almost out of groceries until food stamps come in on the 3rd. I don't know what to do without him but I'm covered in bruises and in so much pain. I am worried because my 9 year old watched the whole thing and was so scared she was shaking. Sorry this is so long. I guess I just needed to vent.
+
+
+
+PHQ-9 Evidence:
+
+covered in bruises and in so much pain; my 9 year old watched the whole thing and was so scared she was shaking
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way (implied by being covered in bruises and in pain); Item 2: Feeling down, depressed, or hopeless (implied by the emotional distress expressed).
+
+
+
+Severity Reasoning:
+
+The presence of physical pain and emotional distress, along with the impact on a child, indicates a significant level of distress and potential risk.

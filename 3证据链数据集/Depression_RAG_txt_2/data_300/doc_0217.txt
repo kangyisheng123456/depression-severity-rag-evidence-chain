@@ -1,0 +1,27 @@
+Post ID: 1614
+
+Label: severe
+
+Original Text:
+
+When you can’t remember the simplest things, but your mind is racing a thousand miles a minute, you know it can’t go on. It felt like my sanity was whirling away from me. So I arrived in what I remember to be a thatch of poisonous thorns, ripe with painful, tearful memories. Instead, I have been given the give of honestly looking and starting to deal with the damage of deep scars. Today, instead of jumping on the operating table, eager to right the very wrong right foot, I got to take a bike ride.
+
+PHQ-9 Evidence:
+
+When you can’t remember the simplest things, but your mind is racing a thousand miles a minute.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The text indicates significant cognitive difficulties, including memory issues and racing thoughts, which align with severe depressive symptoms. The mention of 'sanity whirling away' suggests a profound level of distress.
+
+Classification Rationale:
+
+Given the evidence of cognitive impairment and emotional distress, the symptoms align with a severe classification based on the PHQ-9 scoring criteria.
+
+Intervention Strategy:
+
+Encourage seeking professional help for a comprehensive evaluation and consider therapeutic interventions to address cognitive and emotional challenges.

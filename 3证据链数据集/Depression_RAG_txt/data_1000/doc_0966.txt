@@ -1,0 +1,27 @@
+====================
+Post ID: 1395
+Label: severe
+====================
+
+
+Original Text:
+
+When I was 16 my braces were removed due to bone loss caused by Pre-juvenile periodontitis. My orthodontist had advised against a retainer because of cost and not believing I would need it. So sometime around my 17th year my teeth began to shift, horribly. Now I'm left with a horribly crooked and hanging front tooth, and have been terrified to speak to, or smile at anyone for years. It's absolutely destroyed my self esteem, and I've contemplated suicide many times because of it.
+
+
+
+PHQ-9 Evidence:
+
+I've contemplated suicide many times because of it.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress related to their self-esteem and has had thoughts of suicide, indicating severe depressive symptoms.

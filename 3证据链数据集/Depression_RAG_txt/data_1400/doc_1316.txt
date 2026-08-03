@@ -1,0 +1,27 @@
+====================
+Post ID: 1883
+Label: minimum
+====================
+
+
+Original Text:
+
+Every single day I'm getting fb messages from her saying a combination of the following: I'm feeling sad,  I'm ugly, I'm fat, I'm scared you aren't attracted to me,
+
+
+
+PHQ-9 Evidence:
+
+I'm feeling sad, I'm ugly, I'm fat, I'm scared you aren't attracted to me
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': "I'm feeling sad", '6': "I'm ugly, I'm fat", '2': "I'm scared you aren't attracted to me"}
+
+
+
+Severity Reasoning:
+
+The evidence indicates feelings of sadness and negative self-perception, but does not suggest a high frequency or intensity of depressive symptoms that would warrant a higher classification.

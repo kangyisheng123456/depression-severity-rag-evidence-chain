@@ -1,0 +1,27 @@
+====================
+Post ID: 546
+Label: severe
+====================
+
+
+Original Text:
+
+I thought if I changed, if I did everything for him, he would love me like I wanted him to. I broke it off a few days ago. For good. I can't help but feel so guilty for doing so. At least when I was 12, that man went to prison for 40 years.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of guilt and emotional distress related to a breakup, which may indicate feelings of worthlessness or self-blame. The mention of a past traumatic event (the man going to prison) could also contribute to feelings of hopelessness or depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied through guilt and emotional distress).', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy (implied through emotional distress).', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure (guilt for breaking off the relationship).', '7': 'Trouble concentrating on things (implied through emotional turmoil).', '8': 'Not explicitly mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (not directly mentioned, but the emotional distress could suggest underlying thoughts).'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant emotional distress and feelings of guilt, which align with severe depressive symptoms. The mention of a past traumatic event and the emotional impact of a breakup suggest a deeper level of distress.

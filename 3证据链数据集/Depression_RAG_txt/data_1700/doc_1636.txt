@@ -1,0 +1,27 @@
+====================
+Post ID: 2311
+Label: minimum
+====================
+
+
+Original Text:
+
+I felt the tension and the seriousness. Usually during lockdown drills things aren't too serious because we're high schoolers. We mess around because we know nothing is wrong. But this drill was different. We knew we were all okay, that everyone was safe, but the atmosphere was completely different.
+
+
+
+PHQ-9 Evidence:
+
+Felt tension and seriousness during lockdown drills, indicating a change in emotional state.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual experienced tension and a serious atmosphere, which may suggest some emotional distress, but there is no indication of persistent depressive symptoms or significant impairment.

@@ -1,0 +1,27 @@
+====================
+Post ID: 958
+Label: severe
+====================
+
+
+Original Text:
+
+With a switch blade and open arms In a sweater vest that covers a ragged undershirt stained with my innocence Through faces that are never the same as the ones I dread finding in the crowd In the night, I rediscover my love of mares and how hoarse I can be in the morning It's the taste of blood but I am not bleeding
+
+
+
+PHQ-9 Evidence:
+
+With a switch blade and open arms... It's the taste of blood but I am not bleeding
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text contains references to self-harm and feelings of hopelessness, which are significant indicators of severe depression.

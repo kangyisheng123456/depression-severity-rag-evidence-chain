@@ -1,0 +1,27 @@
+====================
+Post ID: 2728
+Label: 
+====================
+
+
+Original Text:
+
+Brief background in bullet points or I will go all weird again if I go into detail. -drug taking parents. - mum was disabled in a wheelchair at times, in and out of hospital all the years I was growing up. - Dad commited suicide when I was 6. - Mum relied heavily on drugs and booze.
+
+
+
+PHQ-9 Evidence:
+
+The text provides background on a challenging upbringing, including drug-taking parents, a disabled mother, and the suicide of the father. However, it does not explicitly mention any depressive symptoms or their frequency over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because there are no explicit indications of depressive symptoms or their frequency in the provided text. The background information, while distressing, does not translate into measurable depressive symptoms according to the PHQ-9 criteria.

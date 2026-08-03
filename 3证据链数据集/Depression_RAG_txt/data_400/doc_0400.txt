@@ -1,0 +1,27 @@
+====================
+Post ID: 618
+Label: severe
+====================
+
+
+Original Text:
+
+Cigarettes used to help but they don't anymore. Alcohol helps, but then it comes back worse the next day. In the months that it's not happening, I'm well-adjusted. I thrive. But then my luck changes, someone starts listening to music next door or revving an old engine in their yard, and all my progress collapses.
+
+
+
+PHQ-9 Evidence:
+
+Cigarettes used to help but they don't anymore. Alcohol helps, but then it comes back worse the next day. In the months that it's not happening, I'm well-adjusted. I thrive. But then my luck changes, someone starts listening to music next door or revving an old engine in their yard, and all my progress collapses.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': "Cigarettes used to help but they don't anymore.", '2': 'Alcohol helps, but then it comes back worse the next day.', '4': "In the months that it's not happening, I'm well-adjusted. I thrive.", '6': 'But then my luck changes, someone starts listening to music next door or revving an old engine in their yard, and all my progress collapses.'}
+
+
+
+Severity Reasoning:
+
+The individual experiences significant distress and a collapse of progress due to external factors, indicating a severe impact on their mental health.

@@ -1,0 +1,27 @@
+====================
+Post ID: 49
+Label: mild
+====================
+
+
+Original Text:
+
+I had no more than three consecutive appointments with each specialist before being shifted away to a different department, then being put on a 3-6 month waiting list. I eventually got a new psychologist who admitted after four sessions he didn't have a clue what to do with me, so I quit seeking treatment for a year. I've since attempted treatment again and was referred to CBT despite my protests. After two half hour sessions, they decided to refer me back to psychology. I've been on a waiting list for the past 4 months and am beginning to lose hope.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of losing hope and frustration with the treatment process, which can relate to feeling down or depressed. However, it does not provide specific frequency information for the nine PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, losing hope', '3': 'Not explicitly mentioned', '4': 'Frustration and fatigue with treatment process', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of losing hope and frustration with the treatment process, which suggests mild depressive symptoms. However, there is no clear indication of the frequency of these feelings.

@@ -1,0 +1,27 @@
+====================
+Post ID: 337
+Label: minimum
+====================
+
+
+Original Text:
+
+I am 25 years old and recently had to stay with my mother and her new husband. My mom has had issues on and off throughout my childhood, but it is only recently that I identified her as a narcissist. We used to be very close (inappropriately so), but last week she disowned me and asked me to move out over a Reddit post she found of mine (not this account). I am moving out on Sunday, and have been enduring the silent treatment for about two weeks. I was raped by an acquaintance less than 6 months ago, and everything is hitting me all at once.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of distress related to family issues and a traumatic experience, but does not provide specific frequency information for the nine PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied feelings of distress and sadness due to family conflict and trauma', '3': 'Not explicitly mentioned', '4': 'Implied feelings of being overwhelmed', '5': 'Not explicitly mentioned', '6': 'Implied feelings of failure or disappointment in family relationships', '7': 'Not explicitly mentioned', '8': 'Not explicitly mentioned', '9': 'Implied distress from past trauma'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress but does not provide enough information to classify the severity of depressive symptoms according to the PHQ-9 scoring system.

@@ -1,0 +1,27 @@
+====================
+Post ID: 1667
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello! I've found myself in between a rock and a hard place: the project I was working on lasted longer than I expected, and I've run out of money. I've been applying for local (Arizona) jobs, but most won't get back to me until after October 1st, which is my doomsday. I need 650 for rent. If I can't get it, it's over, which is frustrating and scary!
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses frustration and fear about their financial situation and job applications, but does not indicate persistent depressive symptoms or feelings of hopelessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Feeling tired or having little energy (implied by frustration and stress)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses situational stress and frustration but does not report symptoms that meet the criteria for mild depression, such as persistent sadness or hopelessness.

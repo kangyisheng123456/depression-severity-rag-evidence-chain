@@ -1,0 +1,27 @@
+====================
+Post ID: 103
+Label: moderate
+====================
+
+
+Original Text:
+
+I just feel kinda gross because I was giving her fucking college advice and stuff. I'm fucking furious. My clearest memory of my dad in highschool is him ramming my head repeatedly into a wall because I didn't want to pick engineering as a *second choice*. And NOW he chooses to support and help this fucking girl through college when I had to do all that on my own? He even skipped out on my graduation!
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of anger, frustration, and a sense of unfairness related to past experiences with a parent, indicating emotional distress. There is a reference to a traumatic memory involving physical aggression, which may contribute to feelings of low self-worth and sadness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress and feelings of inadequacy related to their past experiences, which aligns with moderate depressive symptoms. The anger and frustration suggest a deeper emotional struggle rather than transient feelings.

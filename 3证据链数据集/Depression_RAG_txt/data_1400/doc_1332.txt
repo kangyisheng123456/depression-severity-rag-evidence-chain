@@ -1,0 +1,27 @@
+====================
+Post ID: 1896
+Label: mild
+====================
+
+
+Original Text:
+
+I do have intense anxiety to the point it affects my daily life and prevents me from performing the smallest tasks such as making a phone call to get an appointment. However, I do not know if my anxiety is a result from what had happened to me as a child or me experiencing unpleasant experiences in highschool. I just know that my rape makes my anxiety worse sometimes. I do get triggered by anything that reminds me of unpleasant memories of my rape. The only time I break down is when I am severely distressed or my feelings are so bottled up that a trigger would set me off crying.
+
+
+
+PHQ-9 Evidence:
+
+Intense anxiety affecting daily life, difficulty performing small tasks, triggers related to unpleasant memories, emotional breakdown when severely distressed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Implied through feelings of distress and anxiety', '3': 'Not explicitly mentioned', '4': 'Implied through difficulty performing tasks', '5': 'Not explicitly mentioned', '6': 'Implied through feelings of distress and bottled-up emotions', '7': 'Not explicitly mentioned', '8': 'Implied through anxiety and emotional responses', '9': 'Implied through emotional breakdown and triggers'}
+
+
+
+Severity Reasoning:
+
+The individual experiences significant anxiety that impacts daily functioning, indicating mild depressive symptoms. The emotional distress and triggers suggest a level of psychological struggle without reaching moderate severity.

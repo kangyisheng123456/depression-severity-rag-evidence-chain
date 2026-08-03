@@ -1,0 +1,27 @@
+====================
+Post ID: 973
+Label: mild
+====================
+
+
+Original Text:
+
+Stage 4 would be perfect. I know that's self-destructive thinking; I know I'm supposed to be present, current, not wallowing in my pain and sorrow. I know I'm supposed to focus on healthy thinking and growth. I know that I'm supposed to find joy now, and I really do try. I'm not sure there's such a thing as joy absent my children; it may be a fool's errand."
+
+
+
+PHQ-9 Evidence:
+
+self-destructive thinking, wallowing in pain and sorrow, difficulty finding joy
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses self-destructive thoughts and acknowledges feelings of pain and sorrow, which align with mild depressive symptoms.

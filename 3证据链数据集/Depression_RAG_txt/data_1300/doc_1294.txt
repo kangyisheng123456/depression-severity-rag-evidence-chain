@@ -1,0 +1,27 @@
+====================
+Post ID: 1852
+Label: mild
+====================
+
+
+Original Text:
+
+No criminal record, he’s not on any list, he changed his name and moved to a new town and no one there knows what he did and he’s been messaging her. I feel so hopeless. How am I supposed to feel safe? Or be able to sleep? He’s out there, consequence free, feeling safe enough to message her.
+
+
+
+PHQ-9 Evidence:
+
+I feel so hopeless. How am I supposed to feel safe? Or be able to sleep?
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and difficulty with sleep, which are indicative of mild depressive symptoms.

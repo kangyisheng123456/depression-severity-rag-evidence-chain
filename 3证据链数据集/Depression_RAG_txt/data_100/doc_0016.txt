@@ -1,0 +1,27 @@
+====================
+Post ID: 28
+Label: moderate
+====================
+
+
+Original Text:
+
+I stopped eating and stopped sleeping... I eventually ended up in A&E after telling my family I intended to kill my self, I'd already been self harming and pulling out my hair from the stress. I lost a stone and a half in weight in a month. I was given sleeping pills as I had not had the rest to let my brain consider recovery, and I was given lorazepam for the holidays so I could get out of the house to have Christmas with the family. I now only use lorazepam for panic attacks I have at work or situations I cannot leave when I panic , like catching a plane.
+
+
+
+PHQ-9 Evidence:
+
+Stopped eating, stopped sleeping, self-harming, pulling out hair, intention to kill self, lost weight, given sleeping pills, given lorazepam for panic attacks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (intention to kill self)', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (stopped sleeping)', '4': 'Feeling tired or having little energy (stopped eating, lost weight)', '5': 'Poor appetite or overeating (stopped eating, lost weight)', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (self-harming, pulling out hair)', '7': 'Trouble concentrating on things (implied by stress and panic attacks)', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (panic attacks)', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way (intention to kill self, self-harming)'}
+
+
+
+Severity Reasoning:
+
+The individual exhibits multiple symptoms indicative of moderate depression, including significant weight loss, self-harm, sleep disturbances, and suicidal ideation. These symptoms suggest a level of distress that aligns with moderate severity.

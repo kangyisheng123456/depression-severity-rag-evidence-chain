@@ -1,0 +1,27 @@
+====================
+Post ID: 2333
+Label: severe
+====================
+
+
+Original Text:
+
+And here I am, several years later. But I hadn't expected to still be alive by now. So planning anything for more than a few hours in the future feels stupid and pointless. Self-harm and suicide seem like pretty decent options most days. As a compromise, I sleep, because being unconscious gives me a chance to not be in this world for a little while.
+
+
+
+PHQ-9 Evidence:
+
+Self-harm and suicide seem like pretty decent options most days. Planning anything for more than a few hours in the future feels stupid and pointless. I sleep, because being unconscious gives me a chance to not be in this world for a little while.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 9: Thoughts that you would be better off dead or thoughts of hurting yourself in some way.
+
+
+
+Severity Reasoning:
+
+The presence of thoughts of self-harm and suicide, along with feelings of hopelessness, indicates severe depressive symptoms.

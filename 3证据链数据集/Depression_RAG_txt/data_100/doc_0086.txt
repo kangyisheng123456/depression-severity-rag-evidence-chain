@@ -1,0 +1,27 @@
+====================
+Post ID: 139
+Label: severe
+====================
+
+
+Original Text:
+
+My brother and I usually get along but for some reason, he makes me really angry, to the point that I don't like who I become. I'm a pretty level-headed guy and never really yell or get angry at anyone but for some reason **when it comes to my brother the anger I get is so overwhelming**. He's the only one that can get me to that point of anger where I start sweating and shaking. He's never "hurt" me in a major way before and all the things that annoy me are little things like ignoring me, not responding to me when I talk to his lack of eye-contact and him generally ignoring/disregarding my attempts of communication. I don't wanna be like this towards him and I don't really know what to do.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates overwhelming anger towards the brother, feelings of not liking oneself when angry, and physical symptoms such as sweating and shaking. While these are not direct indicators of depression, they suggest significant emotional distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional turmoil and distress in their relationship with their brother, which may indicate underlying depressive symptoms. The overwhelming anger and self-reproach suggest a level of emotional disturbance that aligns with severe depression.

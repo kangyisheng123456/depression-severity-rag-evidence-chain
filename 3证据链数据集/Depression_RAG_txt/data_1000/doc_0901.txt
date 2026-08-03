@@ -1,0 +1,27 @@
+====================
+Post ID: 1320
+Label: minimum
+====================
+
+
+Original Text:
+
+Much to and fro ensued, form filling, up front payment for surgery, hospital stay, food, meds. Peter the Poet is home now, ordered not to put any weight on his foot for 6 weeks. I'm grateful to the staff of the hospital that inserted a titanium piece to his "clean brake" bone. I'm happy he's alive! edited for blatant spelling error
+
+
+
+PHQ-9 Evidence:
+
+Grateful to the staff of the hospital, happy he's alive.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The text expresses gratitude and happiness, indicating a lack of depressive symptoms.

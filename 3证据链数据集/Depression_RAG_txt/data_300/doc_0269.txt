@@ -1,0 +1,27 @@
+====================
+Post ID: 407
+Label: minimum
+====================
+
+
+Original Text:
+
+ I just stop doing productive things, talking to people, remembering appointments,  etc. I am unemployed and almost broke but looking for work is causing me to feel like I can't swallow or get a full breath. I find that I have played video games all day, surfed Reddit or this morning I read reviews on a book that is coming out for almost 2 hours. I am not on meds though I am trying Gaba since I had some anyway. To make it even more fun, my sister is mad at me because I am "chronically self centered" because I forgot to get back to her about possibly getting together for dinner, because I am shut down.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports stopping productive activities, difficulty in social interactions, and feeling overwhelmed by job searching, which may indicate low energy and lack of interest. However, there are no explicit mentions of persistent sadness, hopelessness, or self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (stopping productive things)', '4': "Feeling tired or having little energy (feeling like I can't swallow or get a full breath)", '7': 'Trouble concentrating on things (forgetting appointments and being shut down)'}
+
+
+
+Severity Reasoning:
+
+The symptoms described suggest some level of distress and disengagement, but they do not meet the threshold for moderate or severe depression. The individual does not report persistent feelings of sadness or hopelessness, nor do they express thoughts of self-harm.

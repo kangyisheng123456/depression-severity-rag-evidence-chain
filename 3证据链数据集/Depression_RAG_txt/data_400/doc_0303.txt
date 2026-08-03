@@ -1,0 +1,27 @@
+====================
+Post ID: 468
+Label: moderate
+====================
+
+
+Original Text:
+
+Every morning I wake up and it's there on the exact same spot. This has been happening for the past 4 days and I thought I need to reach out to someone if they can help me at all? I have convinced myself I have a brain tumour, I keep feeling dissociated and completely out of it I keep touching the same spot on my head like every 20 seconds like a compulsion and it's really getting me down. When I swallow i feel as if i can feel a pulling sensation near the spot where this is happening. It's not exactly giving me a headache but it's disturbing me to which i notice it.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being disturbed and down due to a compulsive behavior related to a specific spot on their head, which suggests a level of distress. They also mention feeling dissociated and out of it, indicating potential issues with concentration and energy.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things (implied by feeling down).', '2': 'Feeling down, depressed, or hopeless (explicitly stated as getting them down).', '4': 'Feeling tired or having little energy (implied by feeling out of it).', '7': 'Trouble concentrating on things (implied by dissociation).'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant distress and compulsive behavior, which aligns with moderate depressive symptoms. The feelings of being disturbed and the compulsive nature of their actions suggest a level of impairment that is more than mild.

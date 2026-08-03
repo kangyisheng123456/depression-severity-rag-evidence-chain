@@ -1,0 +1,27 @@
+====================
+Post ID: 2726
+Label: 
+====================
+
+
+Original Text:
+
+In class, im always on edge, i cant focus on one thing for too long and i constantly scan my environment and I think they think im looking at them which im not. this also made it more awkward to talk to them. I been there for a month but im still very nervous around my peers and teachers. I know my teacher and the tutor there get nervous/uncomfortable around me, lately they haven't been talking to me much or coming up to me especially the tutor to ask if I need help  which they did before, my anxiety has gotten worse and I probably look more visibly uncomfortable than ever so that why they have barely asked if I needed help or said much to me ha! yet  seem more at ease with other people.
+
+
+
+PHQ-9 Evidence:
+
+Difficulty focusing, feeling nervous and on edge, increased anxiety, social discomfort and withdrawal, visible discomfort causing others to avoid interaction
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'7': 'Trouble concentrating on things, such as reading or watching television (difficulty focusing)', '2': 'Feeling down, depressed, or hopeless (implied by nervousness and anxiety worsening)', '4': 'Feeling tired or having little energy (implied by visible discomfort and anxiety)', '8': 'Being unusually fidgety or restless (being on edge and scanning environment)', '6': "Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down (implied by social withdrawal and perception of others' discomfort)"}
+
+
+
+Severity Reasoning:
+
+The text describes multiple symptoms occurring persistently over at least a month, including significant anxiety, social withdrawal, concentration difficulties, and visible distress affecting social interactions. These symptoms collectively suggest a high level of impairment consistent with severe depressive symptom severity as per PHQ-9 criteria.

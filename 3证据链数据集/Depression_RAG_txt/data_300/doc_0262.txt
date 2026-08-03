@@ -1,0 +1,27 @@
+====================
+Post ID: 400
+Label: mild
+====================
+
+
+Original Text:
+
+I’m tired of watching the days waste away before me because I’m so useless. I’m useless from the insomnia, the depression, anxiety and lack of motivation. My chronic illness has destroyed my life, the resulting PTSD has only made it worse. I don’t know where this post is going. I don’t know what any comments will say.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of being 'useless,' insomnia, depression, anxiety, and lack of motivation, which are indicative of depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Lack of interest or pleasure in doing things (implied by feeling useless and lack of motivation).', '2': 'Feeling down, depressed, or hopeless (explicitly stated as depression).', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (insomnia mentioned).', '4': 'Feeling tired or having little energy (implied by feeling useless and lack of motivation).', '6': 'Feeling bad about yourself, feeling like a failure (explicitly stated as feeling useless).', '7': "Trouble concentrating on things (implied by uncertainty about the post's direction)."}
+
+
+
+Severity Reasoning:
+
+The presence of multiple symptoms such as feeling useless, insomnia, and lack of motivation suggests mild depressive symptoms rather than moderate or severe.

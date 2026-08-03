@@ -1,0 +1,27 @@
+====================
+Post ID: 2228
+Label: minimum
+====================
+
+
+Original Text:
+
+I keep getting sudden, very short panic attacks. Or anxiety attacks. I'm not sure if I feel fear, I don't even know what the feeling is because I forget everything short term afterwards. They last a presumably short amount time and is the worst feeling imaginable to me. Some random thought I can never remember triggers it (it's definitely something that repeats though, it's a familiar feeling afterwards).
+
+
+
+PHQ-9 Evidence:
+
+The text describes experiencing sudden, very short panic or anxiety attacks, which may indicate feelings of fear or distress, but does not provide evidence of persistent depressive symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+The text does not clearly map to any specific PHQ-9 items, as it primarily discusses panic or anxiety rather than depressive symptoms.
+
+
+
+Severity Reasoning:
+
+The severity label of 'minimum' is reasonable because the text does not indicate the presence of any depressive symptoms as defined by the PHQ-9, such as loss of interest, feelings of hopelessness, or changes in sleep or appetite.

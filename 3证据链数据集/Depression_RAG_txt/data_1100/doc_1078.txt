@@ -1,0 +1,27 @@
+====================
+Post ID: 1554
+Label: minimum
+====================
+
+
+Original Text:
+
+Yeah, not so much. I had a minor surgery on my neck today that just used local anesthetic, so I was fully conscious for it. Everything was fine since I'm not squeamish - until I realized they needed to strap me down to make sure I didn't move. It's a delicate procedure; I understood. But I hadn't been in restraints since the medical trauma, and I completely dissociated.
+
+
+
+PHQ-9 Evidence:
+
+The individual experienced dissociation during a medical procedure, which may indicate a response to stress or trauma.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by the mention of medical trauma); Item 8: Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless (implied by the need for restraints and dissociation).
+
+
+
+Severity Reasoning:
+
+The evidence suggests a response to a specific stressor rather than ongoing depressive symptoms. The mention of dissociation indicates a reaction to a traumatic experience rather than a sustained depressive state.

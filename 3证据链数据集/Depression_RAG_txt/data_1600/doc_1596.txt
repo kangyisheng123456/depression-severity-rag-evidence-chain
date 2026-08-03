@@ -1,0 +1,27 @@
+====================
+Post ID: 2249
+Label: minimum
+====================
+
+
+Original Text:
+
+I still wake up from nightmares about beating Adams head through a wall. Its the last thing i think about before i fall asleep and the first thing i think about when i wake up. I just want to stop thinking about it but nothing seems to work. I feel like I’m a prisoner to my own brain. Literally any advice or personal experience is welcome.
+
+
+
+PHQ-9 Evidence:
+
+I still wake up from nightmares about beating Adams head through a wall. Its the last thing i think about before i fall asleep and the first thing i think about when i wake up. I just want to stop thinking about it but nothing seems to work. I feel like I’m a prisoner to my own brain.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual reports experiencing nightmares and intrusive thoughts, which indicate some level of distress. However, there is no mention of persistent depressive symptoms such as low mood, lack of interest, or feelings of worthlessness that would suggest a higher severity.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2185
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm sorry if I didn't post this in the right place and such, it'd be really comforting if someone had this as well and told me about it. edit: another way to describe it may be a million thoughts at once. it's really irritable. It's not like I'm thinking "what if" as I have seen many people describe, it's just random things, imagine 100 TV channels playing at once and you know what none of them are about or to do with you. It's also very sudden, like an attack.
+
+
+
+PHQ-9 Evidence:
+
+a million thoughts at once, really irritable, random things, sudden attacks
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual describes experiencing a high level of irritability and difficulty concentrating, which aligns with moderate depressive symptoms. The sudden onset of overwhelming thoughts suggests a significant impact on their mental state.

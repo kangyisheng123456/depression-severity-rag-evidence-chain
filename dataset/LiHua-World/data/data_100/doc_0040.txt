@@ -1,0 +1,27 @@
+Post ID: 801
+
+Label: mild
+
+Original Text:
+
+This sends me into an extreme anxiety spiral, because I'd been seeing his mother almost every weekend for nearly five years, and she does this at the drop of a hat. I understand she was just trying to protect her son, but the level of nastiness was just insane. I had to get our old counsellor - mine and N's - involved to speak to her. She said the mother is taking things seriously. I don't believe it.
+
+PHQ-9 Evidence:
+
+Extreme anxiety spiral due to interactions with his mother.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless; Item 4: Feeling tired or having little energy.
+
+Severity Reasoning:
+
+The text indicates significant anxiety and distress related to the situation, which aligns with mild depressive symptoms.
+
+Classification Rationale:
+
+The presence of anxiety and distress suggests mild depressive symptoms, but there is no indication of more severe symptoms such as persistent sadness or self-harm.
+
+Intervention Strategy:
+
+Consider counseling or therapy to address anxiety and coping strategies for dealing with family dynamics.

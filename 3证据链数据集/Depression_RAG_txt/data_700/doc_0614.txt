@@ -1,0 +1,27 @@
+====================
+Post ID: 910
+Label: moderate
+====================
+
+
+Original Text:
+
+I didn’t sleep that night and eventually was fine. Since then my anxiety has gotten worse- scary movies linger in my thoughts a little longer. I’ve had a few mini panic attacks. I can’t get intoxicated anymore Bc I don’t like my mind being In a different state. I feel like a darkness is over me and I just feel scared all the time.
+
+
+
+PHQ-9 Evidence:
+
+I didn’t sleep that night, my anxiety has gotten worse, I feel like a darkness is over me and I just feel scared all the time.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports trouble sleeping, feelings of darkness and fear, which indicate moderate depressive symptoms.

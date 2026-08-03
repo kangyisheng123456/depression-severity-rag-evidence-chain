@@ -1,0 +1,27 @@
+Post ID: 112
+
+Label: minimum
+
+Original Text:
+
+I don't know why, because it didn't bother me before I actually saw it on a screen, but I am absolutely crushed. I've asked him to hide it from me from now on and expressed how hurt it was, but I went to use his gaming system a couple of days ago and saw he was still looking it up regularly (I guess he thought I wouldn't use it - I had gone to look up something and all the searches popped up in the Bing bar). I never felt attractive to him and I know that's my own fault and insecurity and not his problem to fix. I know rationally that men like variety. But I haven't sent him nudes in probably two months now.
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being crushed and hurt due to a situation involving their partner, indicating emotional distress. They also mention feelings of insecurity about their attractiveness, which can relate to self-esteem issues.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The text indicates emotional distress and feelings of insecurity, but does not provide evidence of more severe symptoms such as persistent sadness, significant energy loss, or thoughts of self-harm. The individual does not report a total score that would classify them as having more than minimal symptoms.
+
+Classification Rationale:
+
+Given the expressed feelings of hurt and insecurity, the individual may be experiencing mild emotional distress. However, the absence of more severe symptoms and the overall tone of the text suggest that their experience does not meet the criteria for mild or higher severity classifications.
+
+Intervention Strategy:
+
+Encourage the individual to engage in self-care activities, seek support from friends or family, and consider talking to a mental health professional if feelings of distress persist.

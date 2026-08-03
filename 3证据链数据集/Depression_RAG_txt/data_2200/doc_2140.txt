@@ -1,0 +1,27 @@
+====================
+Post ID: 2138
+Label: 
+====================
+
+
+Original Text:
+
+I had a moment earlier when I was setting up for the night that I kinda, realized that life hasn't quite gone to plan, huh? [Handy dandy storage box! Nobody questions someone carrying an awkwardly large <url> Anyway, my bedroll is one of the only real constants in my life at the moment, and I kinda wanted to share it. I'd imagine that for others who are in less than ideal situations that your bedroll, or whatever sleeping arrangement you have is in some way special to you--anyone else wanna share what bed looks like for you tonight?
+
+
+
+PHQ-9 Evidence:
+
+I realized that life hasn't quite gone to plan.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a moment of realization that life is not going as planned, which may suggest feelings of disappointment or sadness. However, there are no indications of persistent depressive symptoms or significant impairment.

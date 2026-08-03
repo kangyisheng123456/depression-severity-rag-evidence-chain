@@ -1,0 +1,27 @@
+====================
+Post ID: 523
+Label: minimum
+====================
+
+
+Original Text:
+
+CW: mentions of self-harm, suicide I feel so overwhelmed. The flashbacks, the panic attacks, being triggered so easily, sometimes by mere words alone. I get so entrenched in my flashbacks that I can barely medicate myself, and my friend has to intervene and give me a good dose of clonazepam to get me out of it. I can't talk about my trauma, it sends me straight into a state of anxiety and panic.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions feelings of being overwhelmed, experiencing flashbacks, panic attacks, and difficulty in self-medication, which may indicate distress but does not provide specific frequency information for all nine PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Feeling overwhelmed (related to feeling down, depressed, or hopeless)', '3': 'Panic attacks (related to trouble sleeping)', '4': 'Feeling overwhelmed (related to feeling tired or having little energy)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Difficulty talking about trauma (related to trouble concentrating)', '8': 'Not mentioned', '9': 'Mentions of self-harm and suicide (important safety signal)'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant distress and mentions self-harm, which is a critical safety signal. However, it lacks specific frequency data for all symptoms to classify as moderate or severe.

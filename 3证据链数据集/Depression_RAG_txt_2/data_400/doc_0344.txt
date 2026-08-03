@@ -1,0 +1,27 @@
+Post ID: 2507
+
+Label: severe
+
+Original Text:
+
+I tried multiple times to get him to join in on the fun but my attempts unintentionally put him on the spot and had the reverse effect. Truthfully, I got distracted after a while trying to get lucky. I feel guilty because I don't know how to help him in those situations. What if anything can I do to help him come out of his shell? Should I just let him be?
+
+PHQ-9 Evidence:
+
+Feelings of guilt about not being able to help him and concerns about his social engagement.
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+Severity Reasoning:
+
+The expression of guilt and concern for another's well-being may indicate a deeper emotional struggle, which aligns with severe depressive symptoms.
+
+Classification Rationale:
+
+The presence of feelings of guilt and concern for another's emotional state suggests significant distress, which supports the classification of severe.
+
+Intervention Strategy:
+
+Encourage open communication and suggest professional support for both individuals involved.

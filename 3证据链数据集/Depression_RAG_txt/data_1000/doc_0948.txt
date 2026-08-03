@@ -1,0 +1,27 @@
+====================
+Post ID: 1377
+Label: moderate
+====================
+
+
+Original Text:
+
+And my nightmares are a terrifying mix of intense body horror and trauma flashbacks. So I wake up even more tired and in pain which makes me miserable during the day. So now I'm having my chronic pain flaring up, my other PTSD symptoms kicking my ass, my other mental illnesses acting up, and on top of that I'm too tired from the nightmares to do anything about it. I just can't fucking win. I'm so so tired.
+
+
+
+PHQ-9 Evidence:
+
+Nightmares causing tiredness and pain, chronic pain flaring up, PTSD symptoms, feeling miserable during the day, and excessive tiredness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant tiredness and pain due to nightmares and chronic pain, which indicates a moderate level of distress and impairment in daily functioning.

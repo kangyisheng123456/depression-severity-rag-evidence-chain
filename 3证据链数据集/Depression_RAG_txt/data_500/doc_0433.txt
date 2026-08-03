@@ -1,0 +1,27 @@
+====================
+Post ID: 656
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm 29 and I've just committed to moving into a shared apartment in my city centre. I've never lived in a place like this before because it's an en-suite with my own double bedroom and bathroom, but the kitchen and lounge is shared with about 15 other 'profressionals' It's right in the centre of a bustling city near all the bars and music venues. I've always lived in the suburbs but I've always felt a bit disconnected from everything because most of my (limited) social life takes place in the city centre. But now I'm scared because I'm such an introvert and there's going to be lots of people around all the time and I'm worried I've made a mistake. Another big worry of mine is that my ex best friend lives just a few streets away from where I will be living and we are going to be sharing the same supermarket etc.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of fear and worry about moving into a shared apartment and being around many people, indicating some level of anxiety. However, there are no explicit mentions of depressive symptoms such as persistent sadness, loss of interest, or other PHQ-9 symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Fear of being around many people (related to little interest or pleasure in doing things)', '2': 'Worry about making a mistake (related to feeling down, depressed, or hopeless)'}
+
+
+
+Severity Reasoning:
+
+The individual expresses some anxiety and fear about their new living situation, but there are no clear indications of depressive symptoms as defined by the PHQ-9. The concerns mentioned do not meet the criteria for mild depressive symptoms.

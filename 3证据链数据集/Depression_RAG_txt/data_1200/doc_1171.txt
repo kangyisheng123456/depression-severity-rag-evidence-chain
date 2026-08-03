@@ -1,0 +1,27 @@
+====================
+Post ID: 1681
+Label: minimum
+====================
+
+
+Original Text:
+
+Hi there, Wall of text: I moved to the area for a job transfer, but that was completely botched and I had to find a new job. My initial start date was 2/12, but a hospital stay from 2/9-2/19 messed with that. I *finally* get to start on Monday (3/12), but in addition to not having had a proper paycheck in over a month, ~~I've only got a package of eggs left~~.
+
+
+
+PHQ-9 Evidence:
+
+not having had a proper paycheck in over a month
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 4: Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The evidence suggests a potential impact on energy levels due to financial stress, but does not indicate the presence of multiple depressive symptoms.

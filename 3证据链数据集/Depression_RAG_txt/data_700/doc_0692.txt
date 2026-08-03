@@ -1,0 +1,27 @@
+====================
+Post ID: 1023
+Label: minimum
+====================
+
+
+Original Text:
+
+I matched with a girl who I thought was pretty on a dating app. I said hi first, and she replied. We went on to introduce ourselves and ask basic questions such as what we do, whats our favorite food, music, and things like that. Then we decided to meet up in real life. I forgot whether it was me or her who suggested that we meet up.
+
+
+
+PHQ-9 Evidence:
+
+The text describes a positive interaction on a dating app, including introductions and basic questions, with no mention of depressive symptoms or negative feelings.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms or negative emotional states supports the classification of minimum severity.

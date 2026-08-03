@@ -1,0 +1,27 @@
+====================
+Post ID: 912
+Label: mild
+====================
+
+
+Original Text:
+
+Yo, straight up. I am so goddamn sick of it. Yeah, its fine, I will wake tomorrow and do the work moving forward, but life is honestly the most pointless bullshit ever. Tomorrow my social worker comes. I just got rejected for a program I was kind of counting on.
+
+
+
+PHQ-9 Evidence:
+
+Feeling down, depressed, or hopeless. Trouble concentrating on things, such as reading or watching television.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and frustration with life, indicating a low mood. The mention of being 'sick of it' and life being 'pointless' suggests a level of emotional distress that aligns with mild depressive symptoms.

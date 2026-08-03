@@ -1,0 +1,27 @@
+Post ID: 265
+
+Label: mild
+
+Original Text:
+
+I've been crying myself to sleep ever since I came back. I'm scared something terrible will happen to them and I can't stop feeling guilty about cutting contact with them for the past several months. My mind keeps replaying awful scenarios over and over again. I can't stop thinking about these terrible thoughts. :(
+
+PHQ-9 Evidence:
+
+Crying, feeling scared, guilt about cutting contact, replaying awful scenarios, persistent negative thoughts.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied by crying and guilt).', '3': 'Not explicitly mentioned.', '4': 'Feeling tired or having little energy (implied by crying and emotional distress).', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself, feeling like a failure (guilt about cutting contact).', '7': 'Trouble concentrating on things (implied by replaying awful scenarios).', '8': 'Not explicitly mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself (not explicitly mentioned, but persistent negative thoughts could imply distress).'}
+
+Severity Reasoning:
+
+The individual expresses feelings of guilt, fear, and persistent negative thoughts, which align with mild depressive symptoms. The emotional distress is evident but does not indicate a higher severity level.
+
+Classification Rationale:
+
+The presence of crying, guilt, and negative thoughts suggests mild depressive symptoms, fitting the criteria for a mild classification based on the PHQ-9 scoring guidelines.
+
+Intervention Strategy:
+
+Encourage seeking support from friends or family, consider talking to a mental health professional, and explore coping strategies such as mindfulness or journaling to process feelings.

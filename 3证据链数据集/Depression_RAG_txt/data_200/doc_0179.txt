@@ -1,0 +1,27 @@
+====================
+Post ID: 290
+Label: minimum
+====================
+
+
+Original Text:
+
+It does eventually pass once i realise they are sticking by me. Some just cant stick it out which is fair enough. I find it frustrating though as i have just drove someone away who i really liked. He has ended up deleting and blocking me as he didnt at all help with reassurance which just made my mind go into overdrive creating scenarios that were probably non existent. Does anybody else deal with this?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of frustration and anxiety related to interpersonal relationships, but does not indicate persistent depressive symptoms such as low mood, loss of interest, or significant changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Frustration and anxiety about relationships, but not explicitly feeling down or hopeless.', '3': 'Not mentioned', '4': 'Frustration may imply some tiredness, but not explicitly stated.', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Anxiety about scenarios created in the mind, but not trouble concentrating as per PHQ-9 definition.', '8': 'Not mentioned', '9': 'No thoughts of self-harm or death.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of significant depressive symptoms as defined by the PHQ-9. The feelings expressed are more related to frustration and anxiety rather than clinical depression.

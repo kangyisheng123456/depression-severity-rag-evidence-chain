@@ -1,0 +1,27 @@
+====================
+Post ID: 212
+Label: severe
+====================
+
+
+Original Text:
+
+My stress tolerance was already at a zero and I was contemplating suicide a lot, i didn’t want to see where that would lead me and I didn’t want to do that to my brothers. I was incredibly lucky and got referred to a good psychologist that I like. He’s helping me through the problems of getting rehabilitation welfare, which is a hassle because I constantly have to talk to new counselors, psychologists and psychiatrists which triggers breakdowns. I hate talking about myself to strangers, I’m not ashamed at all, I just hate having to share how I truly feel with strangers. It makes it so real.
+
+
+
+PHQ-9 Evidence:
+
+Contemplating suicide, stress tolerance at zero, triggers breakdowns when talking to new counselors, difficulty sharing feelings with strangers.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.', 'item_4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress, including suicidal thoughts and a complete lack of stress tolerance, indicating severe depressive symptoms.

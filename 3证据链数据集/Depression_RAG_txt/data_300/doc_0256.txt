@@ -1,0 +1,27 @@
+====================
+Post ID: 392
+Label: minimum
+====================
+
+
+Original Text:
+
+this was something he did with my mom as well when they were together, just as some sort of weird game, but it's till like kinda invasive, right? there was also a game called try to get out, he'd pin me down or hold me in various positions and i'd have to try to get out. he'd kiss my neck sometimes too even though i didnt really want him to, "neck kisses". i'm pretty sure i expressed my discomfort and he was pretty dismissive for at least a while, although it stopped at some point, but i was at least 9 or something and this stuff was still going on. my grandma says he treats me more like a wife than a daughter.
+
+
+
+PHQ-9 Evidence:
+
+The text describes feelings of discomfort and invasive behavior from a family member, but does not explicitly mention symptoms such as persistent sadness, loss of interest, or other depressive symptoms as outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms that align with the PHQ-9 criteria. While there are indications of discomfort and inappropriate behavior, these do not meet the threshold for depressive symptom severity.

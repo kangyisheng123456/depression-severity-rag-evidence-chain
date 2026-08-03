@@ -1,0 +1,27 @@
+====================
+Post ID: 572
+Label: minimum
+====================
+
+
+Original Text:
+
+<url> To learn more about what my disabilities are like for me, you can read this post. <url> in it I talk about the loneliness. I really am scared. Posting here helped before, but I think just getting everything out helps more than anything, so thanks for taking time to read.
+
+
+
+PHQ-9 Evidence:
+
+talk about the loneliness
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (implied loneliness)
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of loneliness, which may suggest some level of emotional distress, but does not provide evidence of more severe depressive symptoms.

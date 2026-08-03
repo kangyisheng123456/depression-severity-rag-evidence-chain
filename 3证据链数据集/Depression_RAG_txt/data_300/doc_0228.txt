@@ -1,0 +1,27 @@
+====================
+Post ID: 361
+Label: moderate
+====================
+
+
+Original Text:
+
+My sleep patterns are erratic because I don't want to sleep anymore. Is it normal to have PTSD with nightmares EVERY time I sleep? Every time? My psychologist has started trying to slowly desensitize me by showing me pictures and videos of what disturbs me: this is currently making things worse. How long until I start to see improvements?
+
+
+
+PHQ-9 Evidence:
+
+Erratic sleep patterns, not wanting to sleep, experiencing nightmares every time I sleep, feeling that the current treatment is making things worse.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned.', '2': 'Feeling down, depressed, or hopeless (implied by not wanting to sleep).', '3': 'Trouble falling or staying asleep (erratic sleep patterns).', '4': 'Feeling tired or having little energy (implied by not wanting to sleep).', '5': 'Not explicitly mentioned.', '6': 'Feeling bad about yourself (implied by the distress caused by treatment).', '7': 'Trouble concentrating on things (implied by the distress and focus on nightmares).', '8': 'Not explicitly mentioned.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself (not explicitly mentioned, but the distress may imply a risk).'}
+
+
+
+Severity Reasoning:
+
+The individual reports significant distress related to sleep disturbances and PTSD symptoms, which suggests moderate depressive symptoms. The mention of nightmares and the impact of treatment on their mental state indicates a level of impairment consistent with moderate severity.

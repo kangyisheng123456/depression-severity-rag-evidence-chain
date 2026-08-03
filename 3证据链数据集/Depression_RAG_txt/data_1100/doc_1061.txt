@@ -1,0 +1,27 @@
+====================
+Post ID: 1528
+Label: moderate
+====================
+
+
+Original Text:
+
+I also want to set the record straight with my family. What should I do? Tldr : I dislike my mom for legitimate reasons. She's telling my family it's because my head is all messed up from my mental illness. It's gotten back to me and is making me angry and making me feel victimized and weird about myself all over again.
+
+
+
+PHQ-9 Evidence:
+
+Feeling angry and victimized about family dynamics and mental illness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anger and victimization, which may indicate a level of distress consistent with moderate depressive symptoms.

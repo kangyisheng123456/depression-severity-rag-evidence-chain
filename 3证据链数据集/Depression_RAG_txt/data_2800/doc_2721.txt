@@ -1,0 +1,27 @@
+====================
+Post ID: 2723
+Label: 
+====================
+
+
+Original Text:
+
+**tl;dr: My BF has a dirty house. Never cleans his private room or bathroom even if I've told him to. After 2yrs I'm fed up and grossed out. I don't know what to do anymore! **
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being fed up and grossed out due to their boyfriend's dirty house, which may indicate feelings of hopelessness or frustration.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The expression of being fed up and grossed out suggests significant emotional distress related to the situation, which aligns with severe depressive symptoms.

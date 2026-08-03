@@ -1,0 +1,27 @@
+====================
+Post ID: 1344
+Label: minimum
+====================
+
+
+Original Text:
+
+Be ready to contribute (reasonably). B - Calmly, with neutral to negative vocabulary and intonation express dissatisfaction with certain behavior, action or outcome of action and politely ask not to repeat same behavior/action/make sure particular outcome doesn’t repeat again. Make sure message was audible and comprehended and if necessary still calmly repeat again Be ready for calm reasonable discussion in case of decline. C - Harsh, sudden, loud expression of dissatisfaction.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses dissatisfaction with certain behaviors and actions, indicating a level of emotional distress, but does not explicitly mention symptoms of depression such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating that there are no significant depressive symptoms present based on the provided text.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2518
+Label: severe
+====================
+
+
+Original Text:
+
+Only self-diagnosed as OCD until my eventual downfall. A series of events in late 2016 led me into an intense, insidious cycle of anxious rumination and fear. DPDR arose from this maelstrom of angst, something who's existence I was completely unaware of, particularly as to being related to anxiety. My perceptual world changed, my reality became crisp, shiny, radiant yet also incredibly surreal. And there I was, thrust into the middle of a world so overwhelmingly vivid that I yet felt so overwhelmingly absent from.
+
+
+
+PHQ-9 Evidence:
+
+intense, insidious cycle of anxious rumination and fear; feeling overwhelmingly absent; perceptual world changed; reality became crisp, shiny, radiant yet also incredibly surreal
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'anxious rumination and fear', '2': 'feeling overwhelmingly absent', '3': 'perceptual world changed', '4': 'intense cycle of anxiety', '9': 'feeling of being absent from reality'}
+
+
+
+Severity Reasoning:
+
+The text describes a significant level of anxiety and a profound sense of disconnection from reality, which aligns with severe depressive symptoms.

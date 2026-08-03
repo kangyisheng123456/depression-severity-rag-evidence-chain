@@ -1,0 +1,27 @@
+Post ID: 366
+
+Label: moderate
+
+Original Text:
+
+I dwell on negativity quite easily and am I easily impressionable to brooding. I tend to express myself intensely to people without realizing it, giving the wrong impression because it's natural for me to be intense, but I am also quite composed and can for the most part be 'chill' but it's just that I only have two parts to me, a 'chill' way of expressing myself, and a passionate/intense way of expressing myself, so I come off the wrong way without realizing it when I think I'm being normal. People say that I'm a great person and easily liked but I don't realize sometimes how my expression and tone may come off, and people naturally give me a benefit of a doubt that I'm just passionate. My jealousy is extreme, and it causes me to be a questioning type but I use subtle ways to get information so it appears as normal a  question because I have attachment issues and fear of loss. There is more to explain but I got to the bare bottom of the issue after realizing these habits.
+
+PHQ-9 Evidence:
+
+The text indicates feelings of negativity, brooding, extreme jealousy, attachment issues, and fear of loss, which suggest emotional distress. The individual expresses a lack of awareness about how their intense expressions may affect others, indicating potential issues with self-esteem and interpersonal relationships.
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual describes significant emotional struggles, including intense feelings of jealousy and attachment issues, which can contribute to a moderate level of depressive symptoms. The awareness of these issues suggests a level of introspection but also indicates ongoing distress.
+
+Classification Rationale:
+
+The presence of multiple symptoms related to emotional distress and interpersonal difficulties aligns with a moderate classification on the PHQ-9 scale, as the individual experiences notable challenges but does not indicate severe impairment or suicidal thoughts.
+
+Intervention Strategy:
+
+Consider engaging in cognitive-behavioral therapy (CBT) to address negative thought patterns and improve emotional regulation. Mindfulness practices may also help in managing intense emotions and enhancing self-awareness.

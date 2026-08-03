@@ -1,0 +1,27 @@
+====================
+Post ID: 191
+Label: mild
+====================
+
+
+Original Text:
+
+I didn't understand why he wanted to get me an erection, and I certainly didn't want him to do that to me, but he did. I think I was around 11 at the time It's been 10 years. My relationship with that cousin isn't a bad one as of now. Remembering all these things has caused me some distress, even though I doubt if this event qualifies as abuse...
+
+
+
+PHQ-9 Evidence:
+
+The text indicates distress related to past experiences, which may suggest feelings of sadness or emotional pain.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses distress and reflects on past experiences that have caused emotional pain, which aligns with mild depressive symptoms.

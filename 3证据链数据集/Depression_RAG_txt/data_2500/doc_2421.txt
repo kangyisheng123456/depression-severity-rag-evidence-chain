@@ -1,0 +1,27 @@
+====================
+Post ID: 2423
+Label: 
+====================
+
+
+Original Text:
+
+We are making a one hour documentary for BBC One Children in Need on what it’s like to be young and homeless in the UK. Part presented by Stacey Dooley, we hope that a film centered on young people’s experiences will not only shed light on this often hidden population but also raise awareness around the need for greater support and understanding. Whether you’re sofa surfing, in a hostel or having to consider sleeping rough, we’d like to hear from you. All contact will be confidential and doesn’t mean you have to take part, we’d just like to hear about your experiences.
+
+
+
+PHQ-9 Evidence:
+
+The text discusses young people's experiences with homelessness, including sofa surfing, staying in hostels, or considering sleeping rough. However, it does not mention any specific depressive symptoms or feelings of sadness, hopelessness, or other related issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any specific depressive symptoms or feelings in the text supports a classification of 'minimum' severity, as there are no indications of depressive experiences.

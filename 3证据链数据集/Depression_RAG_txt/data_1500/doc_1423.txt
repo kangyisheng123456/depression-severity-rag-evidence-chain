@@ -1,0 +1,27 @@
+====================
+Post ID: 2026
+Label: moderate
+====================
+
+
+Original Text:
+
+And I’ve come unglued over absolutely nothing in the past, but I will seize upon something in these moments, anything, and the vein of anxiety erupts like a volcano and I can’t breathe I’m shaking I’m numb. And he is there just reminding me, gently... this isn’t happening right now. This is your past, this isn’t our present. I’ve never lied to you. I’ve always kept my promises to you.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of anxiety, shaking, numbness, and a sense of being overwhelmed, which suggests emotional distress. The mention of past experiences impacting the present may imply feelings of hopelessness or being unable to cope with current situations.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things. (implied by emotional distress) 2. Feeling down, depressed, or hopeless. (implied by reference to past experiences) 3. Trouble falling or staying asleep, sleeping too much, or waking too early. (implied by anxiety and shaking) 4. Feeling tired or having little energy. (implied by emotional distress) 5. Poor appetite or overeating. (not explicitly mentioned) 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down. (implied by emotional distress) 7. Trouble concentrating on things, such as reading or watching television. (implied by anxiety) 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless. (implied by shaking and anxiety) 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way. (not explicitly mentioned)
+
+
+
+Severity Reasoning:
+
+The presence of significant anxiety, feelings of being overwhelmed, and emotional distress suggests moderate depressive symptoms. The individual is experiencing distress that affects their ability to cope with current situations, which aligns with moderate severity.

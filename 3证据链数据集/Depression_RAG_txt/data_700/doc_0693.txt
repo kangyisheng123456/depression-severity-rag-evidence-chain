@@ -1,0 +1,27 @@
+====================
+Post ID: 1017
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm living in my car right now which sucks because the radiator just got a hole in it and now I can't keep the AC on at night. I'm working a full time job but I'm not making enough to rent an apartment or even a hotel. What I need is some food. Something portable that won't need refrigeration. I'm former Army so I'm used to MRE's but I don't have anywhere local to get them.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being overwhelmed by their current living situation and financial struggles, but does not explicitly mention feelings of depression, hopelessness, or other specific symptoms from the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Implied by the stress of living in a car and financial issues', '5': 'Mention of needing food, indicating possible poor appetite', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual does not report specific depressive symptoms from the PHQ-9, and while they express stress and difficulty, there is no indication of significant depressive feelings or behaviors.

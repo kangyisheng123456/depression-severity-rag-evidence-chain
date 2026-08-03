@@ -1,0 +1,27 @@
+====================
+Post ID: 43
+Label: severe
+====================
+
+
+Original Text:
+
+She still invites me to things and hasn't started dating anyone else (or even talked about it), but frankly, I'm starting to feel kind of pathetic asking her to hang out after she turned me down for the date. I do like her as a friend, but have started thinking of her as more than that and it's hard for me to ignore that when we spend time together. It's even starting to affect my self-esteem a bit, because usually if someone turns me down (no matter how reasonable the excuse) I just move on to someone else and spend less time with them, but it's a bit harder when that person is already your friend. My questions are: should I just give up on the potential of a romantic future with this person, or is it possible she's still feeling things out (like she says)? And regardless of this, should I start spending less time with her/stop inviting her to things (even if just for my own sake)?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being 'pathetic' and mentions that the situation is affecting their self-esteem, which indicates feelings of worthlessness. There is also a sense of emotional distress related to the rejection and difficulty in moving on from the friend, suggesting a struggle with emotional regulation.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant emotional distress and feelings of worthlessness, which align with severe depressive symptoms. The impact on self-esteem and the difficulty in moving on from the situation suggest a deeper level of emotional struggle.

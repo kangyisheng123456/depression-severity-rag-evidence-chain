@@ -1,0 +1,27 @@
+====================
+Post ID: 165
+Label: severe
+====================
+
+
+Original Text:
+
+My problems started after my first panic attack which had happened in October. After that I had a lot of anxiety about my heart (bp 140/90) I was medicated with Zoloft for a while, it helped but I didn't want to become dependent on it and I had a lot of side effects. My bp with Zoloft was around 120/70 After some weeks the anxiety came back with horror, fear of the death and lump in a neck, stiffness in chest. My blood thyroid hormones were measured, everything's perfect.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates symptoms of anxiety, fear of death, and physical symptoms such as stiffness in the chest and a lump in the neck, which may relate to feelings of hopelessness and distress. However, it does not provide specific frequency information for the nine PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Fear of death may relate to feeling down or hopeless.', '3': 'Stiffness in chest may relate to trouble sleeping or feeling tired.', '4': 'Mention of anxiety and physical symptoms suggests low energy.', '5': 'Not explicitly mentioned', '6': 'Fear of death and anxiety may relate to feeling bad about oneself.', '7': 'Not explicitly mentioned', '8': 'Physical symptoms may suggest restlessness or anxiety.', '9': 'Fear of death indicates thoughts of self-harm.'}
+
+
+
+Severity Reasoning:
+
+The presence of significant anxiety, fear of death, and physical symptoms suggests a high level of distress, which aligns with severe depressive symptoms.

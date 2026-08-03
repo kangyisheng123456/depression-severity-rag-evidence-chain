@@ -1,0 +1,27 @@
+====================
+Post ID: 1203
+Label: moderate
+====================
+
+
+Original Text:
+
+I was cleaning my house with bleach, got a nasty burn in my throat when I woke up the next day. Day later it went away, but the day after that I got the worst body aches, chills, 100.6 fever, and dizziness for 2 days. It all cleared up but I have had this dry cough for 4 days now with no relief, it keeps me up at night, and I go into these coughing fits. What should I Do? I can't see a doctor for 2 more weeks as I am out of town on a job, i think I am a hypocongiract so ii worry a lot lol.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses worry about their health and mentions feeling a lot, indicating possible anxiety related to their symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by worry about health); Item 4: Feeling tired or having little energy (implied by body aches and chills); Item 7: Trouble concentrating on things (implied by worry and distraction from symptoms).
+
+
+
+Severity Reasoning:
+
+The individual shows signs of distress and worry about their health, which can be associated with moderate depressive symptoms, especially given the context of physical illness and anxiety.

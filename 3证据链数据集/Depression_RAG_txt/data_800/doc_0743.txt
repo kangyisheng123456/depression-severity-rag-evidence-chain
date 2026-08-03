@@ -1,0 +1,27 @@
+====================
+Post ID: 1085
+Label: minimum
+====================
+
+
+Original Text:
+
+Due to daughters older sibling and mother being the type that craves and feeds on enormous emotional attention, I am realizing how she's ended up making herself smaller and downplaying her own problems to not "add to the burden". AFAIK there has been no physical abuse, but there has been geographical and emotional abandonment from mother and brother, and probably a feeling of emotional abandonment from myself. She's smart and ambitious, but unfortunately totally lacking in self-confidence and has a habit of choosing away people and situations. I realize that through a life of undiagnosed ADD I've adopted a myriad of "bad habits" I will need to address for both mine and our sakes, as well as a ton of structure etc that need to be put in place. In that frame it would be very helpful to start at an end that benefits both of us, or at the very least doesn't exacerbate her PTSD.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a lack of self-confidence and emotional abandonment, but does not provide specific symptoms or frequency of occurrence related to the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Downplaying her own problems', '2': 'Feeling of emotional abandonment', '4': 'Lacking in self-confidence'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests some emotional struggles, but does not indicate the presence of significant depressive symptoms as defined by the PHQ-9. There are no clear indicators of persistent sadness, loss of interest, or other symptoms that would suggest a higher severity.

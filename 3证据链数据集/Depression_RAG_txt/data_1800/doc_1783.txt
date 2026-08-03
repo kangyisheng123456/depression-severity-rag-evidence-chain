@@ -1,0 +1,27 @@
+====================
+Post ID: 2519
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm currently between jobs and looking to make money in any way I can, so I was wondering if anyone would be interested in buying a cross stitch commission from me. I can do any type of pattern or design, in various sizes. Here are some examples of things I've made: <url> I would really appreciate any help I can get! Times are rough and my mental health is not great right now, so it would be nice to have something to work on that would also help me pay my bills and medical expenses!
+
+
+
+PHQ-9 Evidence:
+
+my mental health is not great right now
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual indicates that their mental health is not great, which suggests some level of depressive symptoms, but does not provide enough detail to classify as mild or higher.

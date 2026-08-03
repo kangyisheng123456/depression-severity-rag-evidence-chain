@@ -1,0 +1,27 @@
+====================
+Post ID: 258
+Label: minimum
+====================
+
+
+Original Text:
+
+But right now i am scared. Tl/Dr: my kids and I are about to lose our apartment due to a sudden loss of income. Need help in the next few days to make the rent. Please help. Need at least $440 to make it
+
+
+
+PHQ-9 Evidence:
+
+The text expresses fear and concern about losing an apartment due to financial issues, but does not indicate persistent depressive symptoms such as loss of interest, sadness, or energy issues over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses fear related to a situational stressor (financial instability) rather than symptoms of depression as defined by the PHQ-9. There are no indications of persistent depressive symptoms.

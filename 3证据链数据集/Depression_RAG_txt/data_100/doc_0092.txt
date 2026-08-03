@@ -1,0 +1,27 @@
+====================
+Post ID: 150
+Label: mild
+====================
+
+
+Original Text:
+
+Why is this the hardest month? Is it that the nerves have cleared, minute by minute anxiety calmed, hopelessness resolved, and now I have to sit a grieve a person I made up in my head? The person I convinced myself he was is so much more attractive than the reality of what he was. He is 27, I’m 25, and now he’s targeting 21 year olds. I am broken but I am piecing myself together.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of being broken and the process of piecing oneself together, which suggests emotional distress. The mention of anxiety and hopelessness indicates a struggle with depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual describes feelings of hopelessness and emotional distress, which align with mild depressive symptoms. The overall tone suggests a struggle but also a degree of self-awareness and coping.

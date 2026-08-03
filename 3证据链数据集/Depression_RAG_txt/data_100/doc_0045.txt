@@ -1,0 +1,27 @@
+====================
+Post ID: 70
+Label: minimum
+====================
+
+
+Original Text:
+
+So I'm currently in a decision if I suffer from social anxiety or not. If I can I will ask ny step mom tonight as we like to watch TV at night diwn stairs with a cuo of tea but thats if she doesn't go to bed straight away. I know I'm too scared and will just freeze up to ask her to stay down. I want to tell my step mom because I know she will tell my dad, I wouldn't be able to tell anyone else accept for my nan. I'm in a really tough situation right now as I want to see a doctor or therapist about this but I need to tell someone first.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of fear and anxiety about discussing personal issues with family members, indicating a level of distress. However, it does not explicitly mention symptoms that align with the PHQ-9 items such as persistent sadness, loss of interest, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Not mentioned', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Fear of discussing feelings indicates trouble concentrating on personal issues.', '8': 'Feeling scared and freezing up could suggest restlessness or anxiety, but not directly related to PHQ-9 item.', '9': 'No thoughts of self-harm or death mentioned.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses anxiety and fear about discussing their feelings, but there are no clear indicators of depressive symptoms as defined by the PHQ-9. The absence of symptoms such as persistent sadness or loss of interest supports a classification of minimum.

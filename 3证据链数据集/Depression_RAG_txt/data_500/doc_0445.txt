@@ -1,0 +1,27 @@
+====================
+Post ID: 678
+Label: mild
+====================
+
+
+Original Text:
+
+I'm looking for some encouragement to get through a phase where I currently just want everything to be over. Im so tired of thinking about things over and over. Was it sexual abuse or wasn't it, should I move out or shouldn't I. All while I have less and less brain space to devote to schoolwork. People who have gone through this phase what did you do to get through it.
+
+
+
+PHQ-9 Evidence:
+
+I currently just want everything to be over. I'm so tired of thinking about things over and over. I have less and less brain space to devote to schoolwork.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of hopelessness and fatigue, along with difficulty concentrating, which aligns with mild depressive symptoms. The mention of wanting everything to be over indicates a level of distress that is concerning but does not meet the criteria for moderate or severe depression.

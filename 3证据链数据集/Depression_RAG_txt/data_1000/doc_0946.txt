@@ -1,0 +1,27 @@
+====================
+Post ID: 1383
+Label: minimum
+====================
+
+
+Original Text:
+
+If this is all I'm going to experience side-effect wise, then I regret not starting earlier. I really hope this will help with the anxiety, panic disorder, and depression. What are your experiences with antidepressants? Does it get worse? I just can't wait to start actually feeling like myself again.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire to feel like oneself again and mentions anxiety, panic disorder, and depression, but does not provide specific symptoms or their frequency.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items can be directly mapped due to lack of detailed symptom frequency information.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating none or minimal depressive symptoms, which aligns with the absence of specific depressive symptoms in the text.

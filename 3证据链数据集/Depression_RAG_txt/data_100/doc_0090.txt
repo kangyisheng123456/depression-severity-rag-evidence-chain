@@ -1,0 +1,27 @@
+====================
+Post ID: 143
+Label: mild
+====================
+
+
+Original Text:
+
+I wish I could go back and just not fuck up so horribly. I was begged not to go out on this date from tinder. My friend was raped off tinder and told me all guys want are sex off tinder. I had talked to my assaulter and told him I didn't want to be touched and he was fine with it and seemed perfectly normal. I'm so stupid.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of regret, self-blame, and distress related to a negative experience, which may indicate mild depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of regret and self-blame, which align with mild depressive symptoms. However, there is no indication of more severe symptoms such as persistent sadness or thoughts of self-harm.

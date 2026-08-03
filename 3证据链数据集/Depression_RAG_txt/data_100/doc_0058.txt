@@ -1,0 +1,27 @@
+====================
+Post ID: 98
+Label: moderate
+====================
+
+
+Original Text:
+
+I can't tell if that's me being a toxic person or not, and I feel guilty for feeling relieved. We were such good friends once, but I have to admit we hadn't talked about art or writing (the things that made us friends) for years. My anxiety has muddied the waters, and maybe all my shit and all my emotional abuse crap did ruin everything and it was all my fault. Maybe I did end things because I'd felt blamed for 2 months straight and just wanted to get away from the anxiety it was all causing me. Maybe I should have been the one to grovel, because I'd fucked up so bad over the situation.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of guilt, anxiety, and self-blame, indicating emotional distress. The individual reflects on their past relationships and acknowledges feelings of being overwhelmed by anxiety and emotional issues.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Guilt and self-blame suggest a lack of interest in relationships.', '2': 'Feeling guilty and anxious indicates feelings of being down or hopeless.', '4': 'The mention of feeling overwhelmed suggests low energy.', '6': 'Self-blame and feelings of having ruined relationships indicate negative self-perception.', '7': 'The individual struggles to concentrate on their feelings and the situation.', '9': 'There are indications of distress, but no explicit mention of self-harm or suicidal thoughts.'}
+
+
+
+Severity Reasoning:
+
+The presence of guilt, anxiety, and self-blame, along with feelings of being overwhelmed, aligns with moderate depressive symptoms. The individual is reflecting on their emotional state and relationships, indicating a significant level of distress.

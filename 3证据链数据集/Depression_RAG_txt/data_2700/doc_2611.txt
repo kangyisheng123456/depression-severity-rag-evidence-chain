@@ -1,0 +1,27 @@
+====================
+Post ID: 2601
+Label: 
+====================
+
+
+Original Text:
+
+Before it happened I had been good friends with him and I admired him a lot as a child. I don't want to ruin his life, and whenever I meet him I act normal and happy. When I talk about him I smile and act normal. Sometimes I feel like I can forgive him for what happened, but sometimes I have nightmares and I feel dirty. I think of what happened a lot.
+
+
+
+PHQ-9 Evidence:
+
+Sometimes I feel like I can forgive him for what happened, but sometimes I have nightmares and I feel dirty. I think of what happened a lot.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates some feelings of distress and nightmares, but does not provide evidence of persistent depressive symptoms or significant impairment in functioning. The individual is able to act normal and happy when meeting the person mentioned, suggesting that the symptoms are not severe.

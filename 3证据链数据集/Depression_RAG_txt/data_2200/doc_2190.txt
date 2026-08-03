@@ -1,0 +1,27 @@
+====================
+Post ID: 2188
+Label: 
+====================
+
+
+Original Text:
+
+I have the scars, medical records, injuries, memories, and nightmares. I know it's caused me to suffer from CPTSD. But has it caused me to lose my mind? I can't remember agreeing to dismiss. I don't understand the response email, and I refuse to assign meaning by reading into her response.
+
+
+
+PHQ-9 Evidence:
+
+I have the scars, medical records, injuries, memories, and nightmares.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates experiences of suffering and distress, but does not provide specific frequency or duration of symptoms that would indicate a higher severity level. The mention of scars and memories suggests past trauma but does not confirm current depressive symptoms.

@@ -1,0 +1,27 @@
+Post ID: 1662
+
+Label: severe
+
+Original Text:
+
+I dont know what to do to be liked again, i guess it would be different if she had hated me from the beginning but that just isnt the case. She also hates my boyfriend and doesnt allow him anywhere near her house. I cant move because the rent is only $500 and I cant afford anything else, and yes, I do have a job. I've even asked her why she thinks I'm so stupid and she said "because nobody taught you these things" so I guess shes helping, it's just hard to know that I'm a failure. I try to meditate and to think very very very deep before I say anything, like to try and think of every outcome and if it might make her hate me more then I shouldnt say it.
+
+PHQ-9 Evidence:
+
+Feelings of being a failure, difficulty in social interactions, and excessive worry about being disliked.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of being a failure and concerns about social acceptance, indicating significant emotional distress. The worry about interactions and the perception of being disliked suggest a deeper level of depressive symptoms.
+
+Classification Rationale:
+
+The presence of feelings of worthlessness and the struggle to engage socially align with the criteria for severe depression, as they indicate a pervasive impact on the individual's emotional state and functioning.
+
+Intervention Strategy:
+
+Encourage seeking professional support, such as therapy, to address feelings of worthlessness and improve coping strategies for social interactions.

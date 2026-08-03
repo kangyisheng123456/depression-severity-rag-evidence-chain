@@ -1,0 +1,27 @@
+Post ID: 955
+
+Label: minimum
+
+Original Text:
+
+as a result hes put his hands on me. He keeps saying im crazy not respecting his space where i keep asking for things to be amicable over and over. he tells me its my fault that everytime hes done anything to me its because i started it. I honestly dont know if its true. Because i kept trying to tell him leave me alone.
+
+PHQ-9 Evidence:
+
+The text indicates feelings of confusion and distress due to a relationship conflict, but does not provide evidence of depressive symptoms such as low mood, loss of interest, or changes in sleep or appetite.
+
+PHQ-9 Symptom Mapping:
+
+No specific PHQ-9 items are directly supported by the text.
+
+Severity Reasoning:
+
+The text does not indicate the presence of depressive symptoms as defined by the PHQ-9, suggesting that the individual may be experiencing situational distress rather than clinical depression.
+
+Classification Rationale:
+
+Given the absence of symptoms that align with the PHQ-9 criteria for mild, moderate, or severe depression, the label of 'minimum' is appropriate as it reflects a lack of significant depressive symptoms.
+
+Intervention Strategy:
+
+Encourage open communication and conflict resolution strategies, while monitoring for any emerging symptoms of depression.

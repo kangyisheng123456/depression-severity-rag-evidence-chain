@@ -1,0 +1,27 @@
+====================
+Post ID: 2451
+Label: 
+====================
+
+
+Original Text:
+
+My mom has a degenerative neurological disease, and can barely walk, bathe, or feed herself anymore. Her most problematic symptom is a movement disorder, but she also has declining mental capacity (but not much confusion/forgetfulness). She either needs to receive in home care or be moved to an assisted living facility as soon as possible. My brother and I made an appointment to have her assessed by the regional health authority at the end of the month. She moved back to her hometown a few years ago, and my brother and I can’t take time off work or afford travel, so we can’t be there.
+
+
+
+PHQ-9 Evidence:
+
+The text describes the challenges faced by the user's mother due to a degenerative neurological disease, including difficulty walking, bathing, and feeding herself. There is mention of declining mental capacity but no significant confusion or forgetfulness. The user expresses concern about the need for care but does not indicate feelings of sadness, hopelessness, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of depressive symptoms as defined by the PHQ-9. While the situation is undoubtedly stressful and concerning, it does not indicate the presence of symptoms such as sadness, hopelessness, or changes in appetite or sleep that would suggest depression.

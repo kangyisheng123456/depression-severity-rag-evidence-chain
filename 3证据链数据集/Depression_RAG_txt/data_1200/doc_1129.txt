@@ -1,0 +1,27 @@
+====================
+Post ID: 1617
+Label: minimum
+====================
+
+
+Original Text:
+
+I've been feeling off the past day where I felt I was gonna get sick and just felt weird, I'm at my dads house visiting and have diarrhea now and my back hurts, I think it's from this bed. And now I'm starting to tell myself maybe I'm having a heart attack. Maybe I felt chest pain a second ago, but can't tell if it was real or not?? Someone tell me I'm crazy and I'm ok
+
+
+
+PHQ-9 Evidence:
+
+Feeling off, feeling weird, diarrhea, back pain, chest pain, anxiety about health.
+
+
+
+PHQ-9 Symptom Mapping:
+
+1. Little interest or pleasure in doing things: Not mentioned. 2. Feeling down, depressed, or hopeless: Not mentioned. 3. Trouble falling or staying asleep, sleeping too much, or waking too early: Not mentioned. 4. Feeling tired or having little energy: Implied by feeling off and weird. 5. Poor appetite or overeating: Not mentioned. 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down: Not mentioned. 7. Trouble concentrating on things, such as reading or watching television: Not mentioned. 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless: Not mentioned. 9. Thoughts that you would be better off dead or thoughts of hurting yourself in some way: Not mentioned.
+
+
+
+Severity Reasoning:
+
+The individual expresses physical discomfort and anxiety about their health but does not report any depressive symptoms as defined by the PHQ-9. The feelings described do not indicate a sustained pattern of depressive symptoms over the past two weeks.

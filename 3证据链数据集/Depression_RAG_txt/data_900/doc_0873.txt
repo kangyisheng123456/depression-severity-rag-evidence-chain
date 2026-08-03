@@ -1,0 +1,27 @@
+====================
+Post ID: 1279
+Label: minimum
+====================
+
+
+Original Text:
+
+And I know it wouldn't completely or even halfway make up for me being an asshole lately, but I want to have some improvement on her life with her being loyal to me despite me not even being able to be there for her as a boyfriend. She's helped me so much. She paid for uber's to job interviews (I only got one callback from a GameStop, they said I'll know if I can go for second interview next week), she paid for laundry one week, she even bought me a pizza once and I have nothing to give back to her. I am near Denver, Colorado. And I am hoping for this to be sent to my GF because she truly deserves something great.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of guilt and inadequacy for not being able to reciprocate the support received from their girlfriend, indicating a sense of feeling like a failure.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of guilt and inadequacy, but does not provide evidence of other depressive symptoms such as persistent sadness, loss of interest, or significant changes in sleep or appetite.

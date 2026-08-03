@@ -1,0 +1,27 @@
+====================
+Post ID: 2362
+Label: 
+====================
+
+
+Original Text:
+
+He knows I can't work because of my anxiety problems and he knows I rely on him. He's told me before no one else will take care of me like he does, no one else will put up with me. I'm scared to go back because I don't want to get back together with him and I know if he wants to we will. The reason I went to my grandma's house is because a couple days before I left he got drunk. He started saying horrible things to me.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses anxiety problems and fear of returning to a relationship where they feel dependent. They mention being scared and having experienced verbal abuse when their partner was drunk.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'anxiety problems', '2': 'feeling scared', '6': 'feeling dependent', '8': 'verbal abuse'}
+
+
+
+Severity Reasoning:
+
+The text indicates feelings of anxiety and fear, but does not provide evidence of persistent depressive symptoms over the past two weeks. The individual expresses concerns about their relationship rather than experiencing a range of depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2254
+Label: 
+====================
+
+
+Original Text:
+
+He also went to jail when I was in pre school. Last year, my real mom sent me a letter. I had never talked to her. She randomly sent me an easter letter and I saw it and felt weird. I almost started crying but I didnt know why.
+
+
+
+PHQ-9 Evidence:
+
+I almost started crying but I didn't know why.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses a moment of emotional distress, indicated by the near-crying episode, which suggests mild depressive symptoms.

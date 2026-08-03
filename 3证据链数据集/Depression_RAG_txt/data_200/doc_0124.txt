@@ -1,0 +1,27 @@
+====================
+Post ID: 184
+Label: minimum
+====================
+
+
+Original Text:
+
+I apologize if this is the wrong subreddit for this topic but i'm at my wit's end... I've been homeless since February and i'm now trying to find my own apartment and start living independently for the first time but I need some advice...I've been couch-hopping here & there for a while and i'm staying with a relative who's been helping me but i'm on a limited time frame and I feel like i may not get anything in time...I applied for an apartment but was rejected due to past apartment debts. What can I do t get approved, and do I have a shot at public assistance? I have aspergers and I don't make a lot of money at my current job.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of being overwhelmed and stressed due to homelessness and financial difficulties, but does not explicitly mention symptoms such as persistent sadness, loss of interest, or other depressive symptoms outlined in the PHQ-9.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Feeling overwhelmed and stressed, but not explicitly stated as fatigue', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Not mentioned', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant stress and concern about their living situation, but there are no clear indicators of depressive symptoms as defined by the PHQ-9. The absence of specific symptoms suggests a lack of depressive severity.

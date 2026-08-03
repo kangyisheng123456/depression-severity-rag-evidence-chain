@@ -1,0 +1,27 @@
+====================
+Post ID: 127
+Label: minimum
+====================
+
+
+Original Text:
+
+For no reason, I'll just wake up with anxiety like feelings. Stomach ache, uneasiness, some sort of dread, or feeling like any little thing would bring me over the edge and have a panic attack. I don't understand why and it can last for a long time. Anyways. Sometimes the breathing exercises help take the edge off it, but it doesn't fully help.
+
+
+
+PHQ-9 Evidence:
+
+The text mentions waking up with anxiety-like feelings, stomach ache, uneasiness, and a sense of dread, which may relate to feeling down or hopeless, feeling tired or having little energy, and trouble concentrating. However, there is no clear indication of the frequency of these symptoms over the past two weeks.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by feelings of dread and uneasiness)', '3': 'Not explicitly mentioned', '4': 'Feeling tired or having little energy (implied by anxiety and stomach ache)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Trouble concentrating (implied by anxiety and feelings of dread)', '8': 'Not explicitly mentioned', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The symptoms described do not indicate a consistent presence of depressive symptoms over the past two weeks, and there is no mention of significant impairment or distress that would suggest a higher severity level.

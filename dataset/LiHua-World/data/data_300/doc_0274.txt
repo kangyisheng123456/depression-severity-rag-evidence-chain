@@ -1,0 +1,27 @@
+Post ID: 1631
+
+Label: moderate
+
+Original Text:
+
+Anything from elbowing someone in the face to completely letting loose with a knife or a baseball bat. It can be mildly amusing for a moment, but I find it actually calls up a distress response more than anything else. I start to feel my head ache, my shoulderblades become taut and sore, and my throat close. My heart rate also increases and my breathing becomes somewhat more laboured. I know this is unhealthy, and I will be addressing it with my therapist, however I was hoping to  get some input from fellow reddit users with PTSD.
+
+PHQ-9 Evidence:
+
+I start to feel my head ache, my shoulderblades become taut and sore, and my throat close. My heart rate also increases and my breathing becomes somewhat more laboured.
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+Severity Reasoning:
+
+The individual describes physical symptoms such as headaches, muscle tension, and changes in heart rate and breathing, which indicate a significant level of distress. These symptoms align with moderate depressive symptoms as they suggest a notable impact on daily functioning.
+
+Classification Rationale:
+
+The presence of multiple symptoms that indicate distress and physical manifestations of anxiety or depression supports a classification of moderate severity.
+
+Intervention Strategy:
+
+Continue therapy to address these symptoms and explore coping strategies for managing distress responses.

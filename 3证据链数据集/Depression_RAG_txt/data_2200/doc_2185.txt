@@ -1,0 +1,27 @@
+====================
+Post ID: 2182
+Label: 
+====================
+
+
+Original Text:
+
+But Someone asked me if I needed a shirt and gave me one. I asked to call my mom but she couldn't understand what I was saying so he told her. The ambulance showed up and I told the cops that my boyfriend beat me but I wasn't giving any more information. The ambulance lady told me that if I refused to go with her she would take me against my will because I was exhibiting signs of head trauma. I went.
+
+
+
+PHQ-9 Evidence:
+
+The text indicates a situation involving potential trauma and distress, but does not explicitly mention symptoms related to the PHQ-9 items such as little interest, feeling down, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum, indicating none or minimal depressive symptoms. The text does not provide evidence of significant depressive symptoms as outlined in the PHQ-9.

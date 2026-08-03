@@ -1,0 +1,27 @@
+====================
+Post ID: 250
+Label: moderate
+====================
+
+
+Original Text:
+
+I began experiencing "anxiety attacks" around 2 weeks ago, and have had 3 since, with the latest one being last night. So the first time I was at the dining hall and all of a sudden all the voices around me began to seem echoey and I had a spike of that warm panicky feeling in my body. I quickly got up to put my plate on the dumbwaiter and left the dining hall and it subsided fairly quickly, I didn't really think much of it. The second time was the following Saturday, where when I got back to my dorm I experienced discomfort/malaise from seemingly nothing, no triggers, nothing, just feeling uncomfortable and anxious. This laster for around 30 minutes.
+
+
+
+PHQ-9 Evidence:
+
+The individual reports experiencing anxiety attacks, discomfort, and malaise, which may indicate feelings of anxiety and distress. However, there is no direct mention of depressive symptoms such as low mood, lack of interest, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Feeling tired or having little energy (implied by discomfort/malaise)', '5': 'Not applicable', '6': 'Not applicable', '7': 'Trouble concentrating (implied by discomfort and anxiety)', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text indicates experiences of anxiety and discomfort but does not provide sufficient evidence of depressive symptoms as defined by the PHQ-9. The known severity label of 'moderate' may be based on the individual's overall mental health context rather than specific PHQ-9 criteria.

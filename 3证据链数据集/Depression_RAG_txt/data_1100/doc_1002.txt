@@ -1,0 +1,27 @@
+====================
+Post ID: 1454
+Label: minimum
+====================
+
+
+Original Text:
+
+In order to make a case for its commercialization, we have to do a strong market validation research and costumer insight so we decided to create a survey asking parents what are they looking for in a wearable device for their bundle of joy. Here's the link: <url> You will also enter for a chance to win an Amazon Gift card! Thanks! **SURVEY HAS BEEN EDITED FOR BETTER EXPERIENCE**
+
+
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or emotional distress. It focuses on market validation research and a survey for parents regarding wearable devices.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are present in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any symptoms related to depression suggests that the individual is not experiencing depressive symptoms.

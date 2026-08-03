@@ -1,0 +1,27 @@
+====================
+Post ID: 1243
+Label: minimum
+====================
+
+
+Original Text:
+
+I'm going crazy. Now I'm jobless because my attempts to please/help her only screwed myself over and now I'm jobless and my mental health issues are coming out. Getting jobs is really hard for me due to some PTSD from my parents, but I'm trying my best to push through it and get a job ASAP. I'm dropping out of school (again) so I can work on my financials, but in the meantime, I NEED OUT!!!!!!! !
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of being overwhelmed and struggling with mental health issues, indicating a sense of distress related to job loss and financial concerns. However, there are no specific symptoms from the PHQ-9 items that are clearly identified in the text.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the specific PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The text indicates distress and challenges related to mental health, but it does not provide evidence of specific depressive symptoms as outlined in the PHQ-9. Therefore, the severity label of 'minimum' is reasonable as there are no clear indications of depressive symptoms.

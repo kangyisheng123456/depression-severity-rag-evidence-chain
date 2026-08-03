@@ -1,0 +1,27 @@
+====================
+Post ID: 1621
+Label: minimum
+====================
+
+
+Original Text:
+
+Im not physically hurt. My father abd the driver carry on a conversation as if im not screaming. We get to the hospital and the checkup reveals nothing. Im embarrased for screaming. They send us home.
+
+
+
+PHQ-9 Evidence:
+
+Im not physically hurt. My father and the driver carry on a conversation as if im not screaming. We get to the hospital and the checkup reveals nothing. Im embarrassed for screaming. They send us home.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Embarrassment for screaming could relate to feeling bad about oneself.', '7': 'Not applicable', '8': 'Not applicable', '9': 'Screaming may indicate distress, but no thoughts of self-harm are mentioned.'}
+
+
+
+Severity Reasoning:
+
+The text indicates a moment of distress (screaming) but does not provide evidence of persistent depressive symptoms or significant impairment in functioning. The embarrassment expressed does not equate to a clinical level of depression.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2413
+Label: 
+====================
+
+
+Original Text:
+
+I wonder what I would be like if I had gotten help earlier on. **Here's where I could use some input: I don't consider myself mentally ill. I hate the word. If someone asked me if I was, I'd deny it but I know I have PTSD and I guess that does make me ill by definition. Will I be considered mentally ill forever?
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses a lack of consideration for themselves as mentally ill and acknowledges having PTSD, which may imply some level of distress but does not explicitly mention depressive symptoms from the PHQ-9 items.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No specific symptoms from the PHQ-9 items are directly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms or frequency of symptoms that would indicate a higher severity level according to the PHQ-9 scoring.

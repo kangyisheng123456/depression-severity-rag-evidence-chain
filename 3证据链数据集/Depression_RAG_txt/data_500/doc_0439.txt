@@ -1,0 +1,27 @@
+====================
+Post ID: 674
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm in college now and got high last night and felt pretty sad. I'm a wreck. I thought I've overcome this all but I'm just feeling alone again. After trauma i started isolating myself and attaching to creative work to get a sense of worth. I declined socially by a lot and can't feel connected to anyone past a surface level.
+
+
+
+PHQ-9 Evidence:
+
+Feeling sad, feeling alone, isolating myself, declining socially, unable to feel connected to anyone past a surface level.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of sadness, isolation, and a lack of connection, which align with moderate depressive symptoms. The mention of trauma and social decline further supports this classification.

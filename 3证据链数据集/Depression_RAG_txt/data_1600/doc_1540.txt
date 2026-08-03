@@ -1,0 +1,27 @@
+====================
+Post ID: 2186
+Label: minimum
+====================
+
+
+Original Text:
+
+It's always been something I have feared but it's got so much worse since developing anxiety. I think it stems down to the fact I had a tooth removed when I was only 5. Doesn't sound like a big deal but my mum didn't tell me I had to have it removed till the actual day. She just woke me up and got me in the car and told me we were going to the hospital (the children's dentist was at the hospital) so they could put me asleep and remove my tooth. Obviously at 5 that seemed pretty scary, didn't help that I had to wait 3 hours when I got there.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses fear related to a past experience of having a tooth removed at a young age, which has worsened since developing anxiety.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Fear related to past experiences may indicate little interest or pleasure in doing things.', '2': 'The expression of fear and anxiety may relate to feeling down or hopeless.', '3': 'No evidence of sleep disturbances.', '4': 'No evidence of fatigue or low energy.', '5': 'No evidence of appetite changes.', '6': 'No evidence of negative self-perception.', '7': 'No evidence of trouble concentrating.', '8': 'No evidence of psychomotor changes.', '9': 'No evidence of self-harm thoughts.'}
+
+
+
+Severity Reasoning:
+
+The individual does not report any significant depressive symptoms, and the expression of fear does not meet the criteria for moderate or severe depression.

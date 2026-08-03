@@ -1,0 +1,27 @@
+====================
+Post ID: 2240
+Label: 
+====================
+
+
+Original Text:
+
+I don't know whether to confront him or to move on, or is it just like that saying "Friends are like walls. Sometimes you lean on them, and sometimes it's enough just to know they are there."   ---   **tl;dr**: Friend is becoming more distant, flaking, and avoiding contact. Yet at the same time comes to me for advice and to talk.
+
+
+
+PHQ-9 Evidence:
+
+Friend is becoming more distant, flaking, and avoiding contact.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.'}
+
+
+
+Severity Reasoning:
+
+The text indicates that the friend is becoming distant and avoiding contact, which may suggest a lack of interest in social interactions. However, there are no explicit indications of significant depressive symptoms or distress.

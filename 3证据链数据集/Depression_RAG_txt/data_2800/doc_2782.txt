@@ -1,0 +1,27 @@
+====================
+Post ID: 2784
+Label: 
+====================
+
+
+Original Text:
+
+I'm hoping that I can get some of the community to share into the database to make it as useful as possible. Does this sound like something that would be used? Would you, if you were homeless, use it? I've volunteered in homeless shelters and have had friends who have found themselves homeless, but I'm not sure how/if many actually have smartphones with app capabilities. What are your thoughts?
+
+
+
+PHQ-9 Evidence:
+
+The text does not indicate any depressive symptoms or feelings of sadness, hopelessness, or any other related issues. It discusses community engagement and volunteering without expressing personal distress.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of any reported depressive symptoms or feelings suggests that the individual is not experiencing any significant emotional distress.

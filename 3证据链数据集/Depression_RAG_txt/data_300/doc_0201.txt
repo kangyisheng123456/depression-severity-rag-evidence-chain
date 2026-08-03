@@ -1,0 +1,27 @@
+====================
+Post ID: 320
+Label: minimum
+====================
+
+
+Original Text:
+
+So I'm feeling a bit lost with this. I've had asthma ever since I was a little kid and it has been flaring up really bad over the last few weeks... I think. Actually I'm not sure if that's what it really is. I recently got a prescription for trazodone (about six weeks ago), and it has helped with having fewer nightmares.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any of the nine PHQ-9 symptoms. The individual expresses feeling lost and mentions asthma flare-ups, but there are no indications of depressive symptoms such as low interest, sadness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms that align with the PHQ-9 criteria. The mention of feeling lost and asthma issues does not equate to depressive symptoms as defined by the PHQ-9.

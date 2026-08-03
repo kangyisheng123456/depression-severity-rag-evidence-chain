@@ -1,0 +1,27 @@
+====================
+Post ID: 1162
+Label: moderate
+====================
+
+
+Original Text:
+
+i was anxious because the waiting room was full of crying babies and kids. i have no clue if i really have tachardiya or my heart rate increased because of my anxiety. i just dont get it i visited doctors many times and this is the 1st time this happened. i measured my heart rate over 100 times over a month period using heart rate app on phone it said my heart rate avrege is 77bpm and it goes lower to 64 when i just wake up. I JUST DONT GET IT IM SCARED I DONT KNOW WHAT TO DO!
+
+
+
+PHQ-9 Evidence:
+
+anxious, scared, don't know what to do
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses feelings of anxiety and fear, which can be indicative of depressive symptoms. The lack of clarity about their health and the emotional distress associated with it suggest a moderate level of impact on their well-being.

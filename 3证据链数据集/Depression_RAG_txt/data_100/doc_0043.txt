@@ -1,0 +1,27 @@
+====================
+Post ID: 66
+Label: minimum
+====================
+
+
+Original Text:
+
+If I am to survive I must defy him I'm leaving this behind I'll go so far away He'll never find me I know that I'm Making that the last time
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire to escape from a situation, indicating feelings of distress and a need for survival, but does not explicitly mention symptoms such as sadness, loss of interest, or hopelessness.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Implied thoughts of self-preservation and escape, but no explicit mention of self-harm.'}
+
+
+
+Severity Reasoning:
+
+The text does not provide clear evidence of depressive symptoms as defined by the PHQ-9. The expression of wanting to escape suggests distress but lacks the specific indicators of depression severity.

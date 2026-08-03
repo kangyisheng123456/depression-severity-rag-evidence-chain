@@ -1,0 +1,27 @@
+====================
+Post ID: 1362
+Label: minimum
+====================
+
+
+Original Text:
+
+The person needs to have in some manner lived out these fantasies, for example via an ongoing sexual relationship with a child. The person is atleast 16 years of age and atleast 5 years older than the child. I was 13 when this happened, had more or less *just* entered puberty, she was 19, and more than 5 years older. Was this abuse? Were I abused as a child?
+
+
+
+PHQ-9 Evidence:
+
+The text does not provide any specific symptoms of depression or emotional distress. It focuses on a past experience and questions about abuse rather than expressing feelings of sadness, hopelessness, or other depressive symptoms.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are present in the text.
+
+
+
+Severity Reasoning:
+
+Given that there are no symptoms of depression indicated in the text, the severity label of 'minimum' is reasonable as it suggests none or minimal depressive symptoms.

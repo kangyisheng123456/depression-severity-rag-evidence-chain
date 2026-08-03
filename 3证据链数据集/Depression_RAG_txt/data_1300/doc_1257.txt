@@ -1,0 +1,27 @@
+====================
+Post ID: 1801
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm not competent to deal with life, despite being 21. I'm living like a parasite on my family. I'm so tired of not getting to sleep at night because I'm constantly worrying about the future and not being in control of it because I can't trust myself not to fuck everything up by panicking. It all just seems so absolutely futile. I don't know what to do anymore.
+
+
+
+PHQ-9 Evidence:
+
+I'm so tired of not getting to sleep at night because I'm constantly worrying about the future and not being in control of it.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant difficulty with sleep and persistent worry about the future, indicating moderate depressive symptoms. The feelings of being a burden to the family and a lack of control over their life further support this classification.

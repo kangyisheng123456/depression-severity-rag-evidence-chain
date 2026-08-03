@@ -1,0 +1,27 @@
+====================
+Post ID: 865
+Label: moderate
+====================
+
+
+Original Text:
+
+i have horrible vivid nightmares every night. sometimes they're trauma related, but most of the time they're about murder, torture and such depraved things that I can't talk about to anyone. every morning i wake up drenched in sweat, and sometimes vomiting. i have no idea what to do. it's ruining my life.
+
+
+
+PHQ-9 Evidence:
+
+horrible vivid nightmares every night; waking up drenched in sweat; sometimes vomiting; nightmares about trauma, murder, torture; life is being ruined
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early (nightmares causing disturbed sleep and waking up drenched in sweat)', '4': 'Feeling tired or having little energy (implied by life being ruined and distress from symptoms)'}
+
+
+
+Severity Reasoning:
+
+The text indicates frequent and severe sleep disturbances with distressing nightmares every night, causing significant impairment in daily life. Although not all PHQ-9 items are addressed, the intensity and persistence of symptoms suggest a moderate level of depressive symptom severity rather than minimal or mild.

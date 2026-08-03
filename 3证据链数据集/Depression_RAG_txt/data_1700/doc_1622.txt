@@ -1,0 +1,27 @@
+====================
+Post ID: 2302
+Label: severe
+====================
+
+
+Original Text:
+
+I am starting a full time job over the summer and will be financially set starting in June. May is going to be very hard for me. My rent is 785, I have other bills as well as purchasing groceries. I can pay rent but will be without any money for 2 weeks after that I will be unable to buy food or pay my electric bill. If anyone could help I would be eternally grateful...i feel so bad asking for anything but I just don't know what to do....
+
+
+
+PHQ-9 Evidence:
+
+I feel so bad asking for anything but I just don't know what to do.
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless.
+
+
+
+Severity Reasoning:
+
+The expression of feeling bad about asking for help indicates a sense of hopelessness and distress, which aligns with severe depressive symptoms.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2495
+Label: 
+====================
+
+
+Original Text:
+
+I do not want to hurt anybody. The therapist says it is self punishment, that I want these people to tell me what a piece of shit I am to verify what I already believe. But I never ever think of it like that at the time. I feel better if they are kind, and ambivalent or a tiny bit worse if they are cold and clinical. If it is unconscious, well I am getting sick of that idea.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of self-punishment and a belief that they are a 'piece of shit,' indicating negative self-perception. They also mention feeling better when others are kind, suggesting a dependency on external validation for emotional well-being.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The presence of negative self-perception and the need for external validation points to significant emotional distress, which aligns with severe depressive symptoms.

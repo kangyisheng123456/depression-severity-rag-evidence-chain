@@ -1,0 +1,27 @@
+Post ID: 2426
+
+Label: mild
+
+Original Text:
+
+I'm a senior and  I'm starting to go through the college application process and I just feel so overwhelmed. I haven't even finished my college list, started ny essays or supplemental or filed my FAFSA. Not to mention I'm doing EA so I have a sooner deadline. I haven't visited any colleges and me ecs are so bad. God I just want this to be over with.
+
+PHQ-9 Evidence:
+
+Feeling overwhelmed with the college application process, not having finished the college list, not starting essays or supplemental materials, and feeling that extracurricular activities are lacking.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of being overwhelmed and stressed about the college application process, which aligns with mild depressive symptoms. The mention of not having completed important tasks and feeling that extracurricular activities are inadequate suggests a level of distress but does not indicate more severe symptoms.
+
+Classification Rationale:
+
+The evidence supports a classification of mild due to the presence of feelings of being overwhelmed and difficulties with concentration, without indications of more severe symptoms such as persistent sadness or thoughts of self-harm.
+
+Intervention Strategy:
+
+Encourage time management strategies, provide support for the college application process, and suggest seeking help from a counselor or trusted individual to manage stress.

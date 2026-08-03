@@ -1,0 +1,27 @@
+====================
+Post ID: 2087
+Label: 
+====================
+
+
+Original Text:
+
+He's been violent pretty much since 6months in. Nothing too horrendous at first just a slap or a punch or he'd spit in my face during an argument or grab me. I reasoned I could deal with that because he was always so remorseful and depressed afterwards. A year in we split up because he stole my car keys out of the ignition, got in the car and threatened to kill me rip out my hair and nails etc. I went to the police and they issued him with a domestic violence order.
+
+
+
+PHQ-9 Evidence:
+
+The text describes violent behavior, including slapping, punching, spitting, and threats of physical harm, but does not indicate any depressive symptoms such as loss of interest, feeling down, or low energy. The remorseful behavior mentioned does not equate to depressive symptoms as per the PHQ-9 criteria.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text. The text focuses on violent behavior rather than depressive symptoms.
+
+
+
+Severity Reasoning:
+
+The known severity label is minimum because there are no indications of depressive symptoms as defined by the PHQ-9. The text describes violent actions but does not provide evidence of feelings of sadness, hopelessness, or other depressive symptoms.

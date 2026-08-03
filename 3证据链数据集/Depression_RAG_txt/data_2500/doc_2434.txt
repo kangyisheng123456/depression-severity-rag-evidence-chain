@@ -1,0 +1,27 @@
+====================
+Post ID: 2436
+Label: 
+====================
+
+
+Original Text:
+
+When people Don't understand and tell you how to be / when you evade all answers and feel like a monstrosity / Shut the blinds / the outside world / hide away / worry about the morning / upcoming day Night arrives / should be fine am I right / turns into a turbulent anxiety night / shake my head / am I the only one who feels this way / Take my meds / daily occurrence of will this ever end / hate this paranoia of internal mindset / Get told it will get better / how to be / change myself for you to try and frankly that's never the good answer
+
+
+
+PHQ-9 Evidence:
+
+worry about the morning / upcoming day, turbulent anxiety night, hate this paranoia of internal mindset, will this ever end
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'3': 'Trouble falling or staying asleep, sleeping too much, or waking too early.', '4': 'Feeling tired or having little energy.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The text indicates significant anxiety, feelings of being a monstrosity, and a pervasive sense of hopelessness, which aligns with severe depressive symptoms.

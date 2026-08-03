@@ -1,0 +1,27 @@
+====================
+Post ID: 2145
+Label: 
+====================
+
+
+Original Text:
+
+Im studying at a university abroad And I have failed or got a really bad grade my first semester subjects due to starting a month late and searching for accommodation for atleast 2 weeks or I would have stayed on the streets. I have been doing my absolute best to pass but the subject were very difficult on my own....I have tried studying and watching old lectures and everything but the syllabus was too long in several cases ( mathematics was much more difficult and longer than abitur according to our professor) and exams were just too hard for me in my situation so I failed. The thing is she linked this with studying with my friends which I only recently started doing it because they were very helpful and my progress increased significantly. She now commands me to just cut all relations with any friends that I have made whom for the first time in my life are ones who i looked forward to seeing them the next day because I enjoy there company.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of failure and frustration due to academic challenges and the pressure to cut off friendships, but does not indicate persistent depressive symptoms or self-harm thoughts.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '6': 'Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down.'}
+
+
+
+Severity Reasoning:
+
+The individual shows some feelings of failure and frustration related to academic performance, but there is no indication of more severe symptoms such as persistent sadness, significant energy loss, or self-harm thoughts.

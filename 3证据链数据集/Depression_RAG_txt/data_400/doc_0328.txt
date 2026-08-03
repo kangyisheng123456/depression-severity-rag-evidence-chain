@@ -1,0 +1,27 @@
+====================
+Post ID: 517
+Label: minimum
+====================
+
+
+Original Text:
+
+Can’t wait to reach that phase. I stopped by a small seafood restaurant along the way, to sit and charge my phone and consult reddit. One of the men who worked at this place asked me where were I was from. He was a person who worked for this place for eighteen years, with a golden grill on his teeth. I told him that I started in Brunswick and ended up here and that’s all that mattered.
+
+
+
+PHQ-9 Evidence:
+
+The text does not explicitly mention any depressive symptoms. It describes a neutral experience of visiting a restaurant and interacting with a staff member.
+
+
+
+PHQ-9 Symptom Mapping:
+
+No symptoms from the PHQ-9 items are identified in the text.
+
+
+
+Severity Reasoning:
+
+The absence of any depressive symptoms in the text supports the classification of 'minimum'.

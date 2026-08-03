@@ -1,0 +1,27 @@
+Post ID: 1415
+
+Label: minimum
+
+Original Text:
+
+So I met this girl last year, in November. Although we only dated officially for around a month, the feelings became very intense. Around the week before Christmas, she confessed she had been cheating on me with someone. At the time she was very distant towards me, and of course the cheating explained that. She and I met up last week to talk, I thought I would get closure but all I felt afterwards was a deep sense of regret.
+
+PHQ-9 Evidence:
+
+The individual expresses a deep sense of regret after a breakup, which may indicate feelings of sadness or disappointment, but does not provide evidence of persistent depressive symptoms over the past two weeks.
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless (implied by the sense of regret).
+
+Severity Reasoning:
+
+The text indicates a feeling of regret but does not provide evidence of multiple depressive symptoms or their frequency over the past two weeks. The feelings described do not suggest a sustained pattern of depressive symptoms.
+
+Classification Rationale:
+
+Given the lack of multiple symptoms and the absence of a clear frequency of depressive feelings, the classification of 'minimum' is appropriate as it suggests none or minimal depressive symptoms.
+
+Intervention Strategy:
+
+Encourage the individual to engage in self-care activities and seek support from friends or family to process their feelings.

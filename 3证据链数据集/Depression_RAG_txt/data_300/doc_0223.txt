@@ -1,0 +1,27 @@
+====================
+Post ID: 335
+Label: minimum
+====================
+
+
+Original Text:
+
+I am able to pay back plus interest within a short time frame. If anyone can help me I would seriously appreciate it. I'm extremely stressed out a helping hand would be so amazing. I tried to keep this as short as possible. If you are still reading this thank you for your time.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses extreme stress but does not indicate any specific depressive symptoms such as lack of interest, feelings of hopelessness, sleep issues, fatigue, poor appetite, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The individual expresses stress and a need for help but does not report any symptoms that align with the PHQ-9 criteria for depression. Therefore, the symptoms do not meet the threshold for mild depressive symptoms.

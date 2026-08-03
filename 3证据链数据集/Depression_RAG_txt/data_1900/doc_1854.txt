@@ -1,0 +1,27 @@
+====================
+Post ID: 2614
+Label: moderate
+====================
+
+
+Original Text:
+
+I'm so stressed at the moment, I pretty much had a breakdown in college from all the work I need to do and the deadline is next week. I have 4 different projects in on the same day at the same time and I'm doing the best I can to manage my time but it's nothing simple like typing up an assignment. It's programming work, and as much as I do enjoy programming, having to create 4 different projects with 3 different languages is causing me to panic and stress out on getting things done. I've spoken to student support and a couple of tutors but I can't switch my mind off how many deadlines I have and the worst part is that I can't do 3 of them at home. I can only do them during college hours.
+
+
+
+PHQ-9 Evidence:
+
+The individual expresses significant stress and panic related to multiple deadlines and projects, indicating feelings of being overwhelmed.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '8': 'Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.'}
+
+
+
+Severity Reasoning:
+
+The individual describes a breakdown due to stress, indicating a level of distress that aligns with moderate depressive symptoms. The panic and inability to manage multiple deadlines suggest significant emotional strain.

@@ -1,0 +1,27 @@
+====================
+Post ID: 2070
+Label: minimum
+====================
+
+
+Original Text:
+
+I haven't posted here yet, but as everyone here has probably experienced, PTSD is one of the most isolating conditions. Even as an adult surrounded by other adults at school, I feel so isolated. It's really disappointing that other students in my class can't seem to grasp the concept of PTSD in people who aren't veterans. There is a fundamental lack of understanding that has resulted in further alienation. For some reason, dissociations in sufferers who are not former military is unacceptable.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses feelings of isolation and disappointment due to a lack of understanding from peers, but does not indicate specific depressive symptoms such as low interest, sadness, sleep issues, fatigue, appetite changes, self-esteem issues, concentration problems, psychomotor changes, or thoughts of self-harm.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 items are directly supported by the text.
+
+
+
+Severity Reasoning:
+
+The absence of specific depressive symptoms as outlined in the PHQ-9 suggests that the individual is not experiencing significant depressive symptoms.

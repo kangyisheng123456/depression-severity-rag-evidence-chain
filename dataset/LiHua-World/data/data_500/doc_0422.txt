@@ -1,0 +1,27 @@
+Post ID: 1980
+
+Label: severe
+
+Original Text:
+
+I'm just scared to death. I have anxiety problems which are probably contributing to it. But he keeps telling me he'd never judge me for anything and my sister said if he's OK with a missing tooth, he should be OK with a gap. I'm worried he'll see me and change his mind about me and I don't know what to do. Should I tell him about it first or just see what happens?
+
+PHQ-9 Evidence:
+
+The individual expresses feelings of fear and anxiety about being judged, which indicates a significant level of distress. The mention of anxiety problems suggests ongoing emotional struggles, and the concern about how they will be perceived by another person reflects negative self-image and fear of rejection.
+
+PHQ-9 Symptom Mapping:
+
+2. Feeling down, depressed, or hopeless. 6. Feeling bad about yourself, feeling like a failure, or feeling that you have let yourself or your family down. 8. Moving or speaking so slowly that other people could have noticed, or being unusually fidgety or restless.
+
+Severity Reasoning:
+
+The expression of fear and anxiety, along with concerns about self-image and judgment, indicates a high level of emotional distress. The individual is experiencing significant worry about social interactions, which aligns with severe depressive symptoms.
+
+Classification Rationale:
+
+The combination of anxiety, fear of judgment, and negative self-perception suggests a severe level of distress, warranting the severe classification based on the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage the individual to seek professional support to address their anxiety and self-image concerns, and consider cognitive-behavioral strategies to manage fear of judgment.

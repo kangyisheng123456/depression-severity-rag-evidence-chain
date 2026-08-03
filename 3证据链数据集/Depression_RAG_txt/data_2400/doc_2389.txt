@@ -1,0 +1,27 @@
+====================
+Post ID: 2386
+Label: 
+====================
+
+
+Original Text:
+
+- Constantly forgets where she put her cell phone (even though she keeps it in the same designated spot) - She was the money-person in my family. Knew everyone's bank account numbers, credit card due dates, utility bills, etc. Recently handed the task of money management to my dad because she was forgetting to pay bills. - On her way to the grocery store, forgot where she was driving to; ended up at my dad's work instead
+
+
+
+PHQ-9 Evidence:
+
+Constantly forgets where she put her cell phone; forgot where she was driving to; recently handed the task of money management to my dad because she was forgetting to pay bills.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not mentioned', '2': 'Not mentioned', '3': 'Not mentioned', '4': 'Feeling tired or having little energy (implied by forgetfulness and inability to manage tasks)', '5': 'Not mentioned', '6': 'Not mentioned', '7': 'Trouble concentrating on things (evidenced by forgetfulness)', '8': 'Not mentioned', '9': 'Not mentioned'}
+
+
+
+Severity Reasoning:
+
+The evidence suggests issues with concentration and memory, which can be indicative of mild depressive symptoms. However, there is no mention of pervasive sadness or hopelessness, which are critical for higher severity classifications.

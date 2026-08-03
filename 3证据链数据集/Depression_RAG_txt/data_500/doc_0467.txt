@@ -1,0 +1,27 @@
+====================
+Post ID: 717
+Label: minimum
+====================
+
+
+Original Text:
+
+Hello r/anxiety. I've dealt with GAD for decades, and have benefitted greatly from therapy and medication. After years of taking Paxil, I've gone *without* medication for the last couple years. It's been mostly ok, but my symptoms are annoying enough that I'm considering medication again. After consulting with a psychiatrist, it seems like an SSRI or SSNI is still my best bet.
+
+
+
+PHQ-9 Evidence:
+
+dealt with GAD for decades, symptoms are annoying enough that I'm considering medication again
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Little interest or pleasure in doing things.', '2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.'}
+
+
+
+Severity Reasoning:
+
+The individual has experienced symptoms of generalized anxiety disorder (GAD) for a long time, which may contribute to feelings of annoyance and potential fatigue, but there is no indication of significant depressive symptoms.

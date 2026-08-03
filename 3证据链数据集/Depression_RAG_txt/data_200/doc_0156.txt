@@ -1,0 +1,27 @@
+====================
+Post ID: 259
+Label: minimum
+====================
+
+
+Original Text:
+
+I usually "vocalize" with rocking then I end up pretty catatonic for a while then mute for another couple hours. I'm stuck in the mute part right now. Too scared to leave my bed,  can't talk,  and hoping it ends soon. Anyone else wail then go mute? Have you found anything that helps get your voice back?
+
+
+
+PHQ-9 Evidence:
+
+The text indicates feelings of being mute, scared to leave bed, and experiencing catatonia, which may relate to symptoms of feeling down, depressed, or hopeless, and trouble concentrating or moving.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not explicitly mentioned', '2': 'Feeling down, depressed, or hopeless (implied by being mute and scared)', '3': 'Trouble concentrating (implied by being mute and catatonic)', '4': 'Feeling tired or having little energy (implied by being stuck in bed)', '5': 'Not explicitly mentioned', '6': 'Not explicitly mentioned', '7': 'Not explicitly mentioned', '8': 'Moving or speaking so slowly (implied by being mute and catatonic)', '9': 'Not explicitly mentioned'}
+
+
+
+Severity Reasoning:
+
+The individual expresses significant distress and impairment in functioning, particularly with being mute and scared, which suggests more than minimal symptoms.

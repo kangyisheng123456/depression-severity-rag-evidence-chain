@@ -1,0 +1,27 @@
+====================
+Post ID: 62
+Label: minimum
+====================
+
+
+Original Text:
+
+I need to start setting some healthy boundaries and cut these people out of my life. I just do not know where to start because they are family but I have three girls that are growing. I cannot have them involved with these monsters. My children will know a different world. Do I tell my father or just fade slowly into the abyss and never look back?
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire to set healthy boundaries and concerns about family relationships, but does not indicate any specific depressive symptoms such as sadness, hopelessness, or changes in sleep or appetite.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'1': 'Not applicable', '2': 'Not applicable', '3': 'Not applicable', '4': 'Not applicable', '5': 'Not applicable', '6': 'Not applicable', '7': 'Not applicable', '8': 'Not applicable', '9': 'Not applicable'}
+
+
+
+Severity Reasoning:
+
+The text does not provide evidence of any depressive symptoms as defined by the PHQ-9. There are no indications of low mood, lack of interest, or other symptoms that would suggest mild, moderate, or severe depression.

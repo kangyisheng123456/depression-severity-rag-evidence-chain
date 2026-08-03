@@ -1,0 +1,27 @@
+====================
+Post ID: 1001
+Label: minimum
+====================
+
+
+Original Text:
+
+No place in my city has shelter space for us, and I won't put my baby on the literal street. (I've been there before. Fine for new, but I don't want to have to go through that with a baby). What cities have good shelter programs for homeless mothers and children? I'd love to be able to make some calls and get on a greyhound between the 7th and 16th (when I'll likely be able to get the money to go).
+
+
+
+PHQ-9 Evidence:
+
+No place in my city has shelter space for us, and I won't put my baby on the literal street. (I've been there before. Fine for new, but I don't want to have to go through that with a baby).
+
+
+
+PHQ-9 Symptom Mapping:
+
+Item 2: Feeling down, depressed, or hopeless. Item 4: Feeling tired or having little energy.
+
+
+
+Severity Reasoning:
+
+The text expresses a significant concern about homelessness and the well-being of a child, indicating distress and potential feelings of hopelessness. However, there are no explicit indications of severe depressive symptoms or a total score that would classify as moderate or severe.

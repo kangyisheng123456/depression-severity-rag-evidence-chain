@@ -1,0 +1,27 @@
+Post ID: 1118
+
+Label: severe
+
+Original Text:
+
+Every rational part of me believes I'm retroactively terrified of the fact I almost didn't get to live the life I'm living now. I wish I wouldn't think about it. But I just keep doing it. It's like I get some sick thrill out of the fear and anxiety like it's a horror movie or rollercoaster. I know I shouldn't be feeling that way about it but I am and I don't know why or how to stop it.
+
+PHQ-9 Evidence:
+
+retroactively terrified of the fact I almost didn't get to live the life I'm living now, keep thinking about it, get some sick thrill out of the fear and anxiety
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses significant fear and anxiety related to their existence, indicating a deep emotional struggle. The mention of feeling terrified about not living their life and the thrill from fear suggests a serious level of distress.
+
+Classification Rationale:
+
+The presence of intense fear and anxiety, along with thoughts related to existence, aligns with severe depressive symptoms as per the PHQ-9 framework.
+
+Intervention Strategy:
+
+Encourage seeking professional help for a comprehensive assessment and support.

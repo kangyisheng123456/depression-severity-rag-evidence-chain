@@ -1,0 +1,27 @@
+Post ID: 2773
+
+Label: severe
+
+Original Text:
+
+She gives me something weaker that I know will NOT work. I've been on so many meds, I feel like I'm at the point where I know what will work and what won't and she might as well written me a script for a sugar pill. This is what she decides to do after I tell her how anxious I am, how a heavy duty benzo isn't working and how I'm near the brink of ending my life due to fear and anxiety and have no options left. Do I blame her for being cautious? No.
+
+PHQ-9 Evidence:
+
+near the brink of ending my life due to fear and anxiety
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of extreme anxiety and hopelessness, along with thoughts of self-harm, which are significant indicators of severe depression.
+
+Classification Rationale:
+
+The presence of suicidal thoughts and the description of being at the brink of ending their life indicate a high level of distress and severity, aligning with the severe classification.
+
+Intervention Strategy:
+
+Immediate professional evaluation and intervention are necessary to address the expressed suicidal thoughts and to explore effective treatment options.

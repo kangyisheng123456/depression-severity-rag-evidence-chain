@@ -1,0 +1,27 @@
+====================
+Post ID: 1177
+Label: minimum
+====================
+
+
+Original Text:
+
+I've hit a roadblock and I need your help. I created a Gofundme campaign just to try and get my foot in the door. You can check it out at <url> and please, if you're not able to donate, please share it with anyone you know who might, or any groups you might be a member of who might help. I'm 30 years old now and have nothing to show for it, and I'd like to change that. Thank you all and good karma for everyone.
+
+
+
+PHQ-9 Evidence:
+
+The text expresses a desire to change one's situation and seeks support through a crowdfunding campaign, indicating a proactive approach rather than symptoms of depression.
+
+
+
+PHQ-9 Symptom Mapping:
+
+None of the PHQ-9 symptoms are explicitly mentioned in the text.
+
+
+
+Severity Reasoning:
+
+The individual does not report any depressive symptoms or feelings consistent with the PHQ-9 items, such as lack of interest, feelings of hopelessness, or energy loss.

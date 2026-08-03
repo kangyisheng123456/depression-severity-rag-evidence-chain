@@ -1,0 +1,27 @@
+====================
+Post ID: 2069
+Label: severe
+====================
+
+
+Original Text:
+
+Havnt had one in years. After it was done i couldnt stop thinking about what if it was actually a brain tumor. What if im going to die a slow and painful death? In reality migraines plague my mothers side of the family, both her and my brother get them here and there. But anxiety doesn't listen to logic.
+
+
+
+PHQ-9 Evidence:
+
+Thoughts about dying a slow and painful death, anxiety about health concerns.
+
+
+
+PHQ-9 Symptom Mapping:
+
+{'item_2': 'Feeling down, depressed, or hopeless.', 'item_9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+
+
+Severity Reasoning:
+
+The presence of significant anxiety and thoughts related to death indicate severe depressive symptoms.

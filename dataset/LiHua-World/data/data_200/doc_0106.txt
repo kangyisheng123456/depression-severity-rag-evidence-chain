@@ -1,0 +1,27 @@
+Post ID: 1477
+
+Label: mild
+
+Original Text:
+
+I am constantly afraid of when it's going to happen next and I'm so scared I'm going to have some embarrassing reaction to it. It happened today and I was able to play it cool for about 5 minutes and then I went on my lunch and cried my eyes out in my car. I've been having really bad flashbacks all afternoon and night. I really wish it didn't get to me like this. My day was seriously ruined by a harmless prank.
+
+PHQ-9 Evidence:
+
+Cried in car, having really bad flashbacks, feeling scared and embarrassed.
+
+PHQ-9 Symptom Mapping:
+
+{'2': 'Feeling down, depressed, or hopeless.', '4': 'Feeling tired or having little energy.', '7': 'Trouble concentrating on things, such as reading or watching television.', '9': 'Thoughts that you would be better off dead or thoughts of hurting yourself in some way.'}
+
+Severity Reasoning:
+
+The individual expresses feelings of fear, embarrassment, and distress, along with crying and experiencing flashbacks, which indicate emotional turmoil but do not suggest severe depression.
+
+Classification Rationale:
+
+The symptoms described align with mild depressive symptoms, as they reflect emotional distress without indicating a pervasive or debilitating level of depression.
+
+Intervention Strategy:
+
+Encourage coping strategies such as talking to a trusted friend or mental health professional, practicing mindfulness, and engaging in self-care activities.
