@@ -94,7 +94,7 @@ This project partially reuses and adapts graph-indexing and retrieval components
 
 The depression-domain knowledge-base construction, PHQ-9 symptom alignment, task-specific prompts, evidence-chain reasoning workflow, depression-severity experiments, and analysis in this repository were developed for the present study.
 
-The reused MiniRAG components retain their original copyright and license notices. See [`LICENSES/MiniRAG-MIT.txt`](LICENSES/MiniRAG-MIT.txt). MiniRAG also acknowledges upstream work including [nano-graphrag](https://github.com/gusye1234/nano-graphrag) and [LightRAG](https://github.com/HKUDS/LightRAG).
+The reused MiniRAG components remain subject to the terms of their original project. MiniRAG also acknowledges upstream work including [nano-graphrag](https://github.com/gusye1234/nano-graphrag) and [LightRAG](https://github.com/HKUDS/LightRAG).
 
 If you use the MiniRAG-derived components, please cite the original work:
 
@@ -110,10 +110,6 @@ If you use the MiniRAG-derived components, please cite the original work:
 ## Citation
 
 If this repository supports your research, please cite the corresponding paper. The complete BibTeX entry will be added after publication.
-
-## License
-
-Original code and modifications developed for this research project are released under the MIT License; see [`LICENSE`](LICENSE). Reused or adapted third-party components remain subject to their original licenses in [`LICENSES/`](LICENSES/).
 
 ## Ethical and Clinical Disclaimer
 
