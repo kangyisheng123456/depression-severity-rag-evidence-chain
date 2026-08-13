@@ -2,7 +2,7 @@
 
 Official implementation accompanying the research project:
 
-**Integrating Evidence-Chain Reasoning with Retrieval-Augmented Generation for Enhanced Depression Severity Assessment**
+**Integrating evidence-chain reasoning with retrieval-augmented generation for enhancing depression severity evaluation**
 
 ## Overview
 
@@ -78,15 +78,17 @@ These findings apply to the reported experimental setting and should not be inte
 
 ## Authors
 
-- **Fan Wang** — School of Information Management, Wuhan University, Wuhan, China 430072
+Yang Liu¹, Fan Wang¹,*, Chengzhi Zhang², Heng Zhang³, Qingyu Gan⁴, Qin Yu⁵
 
-  Email: 2021101040028@whu.edu.cn
-- **Qin Yu** — School of Power and Mechanical Engineering, Wuhan University, Wuhan, China 430072
+¹ School of Information Management, Wuhan University, Wuhan 430072, China
 
-  Email: odradeatreide@qq.com
-- **Heng Zhang** — School of Information Management, Central China Normal University, Wuhan, China 430079
+² Department of Information Management, Nanjing University of Science and Technology, Nanjing 210094, China
 
-  Email: zh_heng@ccnu.edu.cn
+³ School of Information Management, Central China Normal University, Wuhan 430079, China
+
+⁴ School of Computer Science, Wuhan University, Wuhan 430072, China
+
+⁵ School of Power and Mechanical Engineering, Wuhan University, Wuhan 430072, China
 
 ## Acknowledgements and Upstream Code
 
